@@ -1,0 +1,300 @@
+habitué|du|Je suis habitué au bruit.|Gürültüye alışkınım.
+parasol|ev|Nous nous installons sous le parasol.|Güneş şemsiyesinin altına yerleşiyoruz.
+diplomatie|to|Il faut de la diplomatie pour résoudre ce conflit.|Bu çatışmayı çözmek için diplomasi gerekir.
+femelle|hy|C'est une girafe femelle.|Dişi bir zürafa.
+rancœur|du|Il garde de la rancœur contre lui.|Ona karşı kin besliyor.
+aride|do|Le climat est aride.|İklim kurak.
+capuchon|gi|Mets ton capuchon, il pleut.|Kapüşonunu tak, yağmur yağıyor.
+criard|ni|Cette couleur est un peu criarde.|Bu renk biraz cart.
+mobilier|ev|Le mobilier est moderne.|Mobilya takımı modern.
+licencier|is|L'usine a licencié cent ouvriers.|Fabrika yüz işçiyi işten çıkardı.
+délier|ey|L'alcool délie les langues.|Alkol dilleri çözer.
+enclin|du|Il est enclin à la paresse.|Tembelliğe eğilimli.
+superflu|ni|Évitons les dépenses superflues.|Gereksiz harcamalardan kaçınalım.
+électoral|to|La campagne électorale commence.|Seçim kampanyası başlıyor.
+dissuader|ds|Je l'ai dissuadé de partir.|Onu gitmekten caydırdım.
+sacrement|ta|Le mariage est un sacrement.|Evlilik kutsal bir ayindir.
+truffe|yi|La truffe est un champignon très cher.|Trüf çok pahalı bir mantardır.
+maniaque|du|Il est maniaque de la propreté.|Temizlik konusunda takıntılı.
+objecter|ds|Il n'a rien objecté.|Hiçbir itirazda bulunmadı.
+adonner|sp|Il s'adonne à la peinture.|Kendini resme vermiş.
+ancrer|du|Cette tradition est bien ancrée.|Bu gelenek iyice kökleşmiş.
+aptitude|is|Il a des aptitudes pour la musique.|Müziğe yeteneği var.
+précaire|is|Il a un emploi précaire.|Güvencesiz bir işi var.
+sélection|sp|Il fait partie de la sélection nationale.|Millî takım seçmesinde yer alıyor.
+pastille|vu|Prends une pastille pour la gorge.|Boğaz için bir pastil al.
+propulser|ey|L'explosion l'a propulsé en arrière.|Patlama onu geriye fırlattı.
+équilibrer|ey|Il faut équilibrer le budget.|Bütçeyi dengelemek gerekiyor.
+miauler|hy|Le chat miaule devant la porte.|Kedi kapının önünde miyavlıyor.
+instaurer|to|Le gouvernement a instauré une nouvelle taxe.|Hükümet yeni bir vergi getirdi.
+élaborer|ds|Ils élaborent un plan.|Bir plan hazırlıyorlar.
+détestable|ni|Il a un caractère détestable.|Nefret edilesi bir karakteri var.
+fondateur|ek|Il est le fondateur de l'entreprise.|Şirketin kurucusu.
+extrait|sa|Lis cet extrait du roman.|Romandan bu parçayı oku.
+densité|ni|La densité de population est élevée.|Nüfus yoğunluğu yüksek.
+enquêteur|hu|Les enquêteurs examinent les indices.|Müfettişler ipuçlarını inceliyor.
+énergique|du|C'est une femme énergique.|Enerjik bir kadın.
+paragraphe|eg|Lisez le premier paragraphe.|İlk paragrafı okuyun.
+normand|dn|Le camembert est un fromage normand.|Camembert bir Normandiya peyniridir.
+sanction|hu|Des sanctions ont été prises.|Yaptırımlar uygulandı.
+chaire|eg|Il occupe la chaire d'histoire.|Tarih kürsüsünde.
+groupement|to|C'est un groupement d'entreprises.|Bir şirketler birliği.
+héréditaire|vu|C'est une maladie héréditaire.|Kalıtsal bir hastalık.
+insérer|ey|Insérez votre carte.|Kartınızı takın.
+loupe|mz|Il examine la pièce à la loupe.|Parayı büyüteçle inceliyor.
+pourcentage|ni|Quel est le pourcentage de réussite ?|Başarı yüzdesi nedir?
+agile|vu|Le singe est très agile.|Maymun çok çevik.
+assiéger|ta|L'armée assiège la ville.|Ordu şehri kuşatıyor.
+confiner|vu|Les habitants sont confinés chez eux.|Halk evlerine kapatıldı.
+indicible|du|Il ressent une joie indicible.|Tarif edilemez bir sevinç duyuyor.
+accueillant|du|Les habitants sont très accueillants.|Halk çok misafirperver.
+attribut|eg|L'adjectif est attribut du sujet.|Sıfat öznenin yüklemidir.
+encadrement|is|Les jeunes ont besoin d'encadrement.|Gençlerin rehberliğe ihtiyacı var.
+fabricant|ek|Le fabricant garantit le produit.|Üretici ürünü garanti ediyor.
+opter|ds|J'ai opté pour le train.|Treni seçtim.
+capituler|ta|L'ennemi a capitulé.|Düşman teslim oldu.
+traîne|gi|La mariée porte une longue traîne.|Gelinin uzun bir kuyruğu var.
+ériger|ey|On a érigé une statue en son honneur.|Onun onuruna bir heykel dikildi.
+argenterie|ev|Elle sort l'argenterie pour les invités.|Misafirler için gümüş takımını çıkarıyor.
+simultanément|ze|Ils sont arrivés simultanément.|Aynı anda geldiler.
+exagéré|ni|Ce prix est exagéré.|Bu fiyat abartılı.
+extinction|hy|Cette espèce est en voie d'extinction.|Bu tür yok olma tehlikesinde.
+vraisemblablement|dl|Il viendra vraisemblablement demain.|Muhtemelen yarın gelecek.
+emboîter|ey|Il emboîte les pièces du jeu.|Oyunun parçalarını birbirine geçiriyor.
+simulacre|ds|Ce procès n'était qu'un simulacre.|Bu dava göstermelikti.
+adhésion|to|Il a payé son adhésion au club.|Kulüp üyeliğini ödedi.
+bascule|sp|Les enfants jouent à la bascule.|Çocuklar tahterevallide oynuyor.
+potentiel|ni|Ce jeune joueur a un grand potentiel.|Bu genç oyuncunun büyük bir potansiyeli var.
+entrepreneur|is|C'est un jeune entrepreneur.|Genç bir girişimci.
+techniquement|bi|Techniquement, c'est possible.|Teknik olarak mümkün.
+firme|ek|Il travaille pour une grande firme.|Büyük bir firmada çalışıyor.
+déporter|ta|Des milliers de personnes ont été déportées.|Binlerce kişi sürgün edildi.
+mutiler|vu|La guerre a mutilé de nombreux soldats.|Savaş pek çok askeri sakat bıraktı.
+phoque|hy|Un phoque se repose sur le rocher.|Bir fok kayanın üstünde dinleniyor.
+inondation|do|Les inondations ont détruit les récoltes.|Sel hasadı mahvetti.
+acheminer|ul|On achemine l'aide humanitaire.|İnsani yardım sevk ediliyor.
+conventionnel|ni|Il a des goûts très conventionnels.|Çok alışılmış zevkleri var.
+remédier|ey|Il faut remédier à ce problème.|Bu soruna çare bulmak gerekiyor.
+adoption|ai|Ils ont choisi l'adoption.|Evlat edinmeyi seçtiler.
+atome|bi|La molécule est formée d'atomes.|Molekül atomlardan oluşur.
+manquant|ni|Il y a une pièce manquante.|Eksik bir parça var.
+solidaire|to|Nous sommes solidaires des grévistes.|Grevcilerle dayanışma içindeyiz.
+modification|ds|J'ai fait quelques modifications.|Birkaç değişiklik yaptım.
+regrettable|ni|C'est un incident regrettable.|Esef verici bir olay.
+dégainer|ta|Le cow-boy dégaine son revolver.|Kovboy tabancasını çekiyor.
+finement|yi|Hachez finement l'oignon.|Soğanı ince ince doğrayın.
+frustration|du|Il ressent beaucoup de frustration.|Büyük bir hayal kırıklığı yaşıyor.
+provocant|du|Il a un ton provocant.|Kışkırtıcı bir tonu var.
+soufre|bi|Le soufre sent l'œuf pourri.|Kükürt çürük yumurta gibi kokar.
+traîneau|ul|Le Père Noël arrive en traîneau.|Noel Baba kızakla geliyor.
+assemblage|mz|L'assemblage du meuble est facile.|Mobilyanın montajı kolay.
+aubaine|ek|Cette promotion est une aubaine.|Bu kampanya kaçırılmaz bir fırsat.
+expérimenter|bi|Les chercheurs expérimentent un nouveau vaccin.|Araştırmacılar yeni bir aşıyı deniyor.
+pédale|ul|Appuie sur la pédale de frein.|Fren pedalına bas.
+bouleversant|du|C'est un témoignage bouleversant.|Sarsıcı bir tanıklık.
+buveur|yi|C'est un grand buveur de café.|Çok kahve içen biri.
+corse|dn|Il parle corse avec sa grand-mère.|Büyükannesiyle Korsikaca konuşuyor.
+minorité|to|Il faut protéger les minorités.|Azınlıkları korumak gerekir.
+dôme|sh|Le dôme des Invalides est doré.|Invalides'in kubbesi altın kaplama.
+paillette|gi|Sa robe est couverte de paillettes.|Elbisesi pullarla kaplı.
+dilater|vu|La chaleur dilate les métaux.|Isı metalleri genleştirir.
+explosif|hu|La police a trouvé des explosifs.|Polis patlayıcı buldu.
+joyau|gi|Ce château est un joyau de la Renaissance.|Bu şato Rönesans'ın bir mücevheri.
+instituer|to|Ce prix a été institué en 1903.|Bu ödül 1903'te kuruldu.
+écuyer|ta|L'écuyer accompagne le chevalier.|Silahtar şövalyeye eşlik ediyor.
+confident|ai|Elle est ma confidente.|O benim sırdaşım.
+sécuriser|hu|Il faut sécuriser le site.|Alanı güvence altına almak gerekiyor.
+terrorisme|hu|Le pays lutte contre le terrorisme.|Ülke terörizmle mücadele ediyor.
+cylindre|ni|Ce moteur a quatre cylindres.|Bu motorun dört silindiri var.
+infidèle|ai|Son mari est infidèle.|Kocası sadakatsiz.
+regardant|du|Il est très regardant sur les dépenses.|Harcamalarda çok hesaplı.
+référer|ds|Référez-vous au manuel.|Kılavuza başvurun.
+sondage|to|Selon un sondage, il va gagner.|Bir ankete göre kazanacak.
+défaillir|vu|Elle a failli défaillir de peur.|Korkudan neredeyse bayılıyordu.
+mythologie|ta|J'aime la mythologie grecque.|Yunan mitolojisini severim.
+relater|ds|Le journal relate l'événement.|Gazete olayı anlatıyor.
+antibiotique|vu|Le médecin m'a prescrit des antibiotiques.|Doktor bana antibiyotik yazdı.
+bienfait|vu|Les bienfaits du sport sont connus.|Sporun yararları bilinir.
+déroulement|ze|Il explique le déroulement de la journée.|Günün nasıl geçeceğini açıklıyor.
+journalisme|sa|Elle fait des études de journalisme.|Gazetecilik okuyor.
+seconder|is|Son assistant le seconde.|Asistanı ona yardım ediyor.
+spécifique|ni|C'est un problème spécifique.|Belirli bir sorun.
+inéluctable|ni|La fin était inéluctable.|Son kaçınılmazdı.
+vacant|is|Ce poste est vacant.|Bu kadro boş.
+emprise|du|Il est sous l'emprise de l'alcool.|Alkolün etkisi altında.
+perpétuer|ey|Ils perpétuent la tradition.|Geleneği sürdürüyorlar.
+prospère|ek|C'est une région prospère.|Zengin bir bölge.
+affrontement|ta|Il y a eu des affrontements violents.|Şiddetli çatışmalar oldu.
+aristocrate|ta|Il est né dans une famille d'aristocrates.|Aristokrat bir ailede doğdu.
+déterminé|du|Elle est déterminée à réussir.|Başarmaya kararlı.
+employeur|is|Mon employeur m'a augmenté.|İşverenim maaşıma zam yaptı.
+instance|hu|Le divorce est en instance.|Boşanma süreci devam ediyor.
+jasmin|hy|Le jasmin sent très bon.|Yasemin çok güzel kokar.
+éperdument|du|Il est éperdument amoureux.|Delicesine âşık.
+mousquetaire|ta|Les Trois Mousquetaires est un roman de Dumas.|Üç Silahşorlar, Dumas'nın bir romanıdır.
+engrais|hy|Le fermier met de l'engrais.|Çiftçi gübre atıyor.
+fervent|du|C'est un fervent supporter du club.|Kulübün ateşli bir taraftarı.
+recourir|ey|Il a dû recourir à un avocat.|Bir avukata başvurmak zorunda kaldı.
+avancée|bi|C'est une avancée scientifique majeure.|Büyük bir bilimsel ilerleme.
+idéologie|to|Il défend une idéologie extrême.|Aşırı bir ideolojiyi savunuyor.
+perception|ds|Chacun a sa propre perception.|Herkesin kendi algısı var.
+capitalisme|to|Il critique le capitalisme.|Kapitalizmi eleştiriyor.
+conformer|ey|Il faut se conformer aux règles.|Kurallara uymak gerekir.
+dévaster|do|Le séisme a dévasté la région.|Deprem bölgeyi harap etti.
+intégral|ni|J'ai lu le texte intégral.|Metnin tamamını okudum.
+recréer|ey|Il veut recréer l'ambiance des années 80.|80'lerin havasını yeniden yaratmak istiyor.
+remplacement|is|Elle fait un remplacement de deux mois.|İki aylık vekâlet yapıyor.
+captivité|ta|Il a passé trois ans en captivité.|Üç yıl esarette kaldı.
+empressement|du|Il a accepté avec empressement.|Hevesle kabul etti.
+jésuite|ta|Il a étudié chez les jésuites.|Cizvit okulunda okudu.
+nomination|is|Sa nomination a été annoncée.|Ataması açıklandı.
+catégorique|ds|Sa réponse est catégorique.|Cevabı kesin.
+réalisme|sa|Ce peintre est connu pour son réalisme.|Bu ressam gerçekçiliğiyle tanınır.
+bruyère|hy|La bruyère fleurit en automne.|Funda sonbaharda çiçek açar.
+fiacre|ul|Ils se promènent en fiacre.|Faytonla gezinti yapıyorlar.
+cohérent|ds|Ton raisonnement est cohérent.|Akıl yürütmen tutarlı.
+effluve|do|Les effluves du café remplissent la cuisine.|Kahve kokusu mutfağı dolduruyor.
+nostalgique|du|Il est nostalgique de son enfance.|Çocukluğunu özlüyor.
+autruche|hy|L'autruche ne vole pas.|Devekuşu uçamaz.
+crucial|ni|C'est un moment crucial.|Kritik bir an.
+diffus|ni|Il ressent une douleur diffuse.|Yaygın bir ağrı hissediyor.
+clément|do|L'hiver a été clément.|Kış ılıman geçti.
+icône|sa|Cette actrice est une icône.|Bu oyuncu bir ikon.
+infantile|vu|C'est une maladie infantile.|Bir çocukluk hastalığı.
+rationnel|ds|Il faut rester rationnel.|Akılcı kalmak gerekir.
+répression|to|La répression a été violente.|Baskı şiddetliydi.
+fluide|ni|La circulation est fluide.|Trafik akıcı.
+prometteur|ni|C'est un jeune acteur prometteur.|Umut vadeden genç bir oyuncu.
+synagogue|ta|Ils prient à la synagogue.|Sinagogda dua ediyorlar.
+avancement|is|Il attend son avancement.|Terfisini bekliyor.
+oeuvrer|ey|Il œuvre pour la paix.|Barış için çalışıyor.
+scoop|sa|Le journaliste a un scoop.|Gazetecinin özel bir haberi var.
+catastrophique|ni|La situation est catastrophique.|Durum felaket.
+rondelle|yi|Coupe le citron en rondelles.|Limonu halka halka dilimle.
+inutilement|ni|Ne t'inquiète pas inutilement.|Boş yere endişelenme.
+mangeur|yi|C'est un gros mangeur.|Çok yiyen biri.
+momentanément|ze|Le service est momentanément interrompu.|Hizmet geçici olarak kesildi.
+parvis|sh|Les touristes attendent sur le parvis de Notre-Dame.|Turistler Notre-Dame'ın önündeki meydanda bekliyor.
+émigrer|ul|Ses grands-parents ont émigré en Allemagne.|Büyükanne ve büyükbabası Almanya'ya göç etti.
+donjon|ta|Le donjon domine le château.|Burç şatoya hâkim.
+abonnement|ek|J'ai pris un abonnement au théâtre.|Tiyatroya abone oldum.
+anesthésie|vu|L'opération se fait sous anesthésie.|Ameliyat anestezi altında yapılıyor.
+inédit|sa|C'est un texte inédit de Proust.|Proust'un yayımlanmamış bir metni.
+organique|bi|C'est une matière organique.|Organik bir madde.
+sonorité|sa|J'aime la sonorité de cette langue.|Bu dilin tınısını seviyorum.
+avantageux|ek|C'est une offre avantageuse.|Avantajlı bir teklif.
+christianisme|ta|Le christianisme est né au Moyen-Orient.|Hristiyanlık Orta Doğu'da doğdu.
+dépeindre|sa|L'auteur dépeint la société de son temps.|Yazar kendi döneminin toplumunu betimliyor.
+ardu|ni|C'est une tâche ardue.|Çetin bir görev.
+consultatif|to|C'est un comité consultatif.|Bir danışma kurulu.
+rebut|ev|Ces vieux meubles sont mis au rebut.|Bu eski mobilyalar atıldı.
+temporel|ze|Il faut respecter l'ordre temporel.|Zaman sırasına uymak gerekir.
+unanimité|to|La loi a été votée à l'unanimité.|Yasa oybirliğiyle kabul edildi.
+diligence|ul|Autrefois, on voyageait en diligence.|Eskiden posta arabasıyla yolculuk edilirdi.
+handicap|vu|Il vit avec un handicap.|Bir engelle yaşıyor.
+sucrerie|yi|Les enfants adorent les sucreries.|Çocuklar şekerlemelere bayılır.
+pudique|du|Elle est très pudique.|Çok utangaç.
+roulotte|ul|Les gitans voyagent en roulotte.|Çingeneler atlı karavanla yolculuk eder.
+absoudre|ta|Le prêtre l'a absous de ses péchés.|Papaz onun günahlarını bağışladı.
+censure|to|Le film a été interdit par la censure.|Film sansürle yasaklandı.
+dandy|gi|Il s'habille comme un dandy.|Bir züppe gibi giyiniyor.
+présidentiel|to|L'élection présidentielle a lieu en mai.|Cumhurbaşkanlığı seçimi mayısta.
+rivaliser|ey|Ce vin peut rivaliser avec les meilleurs.|Bu şarap en iyilerle yarışabilir.
+énoncer|ds|Lisez bien l'énoncé du problème.|Problemin metnini dikkatle okuyun.
+équitable|hu|C'est un partage équitable.|Adil bir paylaşım.
+démener|ey|Il se démène pour trouver un travail.|İş bulmak için çırpınıyor.
+verrière|ev|La verrière laisse entrer la lumière.|Cam çatı ışığın girmesine izin veriyor.
+fertile|do|La terre est fertile ici.|Burada toprak verimli.
+ténu|ni|Il y a un lien ténu entre les deux affaires.|İki olay arasında çok ince bir bağ var.
+barbecue|yi|Nous faisons un barbecue dimanche.|Pazar günü mangal yapıyoruz.
+grandissant|ni|Il y a une inquiétude grandissante.|Artan bir endişe var.
+équation|bi|Résous cette équation.|Bu denklemi çöz.
+conjuguer|eg|Conjugue le verbe « être » au présent.|"Être" fiilini şimdiki zamanda çek.
+enthousiasmer|du|Ce projet m'enthousiasme.|Bu proje beni coşturuyor.
+éloquent|ds|C'est un orateur éloquent.|Etkili konuşan bir hatip.
+desservir|ul|Ce bus dessert l'aéroport.|Bu otobüs havalimanına gidiyor.
+dictée|eg|Nous faisons une dictée en classe.|Sınıfta dikte yapıyoruz.
+indéfinissable|ni|Il a un charme indéfinissable.|Tanımlanamaz bir çekiciliği var.
+fortuné|ek|C'est une famille fortunée.|Varlıklı bir aile.
+shopping|ek|Elle fait du shopping le samedi.|Cumartesileri alışveriş yapıyor.
+progressif|ni|Le changement sera progressif.|Değişim aşamalı olacak.
+consulat|to|Je dois aller au consulat pour mon visa.|Vizem için konsolosluğa gitmem gerekiyor.
+significatif|ni|C'est une différence significative.|Anlamlı bir fark.
+géométrie|bi|La géométrie étudie les formes.|Geometri şekilleri inceler.
+faction|to|Deux factions se disputent le pouvoir.|İki hizip iktidar için çekişiyor.
+fondement|ds|Cette rumeur est sans fondement.|Bu söylentinin dayanağı yok.
+rougeâtre|ni|Le ciel est rougeâtre le soir.|Akşam gökyüzü kırmızımsı.
+prévisible|ni|Sa réaction était prévisible.|Tepkisi öngörülebilirdi.
+accidentel|ni|C'était une chute accidentelle.|Kazara bir düşüştü.
+affolement|du|Il n'y a pas de raison d'affolement.|Paniğe gerek yok.
+placement|ek|C'est un placement sûr.|Güvenli bir yatırım.
+tracé|ul|Le tracé de la nouvelle route est validé.|Yeni yolun güzergâhı onaylandı.
+disgrâce|to|Le ministre est tombé en disgrâce.|Bakan gözden düştü.
+délibérer|hu|Le jury délibère.|Jüri müzakere ediyor.
+obstruer|ey|Une voiture obstrue le passage.|Bir araba geçişi tıkıyor.
+psychique|vu|Il souffre de troubles psychiques.|Ruhsal sorunlar yaşıyor.
+malfaiteur|hu|Les malfaiteurs ont été arrêtés.|Suçlular tutuklandı.
+music-hall|sa|Elle chante dans un music-hall.|Bir müzikholde şarkı söylüyor.
+panoplie|ni|Il a toute une panoplie d'outils.|Bütün bir alet takımı var.
+subtilité|ds|Il ne comprend pas les subtilités de la langue.|Dilin inceliklerini anlamıyor.
+exceller|ey|Elle excelle en mathématiques.|Matematikte çok başarılı.
+taxe|ek|Le prix comprend les taxes.|Fiyata vergiler dahil.
+trame|sa|La trame du film est simple.|Filmin olay örgüsü basit.
+lamentation|du|Ses lamentations m'agacent.|Yakınmaları sinirimi bozuyor.
+subjuguer|du|Sa beauté m'a subjugué.|Güzelliği beni büyüledi.
+collision|ul|Il y a eu une collision entre deux voitures.|İki araba çarpıştı.
+veilleur|is|Le veilleur de nuit fait sa ronde.|Gece bekçisi devriye geziyor.
+gradin|sp|Les spectateurs sont assis sur les gradins.|Seyirciler tribün basamaklarında oturuyor.
+anomalie|bi|Les médecins ont détecté une anomalie.|Doktorlar bir anormallik tespit etti.
+demi-siècle|ze|Ils sont mariés depuis un demi-siècle.|Yarım yüzyıldır evliler.
+déshonneur|du|Il préfère la mort au déshonneur.|Şerefsizliğe ölümü tercih eder.
+malhonnête|du|C'est un commerçant malhonnête.|Sahtekâr bir tüccar.
+astucieux|du|C'est une idée astucieuse.|Zekice bir fikir.
+baroque|sa|J'aime la musique baroque.|Barok müziği severim.
+concitoyen|to|Il s'adresse à ses concitoyens.|Yurttaşlarına sesleniyor.
+différencier|ds|Je n'arrive pas à différencier les jumeaux.|İkizleri ayırt edemiyorum.
+méditerranéen|dn|J'aime la cuisine méditerranéenne.|Akdeniz mutfağını severim.
+clergé|ta|Le clergé avait beaucoup de pouvoir.|Ruhban sınıfının büyük gücü vardı.
+réputé|ni|Ce restaurant est réputé pour ses desserts.|Bu restoran tatlılarıyla ünlü.
+étrangeté|ni|L'étrangeté de la situation m'inquiète.|Durumun tuhaflığı beni endişelendiriyor.
+angoissant|du|L'attente est angoissante.|Beklemek kaygı verici.
+assécher|do|On a asséché le marais.|Bataklık kurutuldu.
+frustrer|du|Cet échec l'a frustré.|Bu başarısızlık onu hayal kırıklığına uğrattı.
+délinquant|hu|Il aide les jeunes délinquants.|Suça karışmış gençlere yardım ediyor.
+handicapé|vu|Ces places sont réservées aux handicapés.|Bu yerler engellilere ayrılmış.
+perquisition|hu|La police a fait une perquisition chez lui.|Polis evinde arama yaptı.
+rider|vu|Son front se ride.|Alnı kırışıyor.
+réacteur|bi|Le réacteur de l'avion a pris feu.|Uçağın motoru alev aldı.
+spéculation|ek|La spéculation fait monter les prix.|Spekülasyon fiyatları yükseltiyor.
+automate|bi|Cet automate joue du piano.|Bu otomat piyano çalıyor.
+décomposition|bi|Les feuilles sont en décomposition.|Yapraklar çürüyor.
+ingrédient|yi|Quels sont les ingrédients de ce gâteau ?|Bu pastanın malzemeleri neler?
+néfaste|ni|Le tabac est néfaste pour la santé.|Tütün sağlığa zararlıdır.
+contraction|vu|Elle a des contractions.|Kasılmaları var.
+terrien|do|C'est un grand propriétaire terrien.|Büyük bir toprak sahibi.
+bambin|ai|Le bambin joue dans le sable.|Ufaklık kumda oynuyor.
+décalage|ul|Je souffre du décalage horaire.|Saat farkından etkileniyorum.
+formellement|dl|Il est formellement interdit de fumer.|Sigara içmek kesinlikle yasak.
+navigateur|bi|Ouvre ton navigateur internet.|İnternet tarayıcını aç.
+vogue|gi|Ce style est en vogue.|Bu tarz moda.
+rêvé|ni|C'est l'endroit rêvé pour les vacances.|Tatil için ideal bir yer.
+compère|ai|Il est arrivé avec son compère.|Ahbabıyla geldi.
+informé|ds|Il est bien informé.|İyi haberdar.
+émotionnel|du|C'est un moment très émotionnel.|Çok duygusal bir an.
+accomplissement|du|Ce prix est l'accomplissement de sa carrière.|Bu ödül kariyerinin taçlanması.
+bravoure|ta|Il a fait preuve de bravoure.|Yiğitlik gösterdi.
+laissez-passer|ul|Il faut un laissez-passer pour entrer.|Girmek için geçiş izni gerekiyor.
+blinder|ul|Le président voyage dans une voiture blindée.|Cumhurbaşkanı zırhlı bir arabayla yolculuk ediyor.
+enfanter|vu|Elle a enfanté trois fils.|Üç oğul doğurdu.
+équivaloir|ni|Un kilo équivaut à mille grammes.|Bir kilo bin grama eşittir.
+toxique|bi|Ce produit est toxique.|Bu ürün zehirli.
+acquisition|ek|La société a fait une nouvelle acquisition.|Şirket yeni bir satın alma yaptı.
+navet|sa|Ce film est un vrai navet.|Bu film tam bir rezalet.
+épopée|sa|Il raconte l'épopée de Napoléon.|Napolyon'un destanını anlatıyor.
+délimiter|ey|On a délimité le terrain.|Arazinin sınırları belirlendi.
+paradoxal|ds|C'est une situation paradoxale.|Çelişkili bir durum.
+captif|ta|Les captifs ont été libérés.|Tutsaklar serbest bırakıldı.
+escarpin|gi|Elle porte des escarpins rouges.|Kırmızı topuklu ayakkabılar giyiyor.
+germanique|dn|C'est une langue germanique.|Bir Germen dili.
+surf|sp|Il fait du surf en Bretagne.|Bretanya'da sörf yapıyor.
+surhumain|ni|Il a fait un effort surhumain.|İnsanüstü bir çaba gösterdi.
