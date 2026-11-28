@@ -200,6 +200,26 @@ textarea.json{width:100%;min-height:140px;font-family:ui-monospace,Menlo,monospa
 .confirm{display:inline-flex;gap:8px;align-items:center}
 .empty{text-align:center;padding:50px 10px;color:var(--muted)}
 .empty h3{color:var(--ink);margin-bottom:8px}
+
+/* ---------- aide à l'installation (ana ekrana ekle) */
+.inst{position:fixed;inset:0;z-index:80;background:rgba(38,38,42,.45);animation:fade .2s}
+.inst .box{position:absolute;left:16px;right:16px;background:var(--paper);border-radius:18px;padding:22px 22px 18px;box-shadow:0 20px 50px -20px rgba(0,0,0,.4)}
+.inst.bottom .box{bottom:calc(96px + env(safe-area-inset-bottom))}
+.inst.top .box{top:calc(70px + env(safe-area-inset-top))}
+.inst h3{font-size:22px;margin-bottom:4px}
+.inst ol{margin:14px 0 6px;padding-left:22px}
+.inst li{margin-bottom:9px;font-size:15px}
+.inst li b{white-space:nowrap}
+.inst .sym{display:inline-flex;vertical-align:-4px;width:22px;height:22px;border:1px solid var(--line2);border-radius:6px;align-items:center;justify-content:center;background:#fff;margin:0 2px}
+.inst .sym svg{width:15px;height:15px}
+.inst .tr2{display:block;font-size:12.5px;color:var(--muted)}
+.inst .arrow{position:absolute;width:46px;height:58px;color:var(--paper);animation:nudge 1.4s ease-in-out infinite}
+.inst.bottom .arrow{bottom:calc(30px + env(safe-area-inset-bottom))}
+.inst.top .arrow{top:calc(8px + env(safe-area-inset-top));transform:rotate(180deg)}
+.inst .arrow.right{right:18px} .inst .arrow.center{left:calc(50% - 23px)}
+@keyframes nudge{0%,100%{translate:0 0}50%{translate:0 8px}}
+.inst.top .arrow{animation-name:nudgeup}
+@keyframes nudgeup{0%,100%{translate:0 0}50%{translate:0 -8px}}
 </style>
 </head>
 <body>
@@ -541,7 +561,9 @@ function renderHome(app){
     <div class="foot">
       <span>${c.total} entrées · ${c.fresh} nouvelles · ${c.learning} en cours · ${c.known} acquises</span>
       <span class="spacer"></span><span id="syncline">${Sync.label()}</span>
+      ${Install.canShow() ? `<a href="#" id="instlink">Installer sur l'écran d'accueil</a>` : ""}
     </div>`;
+  const il = $("#instlink"); if (il) il.onclick = ev => { ev.preventDefault(); Install.show(); };
   app.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => startSession(b.dataset.mode));
   const r = $("#resume"); if (r) r.onclick = () => go("session");
 }
@@ -985,6 +1007,78 @@ function doImport(imp, replace){
   toast(replace ? "Données remplacées" : `${k} entrée${k>1?"s":""} mise${k>1?"s":""} à jour`); render();
 }
 
+
+/* ---------------------------------------------------------------- aide « ajouter à l'écran d'accueil » */
+const Install = {
+  evt: null,
+  env(){
+    const ua = navigator.userAgent || "";
+    const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    const android = /Android/.test(ua);
+    let standalone = false; try { standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true; } catch(e){}
+    let framed = false; try { framed = window.self !== window.top; } catch(e){ framed = true; }
+    let browser = "other";
+    if (ios) browser = /CriOS/.test(ua) ? "ios-chrome" : /FxiOS|EdgiOS|OPiOS/.test(ua) ? "ios-other" : "ios-safari";
+    else if (android) browser = /SamsungBrowser/.test(ua) ? "samsung" : /Firefox/.test(ua) ? "android-firefox" : "android-chrome";
+    return { mobile: ios || android, standalone, framed, browser };
+  },
+  canShow(){ const e = this.env(); return e.mobile && !e.standalone && !e.framed; },
+  auto(){
+    if (!this.canShow()) return;
+    const m = lsGet("francais.v1.install", {});
+    if (m.never || (m.later && now() - m.later < 3*DAY)) return;
+    setTimeout(() => { if (!$("#layer").children.length && view !== "session") this.show(); }, 1200);
+  },
+  show(){
+    const e = this.env();
+    const SHARE = `<span class="sym"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg></span>`;
+    const DOTS_H = `<span class="sym"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></span>`;
+    const DOTS_V = `<span class="sym"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span>`;
+    const MENU = `<span class="sym"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>`;
+    const L = (fr, tr) => `<b>${fr}</b><span class="tr2">(Türkçe : « ${tr} »)</span>`;
+    let pos = "top", side = "right", steps = "";
+    if (e.browser === "ios-safari"){
+      pos = "bottom";
+      steps = `<li>Touchez ${DOTS_H} en bas à droite <span class="tr2">(ancien iOS : touchez directement ${SHARE} en bas au centre)</span></li>
+               <li>Touchez ${SHARE} ${L("Partager", "Paylaş")}</li>
+               <li>Faites défiler et touchez ${L("Sur l'écran d'accueil", "Ana Ekrana Ekle")}</li>
+               <li>Touchez <b>Ajouter</b> en haut à droite</li>`;
+    } else if (e.browser === "ios-chrome"){
+      steps = `<li>Touchez ${SHARE} en haut à droite, dans la barre d'adresse</li>
+               <li>Touchez ${L("Sur l'écran d'accueil", "Ana Ekrana Ekle")}</li>
+               <li>Touchez <b>Ajouter</b></li>`;
+    } else if (e.browser === "ios-other"){
+      pos = "bottom"; side = "center";
+      steps = `<li>Ouvrez cette page dans <b>Safari</b></li><li>Puis ${DOTS_H} → ${SHARE} ${L("Partager","Paylaş")} → ${L("Sur l'écran d'accueil","Ana Ekrana Ekle")}</li>`;
+    } else if (e.browser === "samsung"){
+      pos = "bottom";
+      steps = `<li>Touchez ${MENU} en bas à droite</li>
+               <li>Touchez ${L("Ajouter la page à", "Sayfayı ekle")} → ${L("Écran d'accueil", "Ana ekran")}</li>`;
+    } else {
+      steps = `<li>Touchez ${DOTS_V} en haut à droite</li>
+               <li>Touchez ${L("Ajouter à l'écran d'accueil", "Ana ekrana ekle")} <span class="tr2">ou ${L("Installer l'application", "Uygulamayı yükle")}</span></li>
+               <li>Confirmez avec <b>Installer</b> / <b>Ajouter</b></li>`;
+    }
+    const ARROW = `<svg class="arrow ${side}" viewBox="0 0 46 58" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v46M8 36l15 16 15-16"/></svg>`;
+    $("#layer").innerHTML = `<div class="inst ${pos}" id="inst">
+      <div class="box" role="dialog" aria-label="Installer l'application">
+        <div class="eyebrow">Installer Français</div>
+        <h3>Ajoutez l'appli à votre écran d'accueil</h3>
+        <p class="small muted" style="margin:0">Elle s'ouvrira en plein écran, même hors ligne. Vos mots restent sur ce téléphone.</p>
+        ${this.evt ? `<div class="row" style="margin-top:16px"><button class="btn primary" id="instgo">Installer maintenant</button></div><p class="small muted" style="margin:12px 0 0">ou manuellement :</p>` : ""}
+        <ol>${steps}</ol>
+        <div class="row" style="margin-top:8px"><button class="btn ghost small" id="instnever">Ne plus afficher</button><span class="spacer"></span><button class="btn dark" id="instlater">Compris</button></div>
+      </div>${ARROW}</div>`;
+    const close = (k) => { if (k) { const m = lsGet("francais.v1.install", {}); m[k] = k === "never" ? true : now(); lsSet("francais.v1.install", m); } closeModal(); };
+    $("#instlater").onclick = () => close("later");
+    $("#instnever").onclick = () => close("never");
+    $("#inst").onclick = ev => { if (ev.target.id === "inst") close("later"); };
+    const go = $("#instgo"); if (go) go.onclick = async () => { try { this.evt.prompt(); await this.evt.userChoice; } catch(err){} this.evt = null; close("never"); };
+  },
+};
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); Install.evt = e; });
+window.addEventListener("appinstalled", () => { lsSet("francais.v1.install", { never:true }); closeModal(); });
+
 /* ---------------------------------------------------------------- démarrage */
 function renderError(app){ app.innerHTML = `<div class="empty"><h3>Le dictionnaire de base n'a pas pu être chargé.</h3><p>Rechargez la page. Vos propres mots et votre progression restent enregistrés.</p></div>`; }
 async function boot(){
@@ -996,7 +1090,7 @@ async function boot(){
   } catch(e){ console.error(e); view = "erreur"; }
   seedReady = true; touched();
   route(); render();
-  Sync.init(); initTTS();
+  Sync.init(); initTTS(); Install.auto();
 }
 boot();
 // Ana ekrana eklenen sürüm (GitHub Pages vb.): çevrimdışı çalışma + kalıcı depolama isteği
