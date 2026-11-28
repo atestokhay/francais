@@ -211,6 +211,13 @@ textarea.json{width:100%;min-height:140px;font-family:ui-monospace,Menlo,monospa
 .empty h3{color:var(--ink);margin-bottom:8px}
 
 /* ---------- aide à l'installation (ana ekrana ekle) */
+.welcome h3{font-size:26px;margin:6px 0 6px}
+.welcome ul{list-style:none;padding:0;margin:16px 0 18px;display:grid;gap:12px}
+.welcome li{display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:15px;line-height:1.45}
+.welcome li .ic{font-family:var(--serif);font-size:20px;color:var(--bord);text-align:center;line-height:1.1}
+.welcome li b{font-weight:600}
+.welcome .never{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);cursor:pointer}
+.welcome .never input{width:18px;height:18px;accent-color:var(--bord)}
 .inst{position:fixed;inset:0;z-index:80;background:rgba(38,38,42,.45);animation:fade .2s}
 .inst .box{position:absolute;left:16px;right:16px;background:var(--paper);border-radius:18px;padding:22px 22px 18px;box-shadow:0 20px 50px -20px rgba(0,0,0,.4)}
 .inst.bottom .box{bottom:calc(96px + env(safe-area-inset-bottom))}
@@ -307,7 +314,7 @@ function applyLang(){
   const bs = document.querySelector(".brand small"); if (bs) bs.textContent = T("carnet personnel","kişisel defter");
   drawLang();
 }
-function setLang(l){ if (l === LANG) return; LANG = l; try { localStorage.setItem("francais.v1.lang", l); } catch(e){} applyLang(); _cache = null; if (seedReady) render(); }
+function setLang(l){ if (l === LANG) return; LANG = l; try { localStorage.setItem("francais.v1.lang", l); } catch(e){} applyLang(); _cache = null; if (seedReady) render(); if (Welcome.open) Welcome.show(); }
 const FLAG_FR = `<svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#002654"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE1126"/></svg>`;
 const FLAG_TR = `<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#E30A17"/><circle cx="10.5" cy="10" r="5" fill="#fff"/><circle cx="11.75" cy="10" r="4" fill="#E30A17"/><polygon fill="#fff" points="14.6,10 17.86,8.94 17.86,5.51 19.87,8.29 23.13,7.23 21.12,10 23.13,12.77 19.87,11.71 17.86,14.49 17.86,11.06"/></svg>`;
 function drawLang(){
@@ -625,8 +632,10 @@ function renderHome(app){
     <div class="foot">
       <span>${T(`${c.total} entrées · ${c.fresh} nouvelles · ${c.learning} en cours · ${c.known} acquises`, `${c.total} kayıt · ${c.fresh} yeni · ${c.learning} öğreniliyor · ${c.known} öğrenildi`)}</span>
       <span class="spacer"></span><span id="syncline">${Sync.label()}</span>
+      <a href="#" id="welclink">${T("Que puis-je faire ici ?","Bu sitede neler yapabilirim?")}</a>
       ${Install.canShow() ? `<a href="#" id="instlink">${T("Installer sur l'écran d'accueil","Ana ekrana ekle")}</a>` : ""}
     </div>`;
+  $("#welclink").onclick = ev => { ev.preventDefault(); Welcome.show(); };
   const il = $("#instlink"); if (il) il.onclick = ev => { ev.preventDefault(); Install.show(); };
   app.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => startSession(b.dataset.mode));
   const r = $("#resume"); if (r) r.onclick = () => go("session");
@@ -1072,6 +1081,37 @@ function doImport(imp, replace){
 }
 
 
+/* ---------------------------------------------------------------- présentation à l'ouverture */
+const Welcome = {
+  open: false,
+  auto(){ if (lsGet("francais.v1.welcome", {}).never) return false; this.show(); return true; },
+  show(){
+    this.open = true;
+    const items = [
+      ["≈", T("<b>~2000 mots</b> avec traduction turque et phrases d'exemple.","Türkçe anlamları ve örnek cümleleriyle <b>~2000 Fransızca kelime</b>.")],
+      ["↻", T("<b>Révision espacée</b> : un mot difficile revient demain, un mot facile dans une semaine.","<b>Aralıklı tekrar</b>: zorlandığın kelime yarın, kolay bulduğun 1 hafta sonra tekrar karşına çıkar.")],
+      ["4", T("<b>4 modes</b> depuis l'accueil : Révision 20/80 (mots à revoir) et Mixte 50/100 (nouveaux + à revoir).","Ana sayfada <b>4 mod</b>: Tekrar 20/80 (sadece tekrar zamanı gelenler), Karma 50/100 (yeni + tekrar).")],
+      ["D", T("<b>Dictionnaire</b> : cherchez en français ou en turc, passez d'un mot à sa famille d'un toucher.","<b>Sözlük</b>: Fransızca ya da Türkçe ara; bir kelimeden türevlerine tek dokunuşla geç.")],
+      ["+", T("<b>Ajoutez vos propres mots</b>, exemples et notes.","<b>Kendi kelimelerini</b>, örnek cümlelerini ve notlarını ekle.")],
+      ["◎", T("<b>Gratuit, sans inscription.</b> Vos données restent dans ce navigateur — exportez une sauvegarde de temps en temps (Statistiques).","<b>Ücretsiz, üyelik yok.</b> İlerlemen sadece bu tarayıcıda saklanır; ara sıra İstatistik'ten yedek alabilirsin.")],
+    ];
+    $("#layer").innerHTML = `<div class="overlay" id="wov"><div class="modal welcome" role="dialog" aria-label="${T("Bienvenue","Hoş geldin")}">
+      <div class="eyebrow">${T("Bienvenue sur Français","Français'ye hoş geldin")}</div>
+      <h3>${T("Que pouvez-vous faire ici ?","Bu sitede neler yapabilirsin?")}</h3>
+      <p class="small muted" style="margin:0">${T("Un carnet de vocabulaire français pour les turcophones, qui vous fait réviser au bon moment.","Türkçe konuşanlar için, kelimeleri doğru zamanda tekrar ettiren bir Fransızca kelime defteri.")}</p>
+      <ul>${items.map(([i,t])=>`<li><span class="ic">${i}</span><span>${t}</span></li>`).join("")}</ul>
+      <p class="small muted" style="margin:0 0 16px">${T("Pour commencer : choisissez <b>Mixte — 50</b> sur l'accueil. Langue de l'interface : drapeaux en haut à droite.","Başlamak için ana sayfada <b>Karma — 50</b>'yi seç. Arayüz dilini sağ üstteki bayraklardan değiştirebilirsin.")}</p>
+      <div class="row"><label class="never"><input type="checkbox" id="wnever"> ${T("Ne plus afficher","Bir daha gösterme")}</label><span class="spacer"></span><button class="btn primary" id="wok">${T("Commencer","Başla")}</button></div>
+    </div></div>`;
+    const close = () => {
+      if ($("#wnever").checked) lsSet("francais.v1.welcome", { never:true, t:now() });
+      this.open = false; closeModal(); Install.auto(800);
+    };
+    $("#wok").onclick = close;
+    $("#wov").onclick = e => { if (e.target.id === "wov") close(); };
+  },
+};
+
 /* ---------------------------------------------------------------- aide « ajouter à l'écran d'accueil » */
 const Install = {
   evt: null,
@@ -1087,11 +1127,11 @@ const Install = {
     return { mobile: ios || android, standalone, framed, browser };
   },
   canShow(){ const e = this.env(); return e.mobile && !e.standalone && !e.framed; },
-  auto(){
-    if (!this.canShow()) return;
+  auto(delay = 2400){
+    if (!this.canShow() || this.done) return;
     const m = lsGet("francais.v1.install", {});
     if (m.never || (m.later && now() - m.later < 3*DAY)) return;
-    setTimeout(() => { if (!$("#layer").children.length && view !== "session") this.show(); }, 2400);
+    setTimeout(() => { if (!this.done && !$("#layer").children.length && view !== "session"){ this.done = true; this.show(); } }, delay);
   },
   show(){
     const e = this.env();
@@ -1175,7 +1215,8 @@ async function boot(){
   } catch(e){ console.error(e); view = "erreur"; }
   seedReady = true; touched();
   route(); render(); hideSplash();
-  Sync.init(); initTTS(); Install.auto();
+  Sync.init(); initTTS();
+  if (!Welcome.auto()) Install.auto();
 }
 boot();
 // Ana ekrana eklenen sürüm (GitHub Pages vb.): çevrimdışı çalışma + kalıcı depolama isteği
