@@ -527,6 +527,9 @@ for u in unmatched: print("  CÜMLE→FİİL:", u)
 from collections import Counter
 print(Counter(c["type"] for c in cards.values()))
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from grammar import apply as apply_gender
+print("sans genre:", apply_gender(cards.values()))
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps({"version": 1, "cards": [cards[i] for i in order]}, ensure_ascii=False, separators=(",", ":")),
                encoding="utf-8")

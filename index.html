@@ -107,6 +107,10 @@ h3{font-size:18px}
 .card .meta{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .tag.type{color:var(--bord)}
+.gb{display:inline-block;text-transform:none;font-size:11px;font-weight:600;letter-spacing:.04em;line-height:1;padding:4px 7px 3px;border-radius:6px;border:1px solid var(--line2);color:var(--ink);background:#fff;vertical-align:1px;margin-left:6px;white-space:nowrap}
+.gb.g-f{color:var(--bord);border-color:rgba(122,28,46,.35)}
+.gb.g-m{color:#3b4a63;border-color:rgba(59,74,99,.35)}
+.item .gb{margin-left:0;margin-right:6px;padding:3px 5px 2px;font-size:10px}
 .word{font-family:var(--serif);font-weight:400;font-size:clamp(34px,7vw,54px);line-height:1.08;letter-spacing:-.015em;margin:44px 0 10px;text-align:center;word-break:break-word}
 .word.long{font-size:clamp(26px,5vw,38px)}
 .reveal{margin:30px auto 0;display:block}
@@ -300,6 +304,47 @@ const TAG_TR = { "Mes verbes":"Fiillerim", "Familles de mots":"Kelime aileleri",
   "Assaisonnement":"Baharat", "Emballages":"Ambalaj", "Verbes":"Fiiller", "Defter — ma liste":"Defter — listem", "Defter — base":"Defter — temel",
   "Defter — avancé B1-B2":"Defter — ileri B1-B2", "Sans catégorie":"Kategorisiz" };
 function tagL(t){ if (LANG !== "tr") return t; return String(t).split(" · ").map(p => TAG_TR[p] || p).join(" · "); }
+/* groupes verbaux & genre */
+const IR3 = ["venir","tenir","partir","sortir","ouvrir","offrir","couvrir","souffrir","courir","dormir","sentir","servir","mourir","mentir","cueillir","fuir","acquérir","conquérir","vêtir","bouillir","quérir"];
+function verbGroupOne(w){
+  let multi; w = w.toLowerCase().replace(/\(.*?\)/g," ").trim().replace(/^(se |s'|s’)/,"").split(/\s+/), multi = w.length > 1; w = w[0].replace(/[^a-zàâçéèêëîïôûùüÿœæ'-]/g,"");
+  if (!w) return null;
+  if (w === "être" || w === "avoir") return multi ? null : 0;
+  if (w === "aller") return 3;
+  if (/er$/.test(w)) return 1;
+  if (/oir$/.test(w) || /re$/.test(w)) return 3;
+  if (/ir$/.test(w)) return IR3.some(r => w.endsWith(r)) ? 3 : 2;
+  return null;
+}
+function verbGroup(fr){
+  const gs = [...new Set(String(fr).split("/").map(verbGroupOne).filter(x => x !== null))];
+  return gs;
+}
+function genderOf(c){
+  if (c.g) return c.g;
+  const s = String(c.fr||"").toLowerCase(), gs = new Set();
+  for (const p of s.split("/")){ const q = p.trim(); if (/^(le|un)\b/.test(q)) gs.add("m"); else if (/^(la|une)\b/.test(q)) gs.add("f"); }
+  if (!gs.size) return null;
+  if (gs.size === 2 || /\((e|ne|euse|rice|ère|le)\)/.test(s)) return "mf";
+  return [...gs][0];
+}
+function gramBadge(c){
+  if (c.type === "verbe"){
+    const gs = verbGroup(c.fr); if (!gs.length) return "";
+    if (gs.length === 1 && gs[0] === 0) return `<span class="gb" title="${T("verbe auxiliaire","yardımcı fiil")}">${T("auxiliaire","yardımcı fiil")}</span>`;
+    const nums = gs.filter(g=>g).sort();
+    const lbl = LANG === "tr" ? nums.map(n=>n+".").join(" / ") + " grup" : nums.map(n => n===1?"1er":n+"e").join(" / ") + " groupe";
+    return `<span class="gb" title="${T("groupe du verbe","fiil grubu")}">${lbl}</span>`;
+  }
+  if (c.type === "nom"){
+    const g = genderOf(c); if (!g) return "";
+    const pl = g.endsWith("pl"), base = g.replace("pl","");
+    const txt = (base === "mf" ? "m / f" : base) + (pl ? " pl" : "");
+    const tip = (base === "m" ? T("masculin","eril") : base === "f" ? T("féminin","dişil") : T("masculin et féminin","eril ve dişil")) + (pl ? T(" pluriel"," çoğul") : "");
+    return `<span class="gb g-${base === "mf" ? "x" : base}" title="${tip}">${txt}</span>`;
+  }
+  return "";
+}
 function applyLang(){
   TYPES = T({ verbe:"verbe", nom:"nom", adjectif:"adjectif", adverbe:"adverbe", expression:"expression", connecteur:"préposition / conjonction", pronom:"pronom", nombre:"nombre", article:"article", phrase:"phrase" },
             { verbe:"fiil", nom:"isim", adjectif:"sıfat", adverbe:"zarf", expression:"kalıp / ifade", connecteur:"edat / bağlaç", pronom:"zamir", nombre:"sayı", article:"tanımlık", phrase:"cümle" });
@@ -695,7 +740,7 @@ function renderSession(app){
     </div>
     <div class="card">
       <div class="meta">
-        <span><span class="tag type">${esc(TYPES[c.type]||c.type||"")}</span>${!s?` <span class="tag">· ${STATUS_FR.new}</span>`:""}</span>
+        <span><span class="tag type">${esc(TYPES[c.type]||c.type||"")}</span>${gramBadge(c)}${!s?` <span class="tag">· ${STATUS_FR.new}</span>`:""}</span>
         <span class="row" style="gap:2px">${TTS?`<button class="iconbtn" id="say" title="${T("Écouter","Dinle")}">${ICON.speak}</button>`:""}<button class="iconbtn" id="edit" title="${T("Modifier","Düzenle")}">${ICON.edit}</button></span>
       </div>
       <div class="word ${c.fr.length>26?"long":""}">${esc(c.fr)}</div>
@@ -747,7 +792,7 @@ function openPeek(id){
   const c = getCard(id); if (!c) return;
   const s = srsOf(id);
   $("#layer").innerHTML = `<div class="overlay" id="ov"><div class="modal detail" role="dialog">
-    <div class="row"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span><span class="spacer"></span>
+    <div class="row"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${gramBadge(c)}<span class="spacer"></span>
       ${TTS?`<button class="iconbtn" id="psay">${ICON.speak}</button>`:""}<button class="iconbtn" id="pclose">${ICON.close}</button></div>
     <div class="word">${esc(c.fr)}</div>
     <div class="tr">${esc(c.tr)}</div>
@@ -801,7 +846,7 @@ function drawList(){
       <div class="item" data-open="${esc(c.id)}">
         <span class="f">${esc(c.fr)}</span>
         <span class="m">${esc(c.tr)}</span>
-        <span class="s">${esc(TYPES[c.type]||c.type)}<span class="st st-${st}" title="${STATUS_FR[st]}"></span></span>
+        <span class="s">${gramBadge(c)}${esc(TYPES[c.type]||c.type)}<span class="st st-${st}" title="${STATUS_FR[st]}"></span></span>
       </div>`; }).join("")}</div>
     ${list.length > shown.length ? `<div class="row" style="justify-content:center;margin-top:16px"><button class="btn" id="more">${T("Afficher plus","Daha fazla göster")} (${list.length-shown.length})</button></div>` : ""}
     ${!list.length ? `<div class="empty"><h3>${T("Aucun résultat","Sonuç yok")}</h3><p>${T(`Essayez un autre mot, ou <a href="#" data-go="ajouter">ajoutez-le</a>.`, `Başka bir kelime dene ya da <a href="#" data-go="ajouter">ekle</a>.`)}</p></div>` : ""}`;
@@ -820,7 +865,7 @@ function renderDetail(app){
       <div class="row"><button class="btn ghost" id="back">← ${T("Retour","Geri")}</button>${session && session.i < session.ids.length ? `<button class="btn ghost" data-go="session">${T("Reprendre la session","Oturuma dön")}</button>` : ""}<span class="spacer"></span>
         ${TTS?`<button class="iconbtn" id="say" title="${T("Écouter","Dinle")}">${ICON.speak}</button>`:""}
         <button class="btn" id="edit">${T("Modifier","Düzenle")}</button></div>
-      <div class="row" style="margin-top:22px;gap:8px"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${(c.tags||[]).map(t=>`<span class="tag">· ${esc(tagL(t))}</span>`).join("")}</div>
+      <div class="row" style="margin-top:22px;gap:8px"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${gramBadge(c)}${(c.tags||[]).map(t=>`<span class="tag">· ${esc(tagL(t))}</span>`).join("")}</div>
       <div class="word">${esc(c.fr)}</div>
       <div class="tr">${esc(c.tr)}</div>
       ${c.note?`<div class="note">${esc(c.note)}</div>`:""}
@@ -900,6 +945,8 @@ function renderEdit(app){
         <div class="field"><label for="tr">${T("Turc","Türkçe")}</label><input id="tr" value="${esc(draft.tr)}" placeholder="${T("ex.","ör.")} hatırlamak" required></div>
         <div class="field"><label for="type">${T("Type","Tür")}</label><select id="type">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${draft.type===k?"selected":""}>${v}</option>`).join("")}</select></div>
       </div>
+      <div class="field" id="gfield" style="${draft.type==="nom"?"":"display:none"}"><label for="gen">${T("Genre","Cinsiyet")}</label><select id="gen">
+        ${[["",T("automatique (d'après l'article)","otomatik (artikelden)")],["m",T("masculin (m)","eril (m)")],["f",T("féminin (f)","dişil (f)")],["mf",T("masculin et féminin (m / f)","eril ve dişil (m / f)")],["mpl",T("masculin pluriel","eril çoğul")],["fpl",T("féminin pluriel","dişil çoğul")]].map(([k,v])=>`<option value="${k}" ${(draft.g||"")===k?"selected":""}>${v}</option>`).join("")}</select></div>
       <div class="field"><label for="tags">${T("Catégories","Kategoriler")} <span style="text-transform:none;letter-spacing:0;font-weight:400">(${T("séparées par des virgules","virgülle ayır")})</span></label>
         <input id="tags" list="taglist" value="${esc((draft.tags||[]).join(", "))}" placeholder="${T("ex. Voyage, Émotions","ör. Seyahat, Duygular")}"><datalist id="taglist">${tags.map(t=>`<option value="${esc(t)}">`).join("")}</datalist></div>
       <div class="field"><label>${T("Mots liés","İlişkili kelimeler")} <span style="text-transform:none;letter-spacing:0;font-weight:400">(${T("facultatif — le lien est ajouté dans les deux sens","isteğe bağlı — bağlantı iki yönlü eklenir")})</span></label>
@@ -910,7 +957,7 @@ function renderEdit(app){
       <div class="row"><button class="btn primary" type="submit">${existing?T("Enregistrer","Kaydet"):T("Ajouter au dictionnaire","Sözlüğe ekle")}</button>${!existing?`<span class="small muted">${T("Entrée ↵ pour enregistrer","Kaydetmek için Enter ↵")}</span>`:""}</div>
     </form>`;
   const syncDraft = () => {
-    draft.fr = $("#fr").value; draft.tr = $("#tr").value; draft.type = $("#type").value; draft.note = $("#note").value;
+    draft.fr = $("#fr").value; draft.tr = $("#tr").value; draft.type = $("#type").value; draft.note = $("#note").value; draft.g = $("#gen").value;
     draft.tags = $("#tags").value.split(",").map(s=>s.trim()).filter(Boolean);
     draft.ex = [...app.querySelectorAll(".exrow")].map(r => ({ fr: r.children[0].value, tr: r.children[1].value }));
   };
@@ -929,6 +976,7 @@ function renderEdit(app){
   };
   drawRel(); drawEx(); checkDup();
   $("#fr").oninput = checkDup;
+  $("#type").onchange = e => { $("#gfield").style.display = e.target.value === "nom" ? "" : "none"; };
   $("#addex").onclick = () => { syncDraft(); draft.ex.push({fr:"",tr:""}); drawEx(); app.querySelector(".exrow:last-child input").focus(); };
   $("#relq").oninput = e => {
     const q = fold(e.target.value).trim();
@@ -945,7 +993,7 @@ function renderEdit(app){
     const fr = draft.fr.trim(), tr = draft.tr.trim();
     if (!fr || !tr){ toast(T("Le français et le turc sont obligatoires","Fransızca ve Türkçe alanları zorunlu")); return; }
     const card = { id: editId || newId(), fr: fr.replace(/\s+/g," "), tr, type: draft.type, tags: draft.tags,
-                   rel: [...new Set(draft.rel)].filter(getCard), ex: draft.ex.map(x=>({fr:x.fr.trim(),tr:x.tr.trim()})).filter(x=>x.fr), note: draft.note.trim() };
+                   rel: [...new Set(draft.rel)].filter(getCard), ...(draft.type==="nom" && draft.g ? { g: draft.g } : {}), ex: draft.ex.map(x=>({fr:x.fr.trim(),tr:x.tr.trim()})).filter(x=>x.fr), note: draft.note.trim() };
     const before = existing ? (existing.rel||[]) : [];
     const patch = { card };
     if (!existing) patch.created = now();
