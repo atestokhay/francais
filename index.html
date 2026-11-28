@@ -35,6 +35,14 @@ header.top{display:flex;align-items:baseline;justify-content:space-between;gap:1
 .brand i{font-weight:400;color:var(--ink)}
 .brand small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:6px}
 nav.tabs{display:flex;gap:4px}
+.hright{display:flex;align-items:center;gap:18px;align-self:center}
+.lang{display:flex;flex-direction:column;align-items:center;gap:5px}
+.lang-l{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;line-height:1}
+.flags{display:flex;gap:6px}
+.flag{width:30px;height:20px;padding:0;border:0;border-radius:4px;overflow:hidden;background:none;opacity:.45;outline:1px solid var(--line2);outline-offset:0;transition:opacity .15s, outline-color .15s}
+.flag svg{display:block;width:100%;height:100%}
+.flag:hover{opacity:.8}
+.flag.on{opacity:1;outline:2px solid var(--bord);outline-offset:2px}
 nav.tabs button{background:none;border:0;padding:8px 12px;border-radius:999px;color:var(--ink2);font-size:14px;font-weight:500}
 nav.tabs button:hover{background:var(--paper)}
 nav.tabs button.on{background:var(--ink);color:var(--paper)}
@@ -248,7 +256,7 @@ textarea.json{width:100%;min-height:140px;font-family:ui-monospace,Menlo,monospa
 <div class="wrap">
   <header class="top">
     <div class="brand" data-go="accueil">Fran<i>ç</i>ais<small>carnet personnel</small></div>
-    <nav class="tabs" id="tabs"></nav>
+    <div class="hright"><nav class="tabs" id="tabs"></nav><div class="lang" id="lang"></div></div>
   </header>
   <main id="app"><p class="muted">Chargement…</p></main>
   <footer class="credit-foot">Une production d'<b>Ateş Tokhay</b></footer>
@@ -268,20 +276,47 @@ const DAY = 864e5, MIN = 6e4;
 const LADDER = [1, 3, 7, 14, 30, 60];           // jours
 const KNOWN_LEVEL = 3;                           // ≥ 14 jours = acquis
 const HIST_MAX = 40;
-const TYPES = { verbe:"verbe", nom:"nom", adjectif:"adjectif", adverbe:"adverbe", expression:"expression", connecteur:"préposition / conjonction", pronom:"pronom", nombre:"nombre", article:"article", phrase:"phrase" };
-const TYPES_PL = { verbe:"Verbes", nom:"Noms", adjectif:"Adjectifs", adverbe:"Adverbes", expression:"Expressions", connecteur:"Prépositions & conjonctions", pronom:"Pronoms", nombre:"Nombres", article:"Articles", phrase:"Phrases" };
+/* ---------------------------------------------------------------- langue de l'interface (fr / tr) */
+let LANG = (() => { try { return localStorage.getItem("francais.v1.lang") === "tr" ? "tr" : "fr"; } catch(e){ return "fr"; } })();
+const T = (fr, tr) => LANG === "tr" ? tr : fr;
+const LOC = () => LANG === "tr" ? "tr-TR" : "fr-FR";
+let TYPES, TYPES_PL, STATUS_FR, NAV;
 const MODES = [
-  { id:"r20",  n:20,  kind:"review", title:"Révision",  desc:"Seulement les mots à revoir" },
-  { id:"m50",  n:50,  kind:"mix",    title:"Mixte",     desc:"Nouveaux, en cours et à revoir" },
-  { id:"r80",  n:80,  kind:"review", title:"Révision",  desc:"Seulement les mots à revoir" },
-  { id:"m100", n:100, kind:"mix",    title:"Mixte",     desc:"Nouveaux, en cours et à revoir" },
+  { id:"r20",  n:20,  kind:"review" }, { id:"m50",  n:50,  kind:"mix" },
+  { id:"r80",  n:80,  kind:"review" }, { id:"m100", n:100, kind:"mix" },
 ];
-const RATINGS = [
-  { label:"Je ne savais pas", key:"1" },
-  { label:"Difficile",        key:"2" },
-  { label:"Bien",             key:"3" },
-  { label:"Facile",           key:"4" },
-];
+const RATINGS = [ { key:"1" }, { key:"2" }, { key:"3" }, { key:"4" } ];
+const TAG_TR = { "Mes verbes":"Fiillerim", "Familles de mots":"Kelime aileleri", "Relations":"İlişkiler", "Émotions":"Duygular",
+  "Caractère":"Karakter", "Professions":"Meslekler", "Cuisine":"Mutfak", "Santé":"Sağlık", "Éducation & Science":"Eğitim & Bilim",
+  "Droit & Sécurité":"Hukuk & Güvenlik", "Art & Médias":"Sanat & Medya", "Gastronomie":"Gastronomi", "Commerce & Services":"Ticaret & Hizmet",
+  "Aliments":"Yiyecekler", "Boissons":"İçecekler", "Légumes":"Sebzeler", "Fruits":"Meyveler", "Cuisson":"Pişirme", "Ustensiles":"Mutfak gereçleri",
+  "Assaisonnement":"Baharat", "Emballages":"Ambalaj", "Verbes":"Fiiller", "Defter — ma liste":"Defter — listem", "Defter — base":"Defter — temel",
+  "Defter — avancé B1-B2":"Defter — ileri B1-B2", "Sans catégorie":"Kategorisiz" };
+function tagL(t){ if (LANG !== "tr") return t; return String(t).split(" · ").map(p => TAG_TR[p] || p).join(" · "); }
+function applyLang(){
+  TYPES = T({ verbe:"verbe", nom:"nom", adjectif:"adjectif", adverbe:"adverbe", expression:"expression", connecteur:"préposition / conjonction", pronom:"pronom", nombre:"nombre", article:"article", phrase:"phrase" },
+            { verbe:"fiil", nom:"isim", adjectif:"sıfat", adverbe:"zarf", expression:"kalıp / ifade", connecteur:"edat / bağlaç", pronom:"zamir", nombre:"sayı", article:"tanımlık", phrase:"cümle" });
+  TYPES_PL = T({ verbe:"Verbes", nom:"Noms", adjectif:"Adjectifs", adverbe:"Adverbes", expression:"Expressions", connecteur:"Prépositions & conjonctions", pronom:"Pronoms", nombre:"Nombres", article:"Articles", phrase:"Phrases" },
+               { verbe:"Fiiller", nom:"İsimler", adjectif:"Sıfatlar", adverbe:"Zarflar", expression:"Kalıplar", connecteur:"Edatlar & bağlaçlar", pronom:"Zamirler", nombre:"Sayılar", article:"Tanımlıklar", phrase:"Cümleler" });
+  STATUS_FR = T({ new:"nouveau", learning:"en cours", known:"acquis", due:"à revoir" }, { new:"yeni", learning:"öğreniliyor", known:"öğrenildi", due:"tekrar zamanı" });
+  NAV = [ ["accueil",T("Accueil","Ana sayfa"),"A"], ["dictionnaire",T("Dictionnaire","Sözlük"),"D"], ["ajouter",T("Ajouter","Ekle"),"+"], ["statistiques",T("Statistiques","İstatistik"),"S"] ];
+  MODES.forEach(m => m.title = m.kind === "mix" ? T("Mixte","Karma") : T("Révision","Tekrar"));
+  [T("Je ne savais pas","Bilemedim"), T("Difficile","Zorlandım"), T("Bien","Hatırladım"), T("Facile","Kolaydı")].forEach((l,i) => RATINGS[i].label = l);
+  document.documentElement.lang = LANG;
+  const sp = document.querySelector("#splash .sub"); if (sp) sp.textContent = T("carnet personnel","kişisel defter");
+  const bs = document.querySelector(".brand small"); if (bs) bs.textContent = T("carnet personnel","kişisel defter");
+  drawLang();
+}
+function setLang(l){ if (l === LANG) return; LANG = l; try { localStorage.setItem("francais.v1.lang", l); } catch(e){} applyLang(); _cache = null; if (seedReady) render(); }
+const FLAG_FR = `<svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#002654"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE1126"/></svg>`;
+const FLAG_TR = `<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#E30A17"/><circle cx="10.5" cy="10" r="5" fill="#fff"/><circle cx="11.75" cy="10" r="4" fill="#E30A17"/><polygon fill="#fff" points="14.6,10 17.86,8.94 17.86,5.51 19.87,8.29 23.13,7.23 21.12,10 23.13,12.77 19.87,11.71 17.86,14.49 17.86,11.06"/></svg>`;
+function drawLang(){
+  const el = document.getElementById("lang"); if (!el) return;
+  el.innerHTML = `<span class="lang-l">${T("Langue","Dil")}</span><span class="flags">
+    <button class="flag ${LANG==="fr"?"on":""}" data-lang="fr" title="Français" aria-label="Français" aria-pressed="${LANG==="fr"}">${FLAG_FR}</button>
+    <button class="flag ${LANG==="tr"?"on":""}" data-lang="tr" title="Türkçe" aria-label="Türkçe" aria-pressed="${LANG==="tr"}">${FLAG_TR}</button></span>`;
+  el.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => setLang(b.dataset.lang));
+}
 const LS_USER = "francais.v1.user", LS_SESSION = "francais.v1.session", LS_META = "francais.v1.meta";
 
 /* ---------------------------------------------------------------- utilitaires */
@@ -296,22 +331,22 @@ function shuffle(a){ for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.ran
 function startOfDay(t){ const d=new Date(t); d.setHours(0,0,0,0); return d.getTime(); }
 function dayKey(t){ const d=new Date(t); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
 function fmtIv(days){
-  if (days===0) return "2 minutes";
-  if (days===1) return "1 jour";
-  if (days%7===0 && days<30) return (days/7)+" semaine"+(days>7?"s":"");
-  if (days<30) return days+" jours";
-  return Math.round(days/30)+" mois";
+  if (days===0) return T("2 minutes","2 dakika");
+  if (days===1) return T("1 jour","1 gün");
+  if (days%7===0 && days<30) return (days/7)+T(" semaine"+(days>7?"s":"")," hafta");
+  if (days<30) return days+T(" jours"," gün");
+  return Math.round(days/30)+T(" mois"," ay");
 }
-function whenIv(days){ return days===0 ? "dans 2 min" : days===1 ? "demain" : "dans " + fmtIv(days); }
-function fmtDate(t){ return new Date(t).toLocaleDateString("fr-FR",{day:"numeric",month:"short",year: new Date(t).getFullYear()!==new Date().getFullYear()?"numeric":undefined}); }
+function whenIv(days){ return days===0 ? T("dans 2 min","2 dk sonra") : days===1 ? T("demain","yarın") : T("dans " + fmtIv(days), fmtIv(days) + " sonra"); }
+function fmtDate(t){ return new Date(t).toLocaleDateString(LOC(),{day:"numeric",month:"short",year: new Date(t).getFullYear()!==new Date().getFullYear()?"numeric":undefined}); }
 function fmtWhen(t){
   const d = t - now();
-  if (d <= 0) return "maintenant";
-  if (d < 60*MIN) return "dans "+Math.max(1,Math.round(d/MIN))+" min";
+  if (d <= 0) return T("maintenant","şimdi");
+  if (d < 60*MIN) return T("dans "+Math.max(1,Math.round(d/MIN))+" min", Math.max(1,Math.round(d/MIN))+" dk sonra");
   const days = Math.round((startOfDay(t)-startOfDay(now()))/DAY);
-  if (days===0) return "aujourd'hui";
-  if (days===1) return "demain";
-  if (days<7) return "dans "+days+" jours";
+  if (days===0) return T("aujourd'hui","bugün");
+  if (days===1) return T("demain","yarın");
+  if (days<7) return T("dans "+days+" jours", days+" gün sonra");
   return fmtDate(t);
 }
 function toast(msg, ms=2200){
@@ -355,7 +390,6 @@ function srsOf(id){ return USER[id] && USER[id].srs || null; }
 function stage(id){ const s = srsOf(id); if (!s) return "new"; return s.level >= KNOWN_LEVEL ? "known" : "learning"; }
 function isDue(id, t=now()){ const s = srsOf(id); return !!s && s.due <= t; }
 function statusOf(id){ return isDue(id) ? "due" : stage(id); }
-const STATUS_FR = { new:"nouveau", learning:"en cours", known:"acquis", due:"à revoir" };
 
 function writeUser(id, patch){
   const prev = USER[id] || {};
@@ -475,13 +509,13 @@ const Sync = {
   set(state, msg){ this.state = state; this.msg = msg || ""; const el = $("#syncline"); if (el) el.innerHTML = this.label(); },
   label(){
     const m = {
-      local:["warn","Enregistré dans ce navigateur uniquement — pensez à exporter une sauvegarde"],
-      connecting:["","Connexion au stockage…"],
-      slow:["warn","Stockage injoignable pour l'instant — vos réponses sont gardées ici"],
-      saving:["","Enregistrement…"],
-      retry:["warn","Nouvel essai d'enregistrement…"],
-      ok:["ok","Synchronisé sur tous vos appareils"],
-      error:["err", this.msg==="quota" ? "Stockage plein — exportez une sauvegarde" : "Synchronisation interrompue — données gardées ici"],
+      local:["warn",T("Enregistré dans ce navigateur uniquement — pensez à exporter une sauvegarde","Sadece bu tarayıcıda kayıtlı — ara sıra yedek almayı unutma")],
+      connecting:["",T("Connexion au stockage…","Depolamaya bağlanıyor…")],
+      slow:["warn",T("Stockage injoignable pour l'instant — vos réponses sont gardées ici","Depolamaya şu an ulaşılamıyor — cevapların burada saklanıyor")],
+      saving:["",T("Enregistrement…","Kaydediliyor…")],
+      retry:["warn",T("Nouvel essai d'enregistrement…","Kaydetme yeniden deneniyor…")],
+      ok:["ok",T("Synchronisé sur tous vos appareils","Tüm cihazlarında eşitlendi")],
+      error:["err", this.msg==="quota" ? T("Stockage plein — exportez une sauvegarde","Depolama dolu — yedek al") : T("Synchronisation interrompue — données gardées ici","Eşitleme durdu — veriler burada saklanıyor")],
     }[this.state] || ["",""];
     return `<span class="dot ${m[0]}"></span>${esc(m[1])}`;
   },
@@ -499,7 +533,6 @@ function speak(fr){ if (!TTS) return; TTS.speak(speakText(fr), { language:"fr" }
 /* ---------------------------------------------------------------- navigation */
 let view = "accueil", detailId = null, editId = null, editReturn = null, dictState = { q:"", type:"", tag:"", st:"", limit:150 };
 let session = lsGet(LS_SESSION, null);
-const NAV = [ ["accueil","Accueil","A"], ["dictionnaire","Dictionnaire","D"], ["ajouter","Ajouter","+"], ["statistiques","Statistiques","S"] ];
 const HASHES = { accueil:1, dictionnaire:1, ajouter:1, statistiques:1, session:1 };
 
 function go(v, opts={}){
@@ -545,7 +578,7 @@ document.addEventListener("click", e => {
 function render(){
   renderNav();
   const app = $("#app");
-  if (!seedReady && view !== "erreur"){ app.innerHTML = `<p class="muted">Chargement…</p>`; return; }
+  if (!seedReady && view !== "erreur"){ app.innerHTML = `<p class="muted">${T("Chargement…","Yükleniyor…")}</p>`; return; }
   ({ accueil:renderHome, dictionnaire:renderDict, detail:renderDetail, ajouter:renderEdit, statistiques:renderStats, session:renderSession, erreur:renderError }[view] || renderHome)(app);
 }
 function refreshPassive(){ if (view === "accueil" || view === "statistiques" || view === "dictionnaire") render(); }
@@ -567,31 +600,32 @@ function renderHome(app){
   const c = counts(), a = activity();
   const sess = session && session.i < session.ids.length ? session : null;
   const modeDesc = m => {
-    if (m.kind === "review") return c.due ? `${Math.min(c.due, m.n)} mot${Math.min(c.due,m.n)>1?"s":""} prêt${Math.min(c.due,m.n)>1?"s":""}` : "Rien à revoir pour l'instant";
-    return `${Math.min(c.due, m.n)} à revoir · le reste en nouveaux et en cours`;
+    const k = Math.min(c.due, m.n);
+    if (m.kind === "review") return c.due ? T(`${k} mot${k>1?"s":""} prêt${k>1?"s":""}`, `${k} kelime hazır`) : T("Rien à revoir pour l'instant","Şu an tekrar edilecek kelime yok");
+    return T(`${k} à revoir · le reste en nouveaux et en cours`, `${k} tekrar · kalanı yeni ve öğrenilmekte olanlar`);
   };
   app.innerHTML = `
-    ${sess ? `<div class="resume"><div><div class="eyebrow" style="color:#bdb6aa">Session en cours</div><div>${esc(MODES.find(m=>m.id===sess.mode)?.title||"")} ${sess.ids.length} · ${sess.i} / ${sess.ids.length}</div></div><span class="spacer"></span><button class="btn" id="resume">Reprendre</button></div>` : ""}
+    ${sess ? `<div class="resume"><div><div class="eyebrow" style="color:#bdb6aa">${T("Session en cours","Devam eden oturum")}</div><div>${esc(MODES.find(m=>m.id===sess.mode)?.title||"")} ${sess.ids.length} · ${sess.i} / ${sess.ids.length}</div></div><span class="spacer"></span><button class="btn" id="resume">${T("Reprendre","Devam et")}</button></div>` : ""}
     <div class="hero">
-      <div><div class="big">${c.due}</div><div class="lbl">mot${c.due>1?"s":""} à revoir aujourd'hui</div></div>
+      <div><div class="big">${c.due}</div><div class="lbl">${T(`mot${c.due>1?"s":""} à revoir aujourd'hui`, "kelime bugün tekrar bekliyor")}</div></div>
       <div class="side">
-        <div><b>${a.today}</b><span class="muted small">révisions aujourd'hui</span></div>
-        <div><b>${a.streak}</b><span class="muted small">jour${a.streak>1?"s":""} d'affilée</span></div>
+        <div><b>${a.today}</b><span class="muted small">${T("révisions aujourd'hui","bugünkü tekrar")}</span></div>
+        <div><b>${a.streak}</b><span class="muted small">${T(`jour${a.streak>1?"s":""} d'affilée`,"günlük seri")}</span></div>
       </div>
     </div>
     <div class="modes">
       ${MODES.map(m => `<button class="mode ${m.kind==="mix"?"mix":""}" data-mode="${m.id}">
-        <span class="k">${m.kind==="mix"?"mixte":"révision"}</span>
+        <span class="k">${m.title}</span>
         <div class="n">${m.n}</div>
-        <div class="t">${m.title} — ${m.n} mots</div>
+        <div class="t">${m.title} — ${m.n} ${T("mots","kelime")}</div>
         <div class="d">${esc(modeDesc(m))}</div>
       </button>`).join("")}
     </div>
     <div id="homemsg"></div>
     <div class="foot">
-      <span>${c.total} entrées · ${c.fresh} nouvelles · ${c.learning} en cours · ${c.known} acquises</span>
+      <span>${T(`${c.total} entrées · ${c.fresh} nouvelles · ${c.learning} en cours · ${c.known} acquises`, `${c.total} kayıt · ${c.fresh} yeni · ${c.learning} öğreniliyor · ${c.known} öğrenildi`)}</span>
       <span class="spacer"></span><span id="syncline">${Sync.label()}</span>
-      ${Install.canShow() ? `<a href="#" id="instlink">Installer sur l'écran d'accueil</a>` : ""}
+      ${Install.canShow() ? `<a href="#" id="instlink">${T("Installer sur l'écran d'accueil","Ana ekrana ekle")}</a>` : ""}
     </div>`;
   const il = $("#instlink"); if (il) il.onclick = ev => { ev.preventDefault(); Install.show(); };
   app.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => startSession(b.dataset.mode));
@@ -601,14 +635,14 @@ function startSession(modeId){
   const mode = MODES.find(m => m.id === modeId);
   if (session && session.i < session.ids.length){
     const box = $("#homemsg");
-    box.innerHTML = `<div class="notice row"><span>Une session est déjà en cours. La remplacer ?</span><span class="spacer"></span><button class="btn" id="keep">Reprendre</button><button class="btn primary" id="replace">Nouvelle session</button></div>`;
+    box.innerHTML = `<div class="notice row"><span>${T("Une session est déjà en cours. La remplacer ?","Devam eden bir oturum var. Yenisini başlatalım mı?")}</span><span class="spacer"></span><button class="btn" id="keep">${T("Reprendre","Devam et")}</button><button class="btn primary" id="replace">${T("Nouvelle session","Yeni oturum")}</button></div>`;
     $("#keep").onclick = () => go("session");
     $("#replace").onclick = () => { session = null; lsSet(LS_SESSION, null); startSession(modeId); };
     return;
   }
   const ids = buildSession(mode);
   if (!ids.length){
-    $("#homemsg").innerHTML = `<div class="notice">${mode.kind==="review" ? "Aucun mot n'est à revoir pour le moment. Lancez un mode <b>Mixte</b> pour apprendre de nouveaux mots." : "Votre dictionnaire est vide : ajoutez des mots pour commencer."}</div>`;
+    $("#homemsg").innerHTML = `<div class="notice">${mode.kind==="review" ? T("Aucun mot n'est à revoir pour le moment. Lancez un mode <b>Mixte</b> pour apprendre de nouveaux mots.","Şu an tekrar zamanı gelen kelime yok. Yeni kelime öğrenmek için bir <b>Karma</b> modu başlat.") : T("Votre dictionnaire est vide : ajoutez des mots pour commencer.","Sözlüğün boş: başlamak için kelime ekle.")}</div>`;
     return;
   }
   session = { mode: modeId, ids, i: 0, res: {}, shown: false, started: now() };
@@ -631,7 +665,7 @@ function curId(){
 function relChips(c, peek){
   const rel = (c.rel||[]).map(getCard).filter(Boolean);
   if (!rel.length) return "";
-  return `<div class="rel"><div class="eyebrow">Mots liés</div><div class="chips">${rel.map(r=>`<button class="chip" data-open="${esc(r.id)}" ${peek?'data-peek="1"':""}>${esc(r.fr)}</button>`).join("")}</div></div>`;
+  return `<div class="rel"><div class="eyebrow">${T("Mots liés","İlişkili kelimeler")}</div><div class="chips">${rel.map(r=>`<button class="chip" data-open="${esc(r.id)}" ${peek?'data-peek="1"':""}>${esc(r.fr)}</button>`).join("")}</div></div>`;
 }
 function examples(c){
   return (c.ex||[]).length ? `<div class="ex">${c.ex.map(e=>`<p>${esc(e.fr)}</p><p class="t">${esc(e.tr)||"&nbsp;"}</p>`).join("")}</div>` : "";
@@ -643,17 +677,17 @@ function renderSession(app){
   if (!id){ return renderSummary(app); }
   const c = getCard(id), s = srsOf(id);
   const mode = MODES.find(m=>m.id===session.mode) || {title:"", n:total};
-  const tags = (c.tags||[]).slice(0,2).join(" · ");
+  const tags = (c.tags||[]).slice(0,2).map(tagL).join(" · ");
   app.innerHTML = `
     <div class="sesshead">
-      <button class="iconbtn" id="quit" title="Quitter (Échap)">${ICON.close}</button>
+      <button class="iconbtn" id="quit" title="${T("Quitter (Échap)","Çık (Esc)")}">${ICON.close}</button>
       <div class="prog"><i style="width:${(session.i/total*100).toFixed(1)}%"></i></div>
       <span class="small muted">${session.i+1} / ${total}</span>
     </div>
     <div class="card">
       <div class="meta">
-        <span><span class="tag type">${esc(TYPES[c.type]||c.type||"")}</span>${!s?` <span class="tag">· nouveau</span>`:""}</span>
-        <span class="row" style="gap:2px">${TTS?`<button class="iconbtn" id="say" title="Écouter">${ICON.speak}</button>`:""}<button class="iconbtn" id="edit" title="Modifier">${ICON.edit}</button></span>
+        <span><span class="tag type">${esc(TYPES[c.type]||c.type||"")}</span>${!s?` <span class="tag">· ${STATUS_FR.new}</span>`:""}</span>
+        <span class="row" style="gap:2px">${TTS?`<button class="iconbtn" id="say" title="${T("Écouter","Dinle")}">${ICON.speak}</button>`:""}<button class="iconbtn" id="edit" title="${T("Modifier","Düzenle")}">${ICON.edit}</button></span>
       </div>
       <div class="word ${c.fr.length>26?"long":""}">${esc(c.fr)}</div>
       ${tags?`<div class="tag" style="text-align:center">${esc(tags)}</div>`:""}
@@ -663,10 +697,10 @@ function renderSession(app){
           ${examples(c)}
           ${c.note?`<div class="note">${esc(c.note)}</div>`:""}
           ${relChips(c, true)}
-        </div>` : `<button class="btn dark reveal" id="show">Afficher la réponse</button>`}
+        </div>` : `<button class="btn dark reveal" id="show">${T("Afficher la réponse","Cevabı göster")}</button>`}
     </div>
-    ${session.shown ? `<div class="ratehint">Quand revoir ce mot ?</div><div class="rate">${RATINGS.map((r,i)=>`<button class="r${i}" data-rate="${i}">${r.label}<span>${previewLabel(s,i)}</span><kbd>${r.key}</kbd></button>`).join("")}</div>` : ""}
-    <div class="hint">${session.shown?"1 · 2 · 3 · 4 pour répondre":"Espace pour retourner la carte"} · Échap pour quitter</div>`;
+    ${session.shown ? `<div class="ratehint">${T("Quand revoir ce mot ?","Bu kelime ne zaman tekrar gelsin?")}</div><div class="rate">${RATINGS.map((r,i)=>`<button class="r${i}" data-rate="${i}">${r.label}<span>${previewLabel(s,i)}</span><kbd>${r.key}</kbd></button>`).join("")}</div>` : ""}
+    <div class="hint">${session.shown?T("1 · 2 · 3 · 4 pour répondre","Cevap için 1 · 2 · 3 · 4"):T("Espace pour retourner la carte","Kartı çevirmek için Boşluk")} · ${T("Échap pour quitter","Çıkmak için Esc")}</div>`;
   $("#quit").onclick = () => go("accueil");
   $("#edit").onclick = () => go("ajouter", { id, ret:"session" });
   const say = $("#say"); if (say) say.onclick = () => speak(c.fr);
@@ -684,10 +718,10 @@ function renderSummary(app){
   const n = [0,0,0,0]; Object.values(session.res).forEach(r => n[r]++);
   const done = Object.keys(session.res).length;
   app.innerHTML = `
-    <div class="empty" style="padding-bottom:10px"><div class="eyebrow">Session terminée</div><h2 style="margin-top:8px">Bravo — ${done} mot${done>1?"s":""} travaillé${done>1?"s":""}.</h2></div>
+    <div class="empty" style="padding-bottom:10px"><div class="eyebrow">${T("Session terminée","Oturum bitti")}</div><h2 style="margin-top:8px">${T(`Bravo — ${done} mot${done>1?"s":""} travaillé${done>1?"s":""}.`, `Tebrikler — ${done} kelime çalıştın.`)}</h2></div>
     <div class="summary">${RATINGS.map((r,i)=>`<div><b class="${"r"+i}">${n[i]}</b><span class="small muted">${r.label}</span></div>`).join("")}</div>
-    ${n[0] ? `<p class="muted small" style="text-align:center">Les ${n[0]} mot${n[0]>1?"s":""} manqué${n[0]>1?"s":""} reviendront dans 2 minutes, dans votre prochaine session.</p>` : ""}
-    <div class="row" style="justify-content:center;margin-top:18px"><button class="btn primary" id="fin">Terminer</button></div>`;
+    ${n[0] ? `<p class="muted small" style="text-align:center">${T(`Les ${n[0]} mot${n[0]>1?"s":""} manqué${n[0]>1?"s":""} reviendront dans 2 minutes, dans votre prochaine session.`, `Bilemediğin ${n[0]} kelime 2 dakika sonra, bir sonraki oturumunda tekrar gelecek.`)}</p>` : ""}
+    <div class="row" style="justify-content:center;margin-top:18px"><button class="btn primary" id="fin">${T("Terminer","Bitir")}</button></div>`;
   $("#fin").onclick = () => { session = null; lsSet(LS_SESSION, null); go("accueil"); };
 }
 document.addEventListener("keydown", e => {
@@ -710,8 +744,8 @@ function openPeek(id){
     <div class="tr">${esc(c.tr)}</div>
     ${examples(c)}${c.note?`<div class="note">${esc(c.note)}</div>`:""}
     ${relChips(c, true)}
-    <p class="small muted" style="margin-top:18px">${s ? `${STATUS_FR[statusOf(id)]} · prochaine révision ${fmtWhen(s.due)}` : "pas encore étudié"}
-      · <a href="#" data-go-detail="${esc(id)}">ouvrir la fiche complète →</a></p>
+    <p class="small muted" style="margin-top:18px">${s ? `${STATUS_FR[statusOf(id)]} · ${T("prochaine révision","sonraki tekrar")} ${fmtWhen(s.due)}` : T("pas encore étudié","henüz çalışılmadı")}
+      · <a href="#" data-go-detail="${esc(id)}">${T("ouvrir la fiche complète →","sayfasını aç →")}</a></p>
   </div></div>`;
   $("#ov").onclick = e => { if (e.target.id==="ov") closeModal(); };
   $("#pclose").onclick = closeModal;
@@ -735,11 +769,11 @@ function filtered(){
 function renderDict(app){
   const tags = allTags();
   app.innerHTML = `
-    <input class="search" id="q" placeholder="Rechercher en français ou en turc…" value="${esc(dictState.q)}" autocomplete="off">
+    <input class="search" id="q" placeholder="${T("Rechercher en français ou en turc…","Fransızca ya da Türkçe ara…")}" value="${esc(dictState.q)}" autocomplete="off">
     <div class="filters">
-      <select id="ft"><option value="">Tous les types</option>${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${dictState.type===k?"selected":""}>${v}</option>`).join("")}</select>
-      <select id="fc"><option value="">Toutes les catégories</option>${tags.map(t=>`<option ${dictState.tag===t?"selected":""}>${esc(t)}</option>`).join("")}</select>
-      <select id="fs"><option value="">Tous les statuts</option>${["new","learning","known","due"].map(k=>`<option value="${k}" ${dictState.st===k?"selected":""}>${STATUS_FR[k]}</option>`).join("")}</select>
+      <select id="ft"><option value="">${T("Tous les types","Tüm türler")}</option>${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${dictState.type===k?"selected":""}>${v}</option>`).join("")}</select>
+      <select id="fc"><option value="">${T("Toutes les catégories","Tüm kategoriler")}</option>${tags.map(t=>`<option value="${esc(t)}" ${dictState.tag===t?"selected":""}>${esc(tagL(t))}</option>`).join("")}</select>
+      <select id="fs"><option value="">${T("Tous les statuts","Tüm durumlar")}</option>${["new","learning","known","due"].map(k=>`<option value="${k}" ${dictState.st===k?"selected":""}>${STATUS_FR[k]}</option>`).join("")}</select>
     </div>
     <div id="res"></div>`;
   const q = $("#q");
@@ -753,15 +787,15 @@ function renderDict(app){
 function drawList(){
   const list = filtered(), shown = list.slice(0, dictState.limit);
   $("#res").innerHTML = `
-    <div class="row small muted" style="margin-top:6px"><span>${list.length} entrée${list.length>1?"s":""}</span><span class="spacer"></span><button class="btn ghost small" data-go="ajouter">+ Ajouter</button></div>
+    <div class="row small muted" style="margin-top:6px"><span>${T(`${list.length} entrée${list.length>1?"s":""}`, `${list.length} kayıt`)}</span><span class="spacer"></span><button class="btn ghost small" data-go="ajouter">+ ${T("Ajouter","Ekle")}</button></div>
     <div class="list">${shown.map(c => { const st = statusOf(c.id); return `
       <div class="item" data-open="${esc(c.id)}">
         <span class="f">${esc(c.fr)}</span>
         <span class="m">${esc(c.tr)}</span>
         <span class="s">${esc(TYPES[c.type]||c.type)}<span class="st st-${st}" title="${STATUS_FR[st]}"></span></span>
       </div>`; }).join("")}</div>
-    ${list.length > shown.length ? `<div class="row" style="justify-content:center;margin-top:16px"><button class="btn" id="more">Afficher plus (${list.length-shown.length})</button></div>` : ""}
-    ${!list.length ? `<div class="empty"><h3>Aucun résultat</h3><p>Essayez un autre mot, ou <a href="#" data-go="ajouter">ajoutez-le</a>.</p></div>` : ""}`;
+    ${list.length > shown.length ? `<div class="row" style="justify-content:center;margin-top:16px"><button class="btn" id="more">${T("Afficher plus","Daha fazla göster")} (${list.length-shown.length})</button></div>` : ""}
+    ${!list.length ? `<div class="empty"><h3>${T("Aucun résultat","Sonuç yok")}</h3><p>${T(`Essayez un autre mot, ou <a href="#" data-go="ajouter">ajoutez-le</a>.`, `Başka bir kelime dene ya da <a href="#" data-go="ajouter">ekle</a>.`)}</p></div>` : ""}`;
   const m = $("#more"); if (m) m.onclick = () => { dictState.limit += 300; drawList(); };
 }
 
@@ -769,43 +803,43 @@ function drawList(){
 let confirming = null;
 function renderDetail(app){
   const c = getCard(detailId);
-  if (!c){ app.innerHTML = `<div class="empty"><h3>Entrée introuvable</h3><button class="btn" data-go="dictionnaire">Retour au dictionnaire</button></div>`; return; }
+  if (!c){ app.innerHTML = `<div class="empty"><h3>${T("Entrée introuvable","Kayıt bulunamadı")}</h3><button class="btn" data-go="dictionnaire">${T("Retour au dictionnaire","Sözlüğe dön")}</button></div>`; return; }
   const s = srsOf(c.id), st = statusOf(c.id), hist = (USER[c.id] && USER[c.id].hist) || [];
   const isSeed = !!SEEDMAP[c.id], edited = isSeed && USER[c.id] && USER[c.id].card;
   app.innerHTML = `
     <div class="detail">
-      <div class="row"><button class="btn ghost" id="back">← Retour</button>${session && session.i < session.ids.length ? `<button class="btn ghost" data-go="session">Reprendre la session</button>` : ""}<span class="spacer"></span>
-        ${TTS?`<button class="iconbtn" id="say" title="Écouter">${ICON.speak}</button>`:""}
-        <button class="btn" id="edit">Modifier</button></div>
-      <div class="row" style="margin-top:22px;gap:8px"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${(c.tags||[]).map(t=>`<span class="tag">· ${esc(t)}</span>`).join("")}</div>
+      <div class="row"><button class="btn ghost" id="back">← ${T("Retour","Geri")}</button>${session && session.i < session.ids.length ? `<button class="btn ghost" data-go="session">${T("Reprendre la session","Oturuma dön")}</button>` : ""}<span class="spacer"></span>
+        ${TTS?`<button class="iconbtn" id="say" title="${T("Écouter","Dinle")}">${ICON.speak}</button>`:""}
+        <button class="btn" id="edit">${T("Modifier","Düzenle")}</button></div>
+      <div class="row" style="margin-top:22px;gap:8px"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${(c.tags||[]).map(t=>`<span class="tag">· ${esc(tagL(t))}</span>`).join("")}</div>
       <div class="word">${esc(c.fr)}</div>
       <div class="tr">${esc(c.tr)}</div>
       ${c.note?`<div class="note">${esc(c.note)}</div>`:""}
-      ${(c.ex||[]).length?`<section><div class="eyebrow">Exemples</div>${examples(c)}</section>`:""}
+      ${(c.ex||[]).length?`<section><div class="eyebrow">${T("Exemples","Örnek cümleler")}</div>${examples(c)}</section>`:""}
       ${familyBlock(c)}
       <section>
-        <div class="eyebrow">Apprentissage</div>
+        <div class="eyebrow">${T("Apprentissage","Öğrenme")}</div>
         <div class="kv">
-          <div><b>${STATUS_FR[st]}</b><span>statut</span></div>
-          <div><b>${s?fmtWhen(s.due):"—"}</b><span>prochaine révision</span></div>
-          <div><b>${s?(s.level<0?"2 minutes":fmtIv(LADDER[s.level])):"—"}</b><span>intervalle</span></div>
-          <div><b>${s?s.reps:0}${s&&s.lapses?` · ${s.lapses} oubli${s.lapses>1?"s":""}`:""}</b><span>répétitions</span></div>
+          <div><b>${STATUS_FR[st]}</b><span>${T("statut","durum")}</span></div>
+          <div><b>${s?fmtWhen(s.due):"—"}</b><span>${T("prochaine révision","sonraki tekrar")}</span></div>
+          <div><b>${s?(s.level<0?fmtIv(0):fmtIv(LADDER[s.level])):"—"}</b><span>${T("intervalle","aralık")}</span></div>
+          <div><b>${s?s.reps:0}${s&&s.lapses?` · ${s.lapses} ${T("oubli"+(s.lapses>1?"s":""),"unutma")}`:""}</b><span>${T("répétitions","tekrar")}</span></div>
         </div>
         ${hist.length?`<div class="hist">${hist.slice().reverse().slice(0,20).map(h=>`<span>${fmtDate(h.t)} — ${RATINGS[h.r].label}</span>`).join("")}</div>`:""}
       </section>
       <section class="row">
-        ${s?`<button class="btn" id="reset">Réinitialiser la progression</button>`:""}
-        ${edited?`<button class="btn" id="restore">Revenir à la version d'origine</button>`:""}
+        ${s?`<button class="btn" id="reset">${T("Réinitialiser la progression","İlerlemeyi sıfırla")}</button>`:""}
+        ${edited?`<button class="btn" id="restore">${T("Revenir à la version d'origine","Orijinal hâline döndür")}</button>`:""}
         <span class="spacer"></span>
-        <span id="delwrap"><button class="btn danger" id="del">Supprimer</button></span>
+        <span id="delwrap"><button class="btn danger" id="del">${T("Supprimer","Sil")}</button></span>
       </section>
     </div>`;
   $("#edit").onclick = () => go("ajouter", { id:c.id, ret:"detail" });
   $("#back").onclick = () => { if (navCount > 1) history.back(); else go("dictionnaire"); };
   const say = $("#say"); if (say) say.onclick = () => speak(c.fr);
-  const rs = $("#reset"); if (rs) rs.onclick = () => askConfirm(rs, "Effacer l'historique de ce mot ?", () => { writeUser(c.id, { srs:null, hist:null }); toast("Progression réinitialisée"); render(); });
-  const ro = $("#restore"); if (ro) ro.onclick = () => askConfirm(ro, "Annuler vos modifications ?", () => { writeUser(c.id, { card:null }); toast("Version d'origine rétablie"); render(); });
-  $("#del").onclick = e => askConfirm(e.currentTarget, "Supprimer définitivement ?", () => { deleteCard(c.id); toast("Entrée supprimée"); go("dictionnaire"); });
+  const rs = $("#reset"); if (rs) rs.onclick = () => askConfirm(rs, T("Effacer l'historique de ce mot ?","Bu kelimenin geçmişi silinsin mi?"), () => { writeUser(c.id, { srs:null, hist:null }); toast(T("Progression réinitialisée","İlerleme sıfırlandı")); render(); });
+  const ro = $("#restore"); if (ro) ro.onclick = () => askConfirm(ro, T("Annuler vos modifications ?","Değişikliklerin geri alınsın mı?"), () => { writeUser(c.id, { card:null }); toast(T("Version d'origine rétablie","Orijinal hâline döndürüldü")); render(); });
+  $("#del").onclick = e => askConfirm(e.currentTarget, T("Supprimer définitivement ?","Kalıcı olarak silinsin mi?"), () => { deleteCard(c.id); toast(T("Entrée supprimée","Kayıt silindi")); go("dictionnaire"); });
 }
 function familyBlock(c){
   const rel = (c.rel||[]).map(getCard).filter(Boolean);
@@ -813,7 +847,7 @@ function familyBlock(c){
   const groups = {};
   for (const r of rel) (groups[r.type] = groups[r.type] || []).push(r);
   const orderT = Object.keys(TYPES);
-  return `<section class="family"><div class="eyebrow">Famille & mots liés · ${rel.length}</div>
+  return `<section class="family"><div class="eyebrow">${T("Famille & mots liés","Kelime ailesi & ilişkili kelimeler")} · ${rel.length}</div>
     ${Object.keys(groups).sort((a,b)=>orderT.indexOf(a)-orderT.indexOf(b)).map(t => `
       <div class="fgroup"><div class="ftitle">${esc(TYPES_PL[t]||t)}</div>
       ${groups[t].map(r => `<a href="#mot-${esc(r.id)}" class="flink"><span class="ff">${esc(r.fr)}</span><span class="ft">${esc(r.tr)}</span><span class="st st-${statusOf(r.id)}"></span></a>`).join("")}</div>`).join("")}
@@ -821,7 +855,7 @@ function familyBlock(c){
 }
 function askConfirm(btn, q, fn){
   const span = document.createElement("span"); span.className = "confirm";
-  span.innerHTML = `<span class="small">${esc(q)}</span><button class="btn primary">Oui</button><button class="btn ghost">Non</button>`;
+  span.innerHTML = `<span class="small">${esc(q)}</span><button class="btn primary">${T("Oui","Evet")}</button><button class="btn ghost">${T("Non","Hayır")}</button>`;
   const parent = btn.parentNode; parent.replaceChild(span, btn);
   span.children[1].onclick = fn;
   span.children[2].onclick = () => parent.replaceChild(btn, span);
@@ -850,21 +884,21 @@ function renderEdit(app){
   }
   const tags = allTags();
   app.innerHTML = `
-    <div class="row" style="margin-bottom:20px">${existing?`<button class="btn ghost" id="cancel">← Annuler</button>`:""}<h2>${existing?"Modifier l'entrée":"Nouvelle entrée"}</h2></div>
+    <div class="row" style="margin-bottom:20px">${existing?`<button class="btn ghost" id="cancel">← ${T("Annuler","Vazgeç")}</button>`:""}<h2>${existing?T("Modifier l'entrée","Kaydı düzenle"):T("Nouvelle entrée","Yeni kayıt")}</h2></div>
     <form id="f" autocomplete="off">
-      <div class="field"><label for="fr">Français</label><input id="fr" class="fr" value="${esc(draft.fr)}" placeholder="ex. se souvenir de" required><div id="dup" class="warn"></div></div>
+      <div class="field"><label for="fr">${T("Français","Fransızca")}</label><input id="fr" class="fr" value="${esc(draft.fr)}" placeholder="${T("ex.","ör.")} se souvenir de" required><div id="dup" class="warn"></div></div>
       <div class="grid2">
-        <div class="field"><label for="tr">Turc</label><input id="tr" value="${esc(draft.tr)}" placeholder="ex. hatırlamak" required></div>
-        <div class="field"><label for="type">Type</label><select id="type">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${draft.type===k?"selected":""}>${v}</option>`).join("")}</select></div>
+        <div class="field"><label for="tr">${T("Turc","Türkçe")}</label><input id="tr" value="${esc(draft.tr)}" placeholder="${T("ex.","ör.")} hatırlamak" required></div>
+        <div class="field"><label for="type">${T("Type","Tür")}</label><select id="type">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${draft.type===k?"selected":""}>${v}</option>`).join("")}</select></div>
       </div>
-      <div class="field"><label for="tags">Catégories <span style="text-transform:none;letter-spacing:0;font-weight:400">(séparées par des virgules)</span></label>
-        <input id="tags" list="taglist" value="${esc((draft.tags||[]).join(", "))}" placeholder="ex. Voyage, Émotions"><datalist id="taglist">${tags.map(t=>`<option value="${esc(t)}">`).join("")}</datalist></div>
-      <div class="field"><label>Mots liés <span style="text-transform:none;letter-spacing:0;font-weight:400">(facultatif — le lien est ajouté dans les deux sens)</span></label>
+      <div class="field"><label for="tags">${T("Catégories","Kategoriler")} <span style="text-transform:none;letter-spacing:0;font-weight:400">(${T("séparées par des virgules","virgülle ayır")})</span></label>
+        <input id="tags" list="taglist" value="${esc((draft.tags||[]).join(", "))}" placeholder="${T("ex. Voyage, Émotions","ör. Seyahat, Duygular")}"><datalist id="taglist">${tags.map(t=>`<option value="${esc(t)}">`).join("")}</datalist></div>
+      <div class="field"><label>${T("Mots liés","İlişkili kelimeler")} <span style="text-transform:none;letter-spacing:0;font-weight:400">(${T("facultatif — le lien est ajouté dans les deux sens","isteğe bağlı — bağlantı iki yönlü eklenir")})</span></label>
         <div class="chips" id="relchips"></div>
-        <input id="relq" placeholder="Chercher un mot à lier…"><div id="relsugg"></div></div>
-      <div class="field"><label>Exemples</label><div id="exs"></div><button type="button" class="btn ghost small" id="addex" style="align-self:flex-start">+ Ajouter un exemple</button></div>
-      <div class="field"><label for="note">Note personnelle</label><textarea id="note" rows="2" placeholder="Prononciation, piège, genre…">${esc(draft.note||"")}</textarea></div>
-      <div class="row"><button class="btn primary" type="submit">${existing?"Enregistrer":"Ajouter au dictionnaire"}</button>${!existing?`<span class="small muted">Entrée ↵ pour enregistrer</span>`:""}</div>
+        <input id="relq" placeholder="${T("Chercher un mot à lier…","Bağlanacak kelimeyi ara…")}"><div id="relsugg"></div></div>
+      <div class="field"><label>${T("Exemples","Örnek cümleler")}</label><div id="exs"></div><button type="button" class="btn ghost small" id="addex" style="align-self:flex-start">+ ${T("Ajouter un exemple","Örnek ekle")}</button></div>
+      <div class="field"><label for="note">${T("Note personnelle","Kişisel not")}</label><textarea id="note" rows="2" placeholder="${T("Prononciation, piège, genre…","Telaffuz, tuzak, cinsiyet…")}">${esc(draft.note||"")}</textarea></div>
+      <div class="row"><button class="btn primary" type="submit">${existing?T("Enregistrer","Kaydet"):T("Ajouter au dictionnaire","Sözlüğe ekle")}</button>${!existing?`<span class="small muted">${T("Entrée ↵ pour enregistrer","Kaydetmek için Enter ↵")}</span>`:""}</div>
     </form>`;
   const syncDraft = () => {
     draft.fr = $("#fr").value; draft.tr = $("#tr").value; draft.type = $("#type").value; draft.note = $("#note").value;
@@ -876,13 +910,13 @@ function renderEdit(app){
     app.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => { draft.rel = draft.rel.filter(x=>x!==b.dataset.rm); drawRel(); });
   };
   const drawEx = () => {
-    $("#exs").innerHTML = draft.ex.map((e,i)=>`<div class="exrow"><input placeholder="Phrase en français" value="${esc(e.fr)}"><input placeholder="Türkçe çevirisi" value="${esc(e.tr)}"><button type="button" class="iconbtn" data-rmex="${i}" title="Retirer">${ICON.close}</button></div>`).join("");
+    $("#exs").innerHTML = draft.ex.map((e,i)=>`<div class="exrow"><input placeholder="${T("Phrase en français","Fransızca cümle")}" value="${esc(e.fr)}"><input placeholder="${T("Traduction turque","Türkçe çevirisi")}" value="${esc(e.tr)}"><button type="button" class="iconbtn" data-rmex="${i}" title="${T("Retirer","Kaldır")}">${ICON.close}</button></div>`).join("");
     app.querySelectorAll("[data-rmex]").forEach(b => b.onclick = () => { syncDraft(); draft.ex.splice(+b.dataset.rmex,1); drawEx(); });
   };
   const checkDup = () => {
     const v = fold($("#fr").value).trim();
     const d = v && allCards().find(c => fold(c.fr) === v && c.id !== editId);
-    $("#dup").innerHTML = d ? `Existe déjà : <a href="#" data-open="${esc(d.id)}" data-peek="1">${esc(d.fr)}</a> — ${esc(d.tr)}` : "";
+    $("#dup").innerHTML = d ? `${T("Existe déjà","Zaten var")} : <a href="#" data-open="${esc(d.id)}" data-peek="1">${esc(d.fr)}</a> — ${esc(d.tr)}` : "";
   };
   drawRel(); drawEx(); checkDup();
   $("#fr").oninput = checkDup;
@@ -900,7 +934,7 @@ function renderEdit(app){
   $("#f").onsubmit = e => {
     e.preventDefault(); syncDraft();
     const fr = draft.fr.trim(), tr = draft.tr.trim();
-    if (!fr || !tr){ toast("Le français et le turc sont obligatoires"); return; }
+    if (!fr || !tr){ toast(T("Le français et le turc sont obligatoires","Fransızca ve Türkçe alanları zorunlu")); return; }
     const card = { id: editId || newId(), fr: fr.replace(/\s+/g," "), tr, type: draft.type, tags: draft.tags,
                    rel: [...new Set(draft.rel)].filter(getCard), ex: draft.ex.map(x=>({fr:x.fr.trim(),tr:x.tr.trim()})).filter(x=>x.fr), note: draft.note.trim() };
     const before = existing ? (existing.rel||[]) : [];
@@ -909,8 +943,8 @@ function renderEdit(app){
     writeUser(card.id, patch);
     for (const r of card.rel) if (!before.includes(r)) linkOne(r, card.id);
     for (const r of before) if (!card.rel.includes(r)) unlinkOne(r, card.id);
-    if (!existing){ META.lastTags = card.tags; lsSet(LS_META, META); toast("« " + card.fr + " » ajouté"); draft = null; render(); $("#fr").focus(); }
-    else { toast("Modifications enregistrées"); leaveEdit(); }
+    if (!existing){ META.lastTags = card.tags; lsSet(LS_META, META); toast(T("« " + card.fr + " » ajouté", "« " + card.fr + " » eklendi")); draft = null; render(); $("#fr").focus(); }
+    else { toast(T("Modifications enregistrées","Değişiklikler kaydedildi")); leaveEdit(); }
   };
   if (!existing && matchMedia("(hover:hover)").matches) $("#fr").focus();
 }
@@ -933,58 +967,58 @@ function renderStats(app){
   const byTag = {};
   for (const card of allCards()) for (const tg of (card.tags && card.tags.length ? card.tags : ["Sans catégorie"])){ const b = byTag[tg] || (byTag[tg] = [0,0,0]); b[0]++; const st = stage(card.id); if (st==="known") b[1]++; else if (st==="learning") b[2]++; }
   const pct = n => c.total ? (n/c.total*100).toFixed(2)+"%" : "0";
-  const dayName = i => i===0 ? "Aujourd'hui" : i===1 ? "Demain" : new Date(t0 + i*DAY + 3600e3).toLocaleDateString("fr-FR",{weekday:"long"});
+  const dayName = i => i===0 ? T("Aujourd'hui","Bugün") : i===1 ? T("Demain","Yarın") : new Date(t0 + i*DAY + 3600e3).toLocaleDateString(LOC(),{weekday:"long"});
   const lastExp = META.lastExport;
   app.innerHTML = `
-    <h2 style="margin-bottom:18px">Statistiques</h2>
+    <h2 style="margin-bottom:18px">${T("Statistiques","İstatistikler")}</h2>
     <div class="stats">
-      <div class="stat"><b>${c.total}</b><span>entrées</span></div>
-      <div class="stat"><b>${c.known}</b><span>acquises (≥ 14 j)</span></div>
-      <div class="stat"><b>${c.learning}</b><span>en cours</span></div>
-      <div class="stat"><b style="color:var(--bord)">${c.due}</b><span>à revoir maintenant</span></div>
+      <div class="stat"><b>${c.total}</b><span>${T("entrées","kayıt")}</span></div>
+      <div class="stat"><b>${c.known}</b><span>${T("acquises (≥ 14 jours)","öğrenildi (≥ 14 gün)")}</span></div>
+      <div class="stat"><b>${c.learning}</b><span>${T("en cours","öğreniliyor")}</span></div>
+      <div class="stat"><b style="color:var(--bord)">${c.due}</b><span>${T("à revoir maintenant","şimdi tekrar zamanı")}</span></div>
     </div>
     <div class="bar"><i style="width:${pct(c.known)};background:var(--sage)"></i><i style="width:${pct(c.learning)};background:var(--ochre)"></i></div>
-    <div class="legend"><span><span class="dot ok"></span>acquises ${c.known}</span><span><span class="dot warn"></span>en cours ${c.learning}</span><span><span class="dot"></span>nouvelles ${c.fresh}</span></div>
+    <div class="legend"><span><span class="dot ok"></span>${T("acquises","öğrenildi")} ${c.known}</span><span><span class="dot warn"></span>${T("en cours","öğreniliyor")} ${c.learning}</span><span><span class="dot"></span>${T("nouvelles","yeni")} ${c.fresh}</span></div>
 
     <section class="grid2" style="margin-top:30px">
-      <div class="panel"><div class="eyebrow">Activité</div>
-        <table><tr><td>Révisions aujourd'hui</td><td class="num">${a.today}</td></tr>
-        <tr><td>Série en cours</td><td class="num">${a.streak} j</td></tr>
-        <tr><td>Révisions sur 30 jours</td><td class="num">${lastMonth}</td></tr>
-        <tr><td>Réussite sur 30 jours</td><td class="num">${lastMonth?Math.round(good/lastMonth*100)+" %":"—"}</td></tr></table></div>
-      <div class="panel"><div class="eyebrow">Révisions à venir</div>
+      <div class="panel"><div class="eyebrow">${T("Activité","Aktivite")}</div>
+        <table><tr><td>${T("Révisions aujourd'hui","Bugünkü tekrar")}</td><td class="num">${a.today}</td></tr>
+        <tr><td>${T("Série en cours","Günlük seri")}</td><td class="num">${a.streak} ${T("j","gün")}</td></tr>
+        <tr><td>${T("Révisions sur 30 jours","Son 30 günde tekrar")}</td><td class="num">${lastMonth}</td></tr>
+        <tr><td>${T("Réussite sur 30 jours","Son 30 günde başarı")}</td><td class="num">${lastMonth?(LANG==="tr"?"%"+Math.round(good/lastMonth*100):Math.round(good/lastMonth*100)+" %"):"—"}</td></tr></table></div>
+      <div class="panel"><div class="eyebrow">${T("Révisions à venir","Yaklaşan tekrarlar")}</div>
         <table>${upcoming.map((n,i)=>`<tr><td style="text-transform:capitalize">${dayName(i)}</td><td class="num">${n}</td></tr>`).join("")}</table></div>
     </section>
 
-    <section class="panel"><div class="eyebrow" style="margin-bottom:6px">Par catégorie</div>
-      <table><tr><th>Catégorie</th><th class="num">Total</th><th class="num">En cours</th><th class="num">Acquis</th></tr>
-      ${Object.entries(byTag).sort((x,y)=>y[1][0]-x[1][0]).map(([k,v])=>`<tr><td><a href="#" data-tag="${esc(k)}">${esc(k)}</a></td><td class="num">${v[0]}</td><td class="num">${v[2]}</td><td class="num">${v[1]}</td></tr>`).join("")}</table>
+    <section class="panel"><div class="eyebrow" style="margin-bottom:6px">${T("Par catégorie","Kategoriye göre")}</div>
+      <table><tr><th>${T("Catégorie","Kategori")}</th><th class="num">${T("Total","Toplam")}</th><th class="num">${T("En cours","Öğreniliyor")}</th><th class="num">${T("Acquis","Öğrenildi")}</th></tr>
+      ${Object.entries(byTag).sort((x,y)=>y[1][0]-x[1][0]).map(([k,v])=>`<tr><td><a href="#" data-tag="${esc(k)}">${esc(tagL(k))}</a></td><td class="num">${v[0]}</td><td class="num">${v[2]}</td><td class="num">${v[1]}</td></tr>`).join("")}</table>
     </section>
 
     <section class="panel" id="backup">
-      <div class="eyebrow">Sauvegarde</div>
+      <div class="eyebrow">${T("Sauvegarde","Yedekleme")}</div>
       <p class="small" style="margin:6px 0 14px"><span id="syncline">${Sync.label()}</span><br>
-      <span class="muted">Dernière sauvegarde exportée : ${lastExp ? fmtDate(lastExp) : "jamais"}.</span></p>
+      <span class="muted">${T("Dernière sauvegarde exportée","Son alınan yedek")} : ${lastExp ? fmtDate(lastExp) : T("jamais","hiç")}.</span></p>
       <div class="row">
-        <button class="btn primary" id="exp">Exporter (.json)</button>
-        <button class="btn" id="copy">Copier les données</button>
-        <label class="btn" style="display:inline-block">Importer un fichier<input type="file" id="file" accept=".json,application/json" hidden></label>
-        <button class="btn ghost" id="paste">Coller une sauvegarde</button>
+        <button class="btn primary" id="exp">${T("Exporter","Dışa aktar")} (.json)</button>
+        <button class="btn" id="copy">${T("Copier les données","Verileri kopyala")}</button>
+        <label class="btn" style="display:inline-block">${T("Importer un fichier","Dosyadan içe aktar")}<input type="file" id="file" accept=".json,application/json" hidden></label>
+        <button class="btn ghost" id="paste">${T("Coller une sauvegarde","Yedeği yapıştır")}</button>
       </div>
       <div id="impbox"></div>
-      <div class="row" style="margin-top:22px"><span class="small muted">Zone sensible</span><span class="spacer"></span><span><button class="btn danger" id="resetall">Réinitialiser toute la progression</button></span></div>
+      <div class="row" style="margin-top:22px"><span class="small muted">${T("Zone sensible","Dikkat")}</span><span class="spacer"></span><span><button class="btn danger" id="resetall">${T("Réinitialiser toute la progression","Tüm ilerlemeyi sıfırla")}</button></span></div>
     </section>`;
   app.querySelectorAll("[data-tag]").forEach(l => l.onclick = e => { e.preventDefault(); Object.assign(dictState,{tag:l.dataset.tag,q:"",type:"",st:"",limit:150}); go("dictionnaire"); });
   $("#exp").onclick = exportData;
-  $("#copy").onclick = async () => { try { await navigator.clipboard.writeText(backupJSON()); markExported(); toast("Sauvegarde copiée"); } catch(e){ showJSON(); } };
+  $("#copy").onclick = async () => { try { await navigator.clipboard.writeText(backupJSON()); markExported(); toast(T("Sauvegarde copiée","Yedek kopyalandı")); } catch(e){ showJSON(); } };
   $("#file").onchange = async e => { const f = e.target.files[0]; if (f) importPrompt(await f.text()); };
   $("#paste").onclick = () => {
-    $("#impbox").innerHTML = `<p class="small muted" style="margin-top:14px">Collez le contenu d'une sauvegarde :</p><textarea class="json" id="pj"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="pjgo">Continuer</button></div>`;
+    $("#impbox").innerHTML = `<p class="small muted" style="margin-top:14px">${T("Collez le contenu d'une sauvegarde :","Yedek içeriğini yapıştır:")}</p><textarea class="json" id="pj"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="pjgo">${T("Continuer","Devam")}</button></div>`;
     $("#pjgo").onclick = () => importPrompt($("#pj").value);
   };
-  $("#resetall").onclick = e => askConfirm(e.currentTarget, "Effacer tout l'historique d'apprentissage ?", () => {
+  $("#resetall").onclick = e => askConfirm(e.currentTarget, T("Effacer tout l'historique d'apprentissage ?","Tüm öğrenme geçmişi silinsin mi?"), () => {
     for (const id of Object.keys(USER)) if (USER[id].srs || USER[id].hist) writeUser(id, { srs:null, hist:null });
-    session = null; lsSet(LS_SESSION, null); toast("Progression réinitialisée"); render();
+    session = null; lsSet(LS_SESSION, null); toast(T("Progression réinitialisée","İlerleme sıfırlandı")); render();
   });
 }
 function backupJSON(){
@@ -996,7 +1030,7 @@ async function exportData(){
   const data = backupJSON();
   let dl = null; try { if (window.claude && claude.use) dl = await claude.use("downloads"); } catch(e){}
   if (dl){
-    try { await dl.save({ filename:`francais-sauvegarde-${dayKey(now())}.json`, data }); markExported(); toast("Sauvegarde exportée"); render(); return; }
+    try { await dl.save({ filename:`francais-sauvegarde-${dayKey(now())}.json`, data }); markExported(); toast(T("Sauvegarde exportée","Yedek alındı")); render(); return; }
     catch(e){ if (e && e.code === "declined") return; }
   }
   // repli : lien de téléchargement classique, sinon affichage du texte
@@ -1007,18 +1041,18 @@ async function exportData(){
   showJSON();
 }
 function showJSON(){
-  $("#impbox").innerHTML = `<p class="small muted" style="margin-top:14px">Si le fichier ne s'est pas téléchargé, copiez ce texte et gardez-le dans un fichier .json :</p><textarea class="json" readonly>${esc(backupJSON())}</textarea>`;
+  $("#impbox").innerHTML = `<p class="small muted" style="margin-top:14px">${T("Si le fichier ne s'est pas téléchargé, copiez ce texte et gardez-le dans un fichier .json :","Dosya inmediyse bu metni kopyalayıp bir .json dosyasında sakla:")}</p><textarea class="json" readonly>${esc(backupJSON())}</textarea>`;
   markExported();
 }
 function importPrompt(text){
-  let data; try { data = JSON.parse(text); } catch(e){ toast("Fichier illisible"); return; }
-  if (!data || data.app !== "francais" || typeof data.user !== "object"){ toast("Ce n'est pas une sauvegarde de Français"); return; }
+  let data; try { data = JSON.parse(text); } catch(e){ toast(T("Fichier illisible","Dosya okunamadı")); return; }
+  if (!data || data.app !== "francais" || typeof data.user !== "object"){ toast(T("Ce n'est pas une sauvegarde de Français","Bu bir Français yedeği değil")); return; }
   const n = Object.keys(data.user).length;
-  $("#impbox").innerHTML = `<div class="notice">Sauvegarde du ${data.exportedAt ? fmtDate(Date.parse(data.exportedAt)) : "?"} — ${n} entrées modifiées ou étudiées.
-    <div class="row" style="margin-top:10px"><button class="btn primary" id="imerge">Fusionner (garder le plus récent)</button><button class="btn danger" id="irepl">Remplacer tout</button><button class="btn ghost" id="icanc">Annuler</button></div></div>`;
+  $("#impbox").innerHTML = `<div class="notice">${T(`Sauvegarde du ${data.exportedAt ? fmtDate(Date.parse(data.exportedAt)) : "?"} — ${n} entrées modifiées ou étudiées.`, `${data.exportedAt ? fmtDate(Date.parse(data.exportedAt)) : "?"} tarihli yedek — ${n} düzenlenmiş ya da çalışılmış kayıt.`)}
+    <div class="row" style="margin-top:10px"><button class="btn primary" id="imerge">${T("Fusionner (garder le plus récent)","Birleştir (en yeniyi tut)")}</button><button class="btn danger" id="irepl">${T("Remplacer tout","Hepsini değiştir")}</button><button class="btn ghost" id="icanc">${T("Annuler","Vazgeç")}</button></div></div>`;
   $("#icanc").onclick = () => $("#impbox").innerHTML = "";
   $("#imerge").onclick = () => doImport(data.user, false);
-  $("#irepl").onclick = e => askConfirm(e.currentTarget, "Vos données actuelles seront remplacées. Continuer ?", () => doImport(data.user, true));
+  $("#irepl").onclick = e => askConfirm(e.currentTarget, T("Vos données actuelles seront remplacées. Continuer ?","Mevcut verilerin değiştirilecek. Devam edilsin mi?"), () => doImport(data.user, true));
 }
 function doImport(imp, replace){
   let k = 0;
@@ -1034,7 +1068,7 @@ function doImport(imp, replace){
     }
   }
   touched(); session = null; lsSet(LS_SESSION, null);
-  toast(replace ? "Données remplacées" : `${k} entrée${k>1?"s":""} mise${k>1?"s":""} à jour`); render();
+  toast(replace ? T("Données remplacées","Veriler değiştirildi") : T(`${k} entrée${k>1?"s":""} mise${k>1?"s":""} à jour`, `${k} kayıt güncellendi`)); render();
 }
 
 
@@ -1065,39 +1099,53 @@ const Install = {
     const DOTS_H = `<span class="sym"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></span>`;
     const DOTS_V = `<span class="sym"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span>`;
     const MENU = `<span class="sym"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>`;
-    const L = (fr, tr) => `<b>${fr}</b><span class="tr2">(Türkçe : « ${tr} »)</span>`;
+    const L = (fr, tr) => LANG === "tr" ? `<b>${tr}</b>` : `<b>${fr}</b><span class="tr2">(Türkçe : « ${tr} »)</span>`;
+    const W = (fr, tr) => T(fr, tr);
     let pos = "top", side = "right", steps = "";
     if (e.browser === "ios-safari"){
       pos = "bottom";
-      steps = `<li>Touchez ${DOTS_H} en bas à droite <span class="tr2">(ancien iOS : touchez directement ${SHARE} en bas au centre)</span></li>
+      steps = W(`<li>Touchez ${DOTS_H} en bas à droite <span class="tr2">(ancien iOS : touchez directement ${SHARE} en bas au centre)</span></li>
                <li>Touchez ${SHARE} ${L("Partager", "Paylaş")}</li>
                <li>Faites défiler et touchez ${L("Sur l'écran d'accueil", "Ana Ekrana Ekle")}</li>
-               <li>Touchez <b>Ajouter</b> en haut à droite</li>`;
+               <li>Touchez <b>Ajouter</b> en haut à droite</li>`,
+              `<li>Sağ alttaki ${DOTS_H} düğmesine dokun <span class="tr2">(eski iOS: doğrudan alt ortadaki ${SHARE} düğmesine dokun)</span></li>
+               <li>${SHARE} ${L("Partager", "Paylaş")}'a dokun</li>
+               <li>Aşağı kaydır ve ${L("Sur l'écran d'accueil", "Ana Ekrana Ekle")}'ye dokun</li>
+               <li>Sağ üstteki <b>Ekle</b>'ye dokun</li>`);
     } else if (e.browser === "ios-chrome"){
-      steps = `<li>Touchez ${SHARE} en haut à droite, dans la barre d'adresse</li>
+      steps = W(`<li>Touchez ${SHARE} en haut à droite, dans la barre d'adresse</li>
                <li>Touchez ${L("Sur l'écran d'accueil", "Ana Ekrana Ekle")}</li>
-               <li>Touchez <b>Ajouter</b></li>`;
+               <li>Touchez <b>Ajouter</b></li>`,
+              `<li>Adres çubuğunda sağ üstteki ${SHARE} düğmesine dokun</li>
+               <li>${L("Sur l'écran d'accueil", "Ana Ekrana Ekle")}'ye dokun</li>
+               <li><b>Ekle</b>'ye dokun</li>`);
     } else if (e.browser === "ios-other"){
       pos = "bottom"; side = "center";
-      steps = `<li>Ouvrez cette page dans <b>Safari</b></li><li>Puis ${DOTS_H} → ${SHARE} ${L("Partager","Paylaş")} → ${L("Sur l'écran d'accueil","Ana Ekrana Ekle")}</li>`;
+      steps = W(`<li>Ouvrez cette page dans <b>Safari</b></li><li>Puis ${DOTS_H} → ${SHARE} ${L("Partager","Paylaş")} → ${L("Sur l'écran d'accueil","Ana Ekrana Ekle")}</li>`,
+                `<li>Bu sayfayı <b>Safari</b>'de aç</li><li>Sonra ${DOTS_H} → ${SHARE} ${L("Partager","Paylaş")} → ${L("Sur l'écran d'accueil","Ana Ekrana Ekle")}</li>`);
     } else if (e.browser === "samsung"){
       pos = "bottom";
-      steps = `<li>Touchez ${MENU} en bas à droite</li>
-               <li>Touchez ${L("Ajouter la page à", "Sayfayı ekle")} → ${L("Écran d'accueil", "Ana ekran")}</li>`;
+      steps = W(`<li>Touchez ${MENU} en bas à droite</li>
+               <li>Touchez ${L("Ajouter la page à", "Sayfayı ekle")} → ${L("Écran d'accueil", "Ana ekran")}</li>`,
+              `<li>Sağ alttaki ${MENU} düğmesine dokun</li>
+               <li>${L("Ajouter la page à", "Sayfayı ekle")} → ${L("Écran d'accueil", "Ana ekran")}'a dokun</li>`);
     } else {
-      steps = `<li>Touchez ${DOTS_V} en haut à droite</li>
+      steps = W(`<li>Touchez ${DOTS_V} en haut à droite</li>
                <li>Touchez ${L("Ajouter à l'écran d'accueil", "Ana ekrana ekle")} <span class="tr2">ou ${L("Installer l'application", "Uygulamayı yükle")}</span></li>
-               <li>Confirmez avec <b>Installer</b> / <b>Ajouter</b></li>`;
+               <li>Confirmez avec <b>Installer</b> / <b>Ajouter</b></li>`,
+              `<li>Sağ üstteki ${DOTS_V} düğmesine dokun</li>
+               <li>${L("Ajouter à l'écran d'accueil", "Ana ekrana ekle")} ya da ${L("Installer l'application", "Uygulamayı yükle")} seçeneğine dokun</li>
+               <li><b>Yükle</b> / <b>Ekle</b> ile onayla</li>`);
     }
     const ARROW = `<svg class="arrow ${side}" viewBox="0 0 46 58" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v46M8 36l15 16 15-16"/></svg>`;
     $("#layer").innerHTML = `<div class="inst ${pos}" id="inst">
-      <div class="box" role="dialog" aria-label="Installer l'application">
-        <div class="eyebrow">Installer Français</div>
-        <h3>Ajoutez l'appli à votre écran d'accueil</h3>
-        <p class="small muted" style="margin:0">Elle s'ouvrira en plein écran, même hors ligne. Vos mots restent sur ce téléphone.</p>
-        ${this.evt ? `<div class="row" style="margin-top:16px"><button class="btn primary" id="instgo">Installer maintenant</button></div><p class="small muted" style="margin:12px 0 0">ou manuellement :</p>` : ""}
+      <div class="box" role="dialog" aria-label="${T("Installer l'application","Uygulamayı yükle")}">
+        <div class="eyebrow">${T("Installer Français","Français'yi yükle")}</div>
+        <h3>${T("Ajoutez l'appli à votre écran d'accueil","Uygulamayı ana ekranına ekle")}</h3>
+        <p class="small muted" style="margin:0">${T("Elle s'ouvrira en plein écran, même hors ligne. Vos mots restent sur ce téléphone.","Tam ekran açılır, internetsiz de çalışır. Kelimelerin bu telefonda kalır.")}</p>
+        ${this.evt ? `<div class="row" style="margin-top:16px"><button class="btn primary" id="instgo">${T("Installer maintenant","Şimdi yükle")}</button></div><p class="small muted" style="margin:12px 0 0">${T("ou manuellement :","ya da elle:")}</p>` : ""}
         <ol>${steps}</ol>
-        <div class="row" style="margin-top:8px"><button class="btn ghost small" id="instnever">Ne plus afficher</button><span class="spacer"></span><button class="btn dark" id="instlater">Compris</button></div>
+        <div class="row" style="margin-top:8px"><button class="btn ghost small" id="instnever">${T("Ne plus afficher","Bir daha gösterme")}</button><span class="spacer"></span><button class="btn dark" id="instlater">${T("Compris","Anladım")}</button></div>
       </div>${ARROW}</div>`;
     const close = (k) => { if (k) { const m = lsGet("francais.v1.install", {}); m[k] = k === "never" ? true : now(); lsSet("francais.v1.install", m); } closeModal(); };
     $("#instlater").onclick = () => close("later");
@@ -1110,7 +1158,7 @@ window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); Instal
 window.addEventListener("appinstalled", () => { lsSet("francais.v1.install", { never:true }); closeModal(); });
 
 /* ---------------------------------------------------------------- démarrage */
-function renderError(app){ app.innerHTML = `<div class="empty"><h3>Le dictionnaire de base n'a pas pu être chargé.</h3><p>Rechargez la page. Vos propres mots et votre progression restent enregistrés.</p></div>`; }
+function renderError(app){ app.innerHTML = `<div class="empty"><h3>${T("Le dictionnaire de base n'a pas pu être chargé.","Temel sözlük yüklenemedi.")}</h3><p>${T("Rechargez la page. Vos propres mots et votre progression restent enregistrés.","Sayfayı yenile. Kendi kelimelerin ve ilerlemen kayıtlı kalır.")}</p></div>`; }
 const SPLASH_T0 = performance.now();
 function hideSplash(){
   const el = document.getElementById("splash"); if (!el) return;
@@ -1118,6 +1166,7 @@ function hideSplash(){
   setTimeout(() => { el.classList.add("out"); setTimeout(() => el.remove(), 600); }, wait);
 }
 async function boot(){
+  applyLang();
   render();
   try {
     const res = await fetch("data/seed.json", { cache:"no-cache" });
