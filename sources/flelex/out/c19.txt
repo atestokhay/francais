@@ -1,0 +1,400 @@
+hospitalisation|l'hospitalisation|hastaneye yatış|hôpital
+incontournable|=|vazgeçilmez, mutlaka görülmesi gereken|contourner
+interaction|l'interaction|etkileşim|agir
+protestantisme|le protestantisme|Protestanlık|protestant
+hormonal|=|hormonal|hormone
+impondérable|=|öngörülemez (les impondérables)|
+pesticide|le pesticide|tarım ilacı|
+pourfendre|=|şiddetle eleştirmek|fendre
+castagne|-||
+imposition|l'imposition|vergilendirme|impôt
+mobilier|=|taşınır (biens mobiliers)|meuble
+monastique|=|manastıra ait|monastère
+reconversion|la reconversion|meslek değiştirme, dönüşüm|convertir
+sous-louer|=|alt kiraya vermek|louer
+confluent|le confluent|iki nehrin kavşağı|
+indissoluble|=|çözülmez, bozulmaz|dissoudre
+productivité|la productivité|verimlilik|produire
+réchauffement|le réchauffement|ısınma (réchauffement climatique)|chaud
+tactile|=|dokunmatik|
+édit|l'édit|ferman|
+bloc-notes|le bloc-notes|not defteri|bloc
+inhiber|=|ketlemek, engellemek|inhibition
+totaliser|=|toplamda ulaşmak|total
+bordelais|=|Bordeaux'ya ait|Bordeaux
+concurrencer|=|rekabet etmek|concurrence
+flash-back|le flash-back|geriye dönüş (film)|
+joaillier|le joaillier / la joaillière|kuyumcu (mücevher)|joyau
+logistique|la logistique|lojistik|
+océanique|=|okyanusa ait|océan
+constructeur|-||
+emblématique|=|simgesel|emblème
+futuriste|=|fütürist|futur
+bénévolat|le bénévolat|gönüllülük|bénévole
+géographe|le / la géographe|coğrafyacı|géographie
+hippocampe|l'hippocampe|denizatı; hipokampus|
+inégalement|=|eşit olmayan şekilde|égal
+malformation|la malformation|doğuştan bozukluk|forme
+synapse|la synapse|sinaps|
+vaccination|la vaccination|aşılama|vaccin
+bailleur|le bailleur / la bailleresse|kiraya veren (bailleur de fonds: finansör)|bail
+ludique|=|eğlenceli, oyun gibi|
+réglementation|la réglementation|düzenleme, mevzuat|règle
+réglementer|=|düzenlemek (yasayla)|règle
+rémunération|la rémunération|ücret|rémunérer
+émergence|l'émergence|ortaya çıkış|émerger
+baladeur|le baladeur|walkman, taşınabilir müzik çalar|balader
+juxtaposer|=|yan yana koymak|poser
+économiste|l'économiste|ekonomist|économie
+rétribution|la rétribution|ücret, karşılık|
+argotique|=|argoya ait|argot
+collatéral|=|yan (dégâts collatéraux: yan zarar)|
+obtention|l'obtention|elde etme|obtenir
+ramoneur|le ramoneur|baca temizleyicisi|
+restrictif|=|kısıtlayıcı|restriction
+consensus|le consensus|uzlaşı, mutabakat|
+curatif|=|tedavi edici|cure
+décrier|=|kötülemek|crier
+indemniser|=|tazmin etmek|indemnité
+effervescent|=|köpüren; hareketli|effervescence
+appelant|-||
+pronom|le pronom|zamir|nom
+hard|-||
+prêt-à-porter|le prêt-à-porter|hazır giyim|porter
+sensibiliser|=|duyarlı kılmak, farkındalık yaratmak|sensible
+convivial|=|samimi, sıcak; kullanıcı dostu|convivialité
+divulgation|la divulgation|ifşa|divulguer
+ingénierie|l'ingénierie|mühendislik|ingénieur
+nuisance|la nuisance|rahatsızlık (nuisances sonores: gürültü kirliliği)|nuire
+persan|le persan|Farsça|
+électrode|l'électrode|elektrot|
+inadapté|=|uygun olmayan|adapter
+radioactivité|la radioactivité|radyoaktivite|
+renforcement|le renforcement|güçlendirme|renforcer
+trois-quarts|le trois-quarts|dörtte üç boy palto; (rugby) hücum oyuncusu|
+pragmatique|=|pragmatik, pratik|
+satirique|=|yergili, hiciv|satire
+hypertension|l'hypertension|yüksek tansiyon|tension
+pertinence|la pertinence|isabet, uygunluk|pertinent
+coexistence|la coexistence|bir arada yaşama|exister
+coordinateur|le coordinateur / la coordinatrice|koordinatör|coordonner
+légaliser|=|yasallaştırmak|légal
+méthane|le méthane|metan|
+moralisateur|=|ahlak dersi veren|moral
+rentabilité|la rentabilité|kârlılık|rentable
+exploitant|l'exploitant / l'exploitante|işletmeci (exploitant agricole: çiftçi)|exploiter
+prédisposition|la prédisposition|yatkınlık|disposer
+colza|le colza|kolza|
+reloger|=|yeni ev bulmak (yerinden edilenlere)|loger
+bilatéral|=|ikili, iki taraflı|
+investiture|l'investiture|göreve başlama töreni; aday gösterilme|investir
+juxtaposition|la juxtaposition|yan yana koyma|juxtaposer
+meunier|-||
+négritude|-||
+aromatique|=|aromatik (plantes aromatiques: baharat bitkileri)|arôme
+caritatif|=|hayır amaçlı|charité
+hexagone|l'hexagone|altıgen (l'Hexagone: Fransa)|
+méconnaissance|la méconnaissance|bilgisizlik, bilmeme|méconnaître
+spécialisation|la spécialisation|uzmanlaşma|spécialiste
+liseré|-||
+multinational|=|çok uluslu|nation
+optimal|=|en uygun|optimiser
+tourteau|-||
+andouillette|l'andouillette|bağırsak sucuğu (Fransız yemeği)|
+anesthésique|l'anesthésique|anestezik ilaç|anesthésie
+calanque|la calanque|kayalık koy (Akdeniz)|
+dévaloriser|=|değerini düşürmek|valeur
+enfermement|l'enfermement|kapatılma|enfermer
+helvétique|=|İsviçre'ye ait|
+synthétiser|=|sentezlemek; özetlemek|synthèse
+écologiste|=|çevreci|écologie
+civisme|le civisme|vatandaşlık bilinci|civique
+militantisme|le militantisme|aktivizm|militant
+pénaliser|=|cezalandırmak; dezavantajlı kılmak|pénal
+transmissible|=|bulaşıcı; aktarılabilir|transmettre
+footing|le footing|koşu (yavaş, sağlık için)|
+technocrate|le / la technocrate|teknokrat|
+baba|-||
+climatique|=|iklime ait|climat
+flexibilité|la flexibilité|esneklik|flexible
+hispanique|=|Hispanik|
+imputable|=|bağlanabilir, -e atfedilebilir|imputer
+institutionnel|=|kurumsal|institution
+marginaliser|=|dışlamak, kenara itmek|marge
+personnaliser|=|kişiselleştirmek|personne
+calculateur|=|hesapçı, çıkarcı|calculer
+dérogation|la dérogation|istisna, muafiyet|déroger
+simplification|la simplification|basitleştirme|simple
+sud-africain|=|Güney Afrikalı|
+bateau-mouche|le bateau-mouche|Seine üzerinde gezi teknesi|bateau
+appauvrissement|l'appauvrissement|yoksullaşma|pauvre
+cartésien|=|Kartezyen, mantıklı|
+durablement|=|kalıcı olarak|durable
+démographique|=|demografik|démographie
+fair-play|le fair-play|centilmence oyun|
+natalité|la natalité|doğum oranı|naître
+phrygien|-||
+éventuel|-||
+dissociation|la dissociation|ayrışma|dissocier
+analytique|=|çözümsel|analyse
+fascine|-||
+franco-allemand|=|Fransız-Alman|
+fulgurance|-||
+antillais|=|Antiller'e ait|
+fiabilité|la fiabilité|güvenilirlik|fiable
+malvenu|=|yersiz, uygunsuz|venir
+senior|le / la senior|yaşlı, kıdemli (les seniors)|
+assèchement|l'assèchement|kurutma|sec
+conflictuel|=|çatışmalı|conflit
+écologiste|l'écologiste|çevreci (kişi)|écologie
+nomadisme|le nomadisme|göçebelik|nomade
+processeur|le processeur|işlemci|
+reformuler|=|yeniden ifade etmek|formuler
+audit|l'audit|denetim|
+connotation|la connotation|yan anlam|
+généralisation|la généralisation|genelleme; yaygınlaşma|général
+musculation|la musculation|vücut geliştirme, ağırlık çalışma|muscle
+orbital|=|yörüngeye ait|orbite
+pluriel|=|çoğul (le pluriel: çoğul)|
+commercialiser|=|piyasaya sürmek|commerce
+généticien|le généticien / la généticienne|genetikçi|génétique
+télévisuel|=|televizyona ait|télévision
+discount|le discount|indirimli satış|
+attractif|=|cazip|attirer
+cancérigène|=|kanserojen|cancer
+réutiliser|=|yeniden kullanmak|utiliser
+management|le management|yönetim|
+remariage|le remariage|yeniden evlilik|marier
+subjectivité|la subjectivité|öznellik|subjectif
+clivage|le clivage|bölünme, ayrışma|
+génome|le génome|genom|gène
+métallurgie|la métallurgie|metalurji|métal
+écosystème|l'écosystème|ekosistem|
+acception|l'acception|anlam (kelime)|
+ténèbre|les ténèbres|karanlık|ténébreux
+émotivité|l'émotivité|duygusallık|émotif
+cursus|le cursus|öğrenim programı|
+ethnologue|l'ethnologue|etnolog|ethnologie
+individualiste|=|bireyci|individu
+phonétique|=|fonetik|
+polémique|=|polemik, tartışmalı|polémique
+concertiste|-||
+effraie|-||
+irréaliste|=|gerçekçi olmayan|réaliste
+randonneur|le randonneur / la randonneuse|yürüyüşçü (doğa)|randonnée
+électroménager|l'électroménager|beyaz eşya|
+spécificité|la spécificité|özgüllük|spécifique
+ambrer|ambré|kehribar renkli|ambre
+onirique|=|rüyaya ait, rüya gibi|
+causalité|la causalité|nedensellik|cause
+designer|le / la designer|tasarımcı|design
+drastique|=|sert, köklü|
+géographiquement|=|coğrafi olarak|géographie
+homologue|l'homologue|muadil, mevkidaş|
+intérimaire|=|geçici (travailleur intérimaire)|intérim
+microcosme|le microcosme|küçük dünya, mikrokozmos|
+migrant|le migrant / la migrante|göçmen|migration
+novateur|le novateur / la novatrice|yenilikçi|innover
+accroire|-||
+caniculaire|=|bunaltıcı sıcak|canicule
+dan|-||
+dioxyde|le dioxyde|dioksit (dioxyde de carbone)|oxyde
+machisme|le machisme|maçoluk|
+mandrin|-||
+microprocesseur|le microprocesseur|mikroişlemci|processeur
+mitiger|mitigé|karışık, ılımlı (avis mitigé)|
+pratiquant|le pratiquant / la pratiquante|dindar, ibadet eden; uygulayıcı|pratiquer
+tauromachie|la tauromachie|boğa güreşi sanatı|
+criminologie|la criminologie|kriminoloji|crime
+manutentionnaire|le / la manutentionnaire|yükleme-boşaltma işçisi|
+radical|le radical|kök (dilbilgisi, kimya)|
+mal-être|le mal-être|huzursuzluk, kendini iyi hissetmeme|être
+roman-feuilleton|le roman-feuilleton|tefrika roman|roman
+appropriation|l'appropriation|sahiplenme|approprier
+tsunami|le tsunami|tsunami|
+éditorial|=|yayıncılığa ait (l'éditorial: başyazı)|éditeur
+igname|l'igname|yam (bitki)|
+ouvre-boîte|l'ouvre-boîte|konserve açacağı|ouvrir
+émergent|=|yükselen (pays émergents)|émerger
+alarmiste|=|panik yaratan|alarme
+solvant|le solvant|çözücü|
+valorisant|=|onur verici, değer katan|valoriser
+horticulture|l'horticulture|bahçecilik|
+hydroélectrique|=|hidroelektrik|
+indemnisation|l'indemnisation|tazminat|indemniser
+réintroduire|=|yeniden sokmak|introduire
+sociabilité|la sociabilité|sosyallik|sociable
+cognitif|=|bilişsel|
+hypothalamus|-||
+débiteur|=|borçlu (compte débiteur)|dette
+embellissement|l'embellissement|güzelleştirme|embellir
+ethnie|l'ethnie|etnik grup|ethnique
+hétérogène|=|heterojen, karışık|
+anthropologique|=|antropolojik|anthropologie
+cinéphile|le / la cinéphile|sinemasever|cinéma
+monoxyde|le monoxyde|monoksit (monoxyde de carbone)|oxyde
+accidenter|accidenté|kaza geçirmiş; engebeli|accident
+environnemental|=|çevresel|environnement
+réaménager|=|yeniden düzenlemek|aménager
+démocratiquement|=|demokratik yolla|démocratie
+fruiter|fruité|meyvemsi|fruit
+parité|la parité|eşitlik (kadın-erkek); parite|pair
+prédominant|=|baskın|dominer
+salarier|-||
+comptage|le comptage|sayım|compter
+imposable|=|vergiye tabi|impôt
+égalitaire|=|eşitlikçi|égalité
+ethnologie|l'ethnologie|etnoloji|ethnie
+lapis-lazuli|le lapis-lazuli|lapis lazuli|
+neuronal|=|nöronal (réseau neuronal: yapay sinir ağı)|neurone
+anesthésique|=|uyuşturucu (tıbbi)|anesthésie
+juridiquement|=|hukuken|juridique
+nantais|=|Nantes'a ait|
+particularisme|le particularisme|yerel özellik|particulier
+prestataire|le / la prestataire|hizmet sağlayıcı|prestation
+exit|-||
+indonésien|=|Endonezyalı|
+suppléant|=|yedek, vekil|suppléer
+cathodique|=|katot (tube cathodique)|
+inconditionnel|l'inconditionnel / l'inconditionnelle|koşulsuz hayran|condition
+pollueur|le pollueur / la pollueuse|kirletici|polluer
+réadaptation|la réadaptation|rehabilitasyon|adapter
+alphabétisation|l'alphabétisation|okuma-yazma öğretme|alphabet
+aviaire|=|kuşlara ait (grippe aviaire: kuş gribi)|
+inaltéré|-||
+promotionnel|=|promosyonlu, indirimli|promotion
+vanillé|=|vanilyalı|vanille
+électroménager|=|ev aletlerine ait|
+culturellement|=|kültürel olarak|culture
+impressionnisme|l'impressionnisme|izlenimcilik|impression
+parachutisme|le parachutisme|paraşütçülük|parachute
+criminologue|le / la criminologue|kriminolog|criminologie
+reproductif|=|üreme (sıfat)|reproduire
+feuilletoniste|-||
+semi-liberté|la semi-liberté|yarı açık cezaevi rejimi|liberté
+sondeur|-||
+tutorat|le tutorat|danışmanlık, mentorluk|tuteur
+considérant|-||
+cosigner|=|ortak imzalamak|signer
+diktat|le diktat|dayatma|
+comporte|-||
+libéralisation|la libéralisation|serbestleştirme|libéral
+plasticité|la plasticité|esneklik, plastisite|plastique
+éligible|=|seçilebilir; hak kazanan|élire
+audiovisuel|l'audiovisuel|görsel-işitsel medya|
+interagir|=|etkileşimde bulunmak|interaction
+quantifier|=|ölçmek, sayısallaştırmak|quantité
+stylisme|le stylisme|moda tasarımı|style
+fédérer|=|bir araya getirmek|fédération
+polyvalent|=|çok yönlü|
+téléphonie|la téléphonie|telefon hizmetleri (téléphonie mobile)|téléphone
+adoubement|-||
+dissuasif|=|caydırıcı|dissuader
+diversification|la diversification|çeşitlendirme|diversifier
+exonérer|=|muaf tutmak|
+généraliste|=|genel (médecin généraliste: pratisyen hekim)|général
+café-théâtre|le café-théâtre|kafe-tiyatro|théâtre
+dynamiser|=|canlandırmak|dynamique
+méthodologie|la méthodologie|yöntembilim|méthode
+pluralité|la pluralité|çokluk, çoğulculuk|pluriel
+rouvre|-||
+sédentarité|la sédentarité|hareketsiz yaşam|sédentaire
+valentin|-||
+députer|-||
+listing|le listing|liste, döküm|liste
+moyenner|-||
+populariser|=|yaygınlaştırmak|populaire
+tabagisme|le tabagisme|tütün bağımlılığı (tabagisme passif: pasif içicilik)|tabac
+thématique|=|tematik|thème
+forfaitaire|=|götürü, sabit fiyatlı|forfait
+kinésithérapeute|le / la kinésithérapeute|fizyoterapist (kiné)|
+magnitude|la magnitude|büyüklük (deprem)|
+vertical|-||
+anglophone|=|İngilizce konuşan|
+arthurien|-||
+concertation|la concertation|danışma, istişare|concerter
+trentenaire|=|otuzlu yaşlarda|trente
+cybernétique|la cybernétique|sibernetik|
+médiatisation|la médiatisation|medyada yer alma|média
+pavillonnaire|=|müstakil evlerden oluşan (quartier pavillonnaire)|pavillon
+tertiaire|=|üçüncül (secteur tertiaire: hizmet sektörü)|
+altérité|l'altérité|ötekilik|autre
+biotechnologie|la biotechnologie|biyoteknoloji|
+camerounais|=|Kamerunlu|
+discriminatoire|=|ayrımcı|discrimination
+amérindien|=|Kızılderili|
+cardio-vasculaire|=|kalp-damar (maladies cardio-vasculaires)|
+démocratisation|la démocratisation|demokratikleşme; yaygınlaşma|démocratie
+fragiliser|=|zayıflatmak|fragile
+hors-série|=|özel sayı|série
+moderniste|=|modernist|moderne
+thématique|la thématique|tema, konu|thème
+validation|la validation|onaylama|valider
+vedettariat|-||
+xénophobe|=|yabancı düşmanı|
+consumériste|=|tüketimci|consommer
+déclassement|le déclassement|statü kaybı|classe
+désacralisation|-||
+féminiser|=|kadınlaştırmak (meslek adlarını)|féminin
+industriellement|=|endüstriyel olarak|industrie
+jouteur|-||
+migratoire|=|göçe ait|migration
+médiéviste|-||
+organigramme|l'organigramme|organizasyon şeması|organiser
+volontariste|=|iradeci, kararlı|volonté
+biométrique|=|biyometrik|
+coauteur|le coauteur / la coautrice|ortak yazar|auteur
+faisabilité|la faisabilité|uygulanabilirlik|faire
+globalisation|la globalisation|küreselleşme|global
+prévisionnel|=|öngörüye dayalı (budget prévisionnel)|prévoir
+quantitatif|=|nicel|quantité
+curseur|le curseur|imleç|
+déviance|la déviance|sapkınlık|dévier
+industrialiser|=|sanayileştirmek|industrie
+différenciation|la différenciation|farklılaşma|différence
+garou|le loup-garou|kurt adam|loup
+libératoire|-||
+nutritionnel|=|beslenmeye ait|nutrition
+pandémie|la pandémie|pandemi|
+référencer|=|kataloglamak, referans vermek|référence
+intensification|l'intensification|yoğunlaşma|intense
+plébisciter|=|büyük çoğunlukla onaylamak|
+polymère|le polymère|polimer|
+renouvelable|=|yenilenebilir|renouveler
+sensibilisation|la sensibilisation|bilinçlendirme|sensibiliser
+agro-alimentaire|=|gıda sanayiine ait|aliment
+bibliographique|=|kaynakçaya ait|bibliographie
+factuel|=|olgusal|fait
+lectorat|le lectorat|okur kitlesi|lecteur
+micro-ordinateur|le micro-ordinateur|kişisel bilgisayar|ordinateur
+socioculturel|=|sosyokültürel|culture
+assavoir|-||
+non-fumeur|le non-fumeur|sigara içmeyen (kişi)|fumeur
+pérenne|=|kalıcı, sürekli|
+sérier|-||
+hydratation|l'hydratation|nemlendirme|hydrater
+puriste|le / la puriste|dilde arılıkçı|pur
+majoritairement|=|çoğunlukla|majorité
+endormissement|l'endormissement|uykuya dalma|endormir
+pile|-||
+agronomique|=|tarımbilime ait|
+informatif|=|bilgilendirici|information
+socialisation|la socialisation|toplumsallaşma|social
+critiquable|=|eleştirilebilir|critiquer
+délocaliser|=|üretimi yurt dışına taşımak|local
+inventivité|l'inventivité|yaratıcılık|inventer
+monoparental|=|tek ebeveynli|parent
+multidisciplinaire|=|çok disiplinli|discipline
+multimédia|=|multimedya|média
+peul|-||
+antitabac|=|tütün karşıtı|tabac
+banalisation|la banalisation|sıradanlaşma|banal
+bilinguisme|le bilinguisme|iki dillilik|bilingue
+contre-indication|la contre-indication|kontrendikasyon|indication
+expatriation|l'expatriation|yurt dışına yerleşme|expatrier
+guyanais|=|Guyanalı|
+individualisé|=|kişiye özel|individu
+laguiole|-||
+pyrénéen|=|Pireneler'e ait|
+théoriser|=|kuramlaştırmak|théorie
+compétitivité|la compétitivité|rekabet gücü|compétitif

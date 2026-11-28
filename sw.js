@@ -1,5 +1,5 @@
 // Çevrimdışı çalışma: uygulama dosyaları önbellekte; çevrimiçiyken güncellenir.
-const CACHE = "francais-v9";
+const CACHE = "francais-v10";
 const FILES = ["./", "./index.html", "./data/seed.json", "./manifest.webmanifest",
                "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
