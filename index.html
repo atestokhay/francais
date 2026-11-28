@@ -176,6 +176,8 @@ section+section{margin-top:26px}
 .family .ftitle{font-size:12.5px;color:var(--bord);font-weight:600;margin-bottom:4px}
 .flink{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) auto;gap:12px;align-items:baseline;padding:9px 10px;margin:0 -10px;border-radius:8px;text-decoration:none;color:var(--ink)}
 .flink:hover{background:var(--paper)}
+.thlink{text-decoration:none;color:inherit}.thlink:hover{color:var(--bord)}
+.family .eyebrow a{color:inherit}
 .flink .ff{font-family:var(--serif);font-size:18px;border-bottom:1px solid transparent}
 .flink:hover .ff{color:var(--bord)}
 .flink .ft{color:var(--muted);font-size:14px}
@@ -308,6 +310,9 @@ const TAG_TR = { "Mes verbes":"Fiillerim", "Familles de mots":"Kelime aileleri",
   "Aliments":"Yiyecekler", "Boissons":"İçecekler", "Légumes":"Sebzeler", "Fruits":"Meyveler", "Cuisson":"Pişirme", "Ustensiles":"Mutfak gereçleri",
   "Assaisonnement":"Baharat", "Emballages":"Ambalaj", "Verbes":"Fiiller",
   "Sans catégorie":"Kategorisiz" };
+const THEMES = {ev:["Maison & objets","Ev & Eşya"],yi:["Alimentation","Yiyecek & İçecek"],vu:["Corps & santé","Vücut & Sağlık"],gi:["Vêtements & apparence","Giyim & Görünüş"],ai:["Famille & relations","Aile & İlişkiler"],du:["Émotions & caractère","Duygular & Karakter"],do:["Nature, météo & géographie","Doğa, Hava & Coğrafya"],hy:["Animaux & plantes","Hayvanlar & Bitkiler"],ze:["Temps & calendrier","Zaman & Takvim"],sh:["Ville & lieux","Şehir & Mekânlar"],ul:["Transports & voyages","Ulaşım & Seyahat"],is:["Travail & métiers","İş & Meslekler"],ek:["Économie & commerce","Ekonomi & Ticaret"],eg:["Éducation & langue","Eğitim & Dil"],bi:["Sciences & techniques","Bilim & Teknoloji"],mz:["Matériaux & outils","Malzeme & Aletler"],sa:["Arts, culture & médias","Sanat, Kültür & Medya"],sp:["Sports & loisirs","Spor & Eğlence"],to:["Société & politique","Toplum & Siyaset"],ta:["Histoire, religion & guerre","Tarih, Din & Savaş"],hu:["Droit, crime & sécurité","Hukuk, Suç & Güvenlik"],dn:["Pays & peuples","Ülkeler & Halklar"],ds:["Pensée & communication","Düşünce & İletişim"],ey:["Actions & mouvements","Eylem & Hareket"],ni:["Qualités, quantités & mesures","Nitelik, Miktar & Ölçü"],dl:["Mots grammaticaux","Dilbilgisi sözcükleri"],ka:["Expressions & interjections","Kalıplar & Ünlemler"]};
+function thL(k){ const t = THEMES[k]; return t ? (LANG==="tr" ? t[1] : t[0]) : k; }
+function themeKeys(){ return Object.keys(THEMES).sort((a,b)=>thL(a).localeCompare(thL(b), LANG==="tr"?"tr":"fr")); }
 function tagL(t){ if (LANG !== "tr") return t; return String(t).split(" · ").map(p => TAG_TR[p] || p).join(" · "); }
 /* groupes verbaux & genre */
 const IR3 = ["venir","tenir","partir","sortir","ouvrir","offrir","couvrir","souffrir","courir","dormir","sentir","servir","mourir","mentir","cueillir","fuir","acquérir","conquérir","vêtir","bouillir","quérir"];
@@ -443,7 +448,7 @@ function allCards(){
       .sort((a,b)=>(USER[a].created||USER[a].t)-(USER[b].created||USER[b].t));
   for (const id of extra) out.push(getCard(id));
   FOLD.clear();
-  out.forEach(c => FOLD.set(c.id, fold(c.fr + " " + c.tr + " " + (c.note||"") + " " + (c.tags||[]).join(" ") + " " + (c.ex||[]).map(e=>e.fr+" "+e.tr).join(" "))));
+  out.forEach(c => FOLD.set(c.id, fold(c.fr + " " + c.tr + " " + (c.note||"") + " " + (c.tags||[]).join(" ") + " " + (c.th||[]).map(k=>THEMES[k]?THEMES[k].join(" "):"").join(" ") + " " + (c.ex||[]).map(e=>e.fr+" "+e.tr).join(" "))));
   _cache = out; return out;
 }
 function srsOf(id){ return USER[id] && USER[id].srs || null; }
@@ -740,7 +745,7 @@ function renderSession(app){
   if (!id){ return renderSummary(app); }
   const c = getCard(id), s = srsOf(id);
   const mode = MODES.find(m=>m.id===session.mode) || {title:"", n:total};
-  const tags = (c.tags||[]).slice(0,2).map(tagL).join(" · ");
+  const tags = ((c.th&&c.th.length) ? c.th.map(thL) : (c.tags||[]).slice(0,2).map(tagL)).join(" · ");
   app.innerHTML = `
     <div class="sesshead">
       <button class="iconbtn" id="quit" title="${T("Quitter (Échap)","Çık (Esc)")}">${ICON.close}</button>
@@ -824,7 +829,7 @@ function filtered(){
   return allCards().filter(c => {
     if (dictState.type && c.type !== dictState.type) return false;
     if (dictState.lv && (dictState.lv === "-" ? c.lv : c.lv !== dictState.lv)) return false;
-    if (dictState.tag && !(c.tags||[]).includes(dictState.tag)) return false;
+    if (dictState.tag && (dictState.tag.startsWith("th:") ? !(c.th||[]).includes(dictState.tag.slice(3)) : !(c.tags||[]).includes(dictState.tag))) return false;
     if (dictState.st){ const st = dictState.st === "due" ? (isDue(c.id,t)?"due":"") : stage(c.id); if (st !== dictState.st) return false; }
     if (q && !q.split(/\s+/).every(w => FOLD.get(c.id).includes(w))) return false;
     return true;
@@ -836,7 +841,7 @@ function renderDict(app){
     <input class="search" id="q" placeholder="${T("Rechercher en français ou en turc…","Fransızca ya da Türkçe ara…")}" value="${esc(dictState.q)}" autocomplete="off">
     <div class="filters">
       <select id="ft"><option value="">${T("Tous les types","Tüm türler")}</option>${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${dictState.type===k?"selected":""}>${v}</option>`).join("")}</select>
-      <select id="fc"><option value="">${T("Toutes les catégories","Tüm kategoriler")}</option>${tags.map(t=>`<option value="${esc(t)}" ${dictState.tag===t?"selected":""}>${esc(tagL(t))}</option>`).join("")}</select>
+      <select id="fc"><option value="">${T("Toutes les catégories","Tüm kategoriler")}</option><optgroup label="${T("Thèmes","Konular")}">${themeKeys().map(k=>`<option value="th:${k}" ${dictState.tag==="th:"+k?"selected":""}>${esc(thL(k))}</option>`).join("")}</optgroup>${tags.length?`<optgroup label="${T("Mes listes","Listelerim")}">${tags.map(t=>`<option value="${esc(t)}" ${dictState.tag===t?"selected":""}>${esc(tagL(t))}</option>`).join("")}</optgroup>`:""}</select>
       <select id="fs"><option value="">${T("Tous les statuts","Tüm durumlar")}</option>${["new","learning","known","due"].map(k=>`<option value="${k}" ${dictState.st===k?"selected":""}>${STATUS_FR[k]}</option>`).join("")}</select>
       <select id="fl"><option value="">${T("Tous les niveaux","Tüm seviyeler")}</option>${LVS.map(k=>`<option value="${k}" ${dictState.lv===k?"selected":""}>${k}</option>`).join("")}<option value="-" ${dictState.lv==="-"?"selected":""}>${T("sans niveau","seviyesiz")}</option></select>
     </div>
@@ -877,12 +882,13 @@ function renderDetail(app){
       <div class="row"><button class="btn ghost" id="back">← ${T("Retour","Geri")}</button>${session && session.i < session.ids.length ? `<button class="btn ghost" data-go="session">${T("Reprendre la session","Oturuma dön")}</button>` : ""}<span class="spacer"></span>
         ${TTS?`<button class="iconbtn" id="say" title="${T("Écouter","Dinle")}">${ICON.speak}</button>`:""}
         <button class="btn" id="edit">${T("Modifier","Düzenle")}</button></div>
-      <div class="row" style="margin-top:22px;gap:8px"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${lvBadge(c)}${gramBadge(c)}${(c.tags||[]).map(t=>`<span class="tag">· ${esc(tagL(t))}</span>`).join("")}</div>
+      <div class="row" style="margin-top:22px;gap:8px"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${lvBadge(c)}${gramBadge(c)}${(c.th||[]).map(k=>`<a href="#" class="tag thlink" data-th="${k}">· ${esc(thL(k))}</a>`).join("")}${(c.tags||[]).map(t=>`<span class="tag">· ${esc(tagL(t))}</span>`).join("")}</div>
       <div class="word">${esc(c.fr)}</div>
       <div class="tr">${esc(c.tr)}</div>
       ${c.note?`<div class="note">${esc(c.note)}</div>`:""}
       ${(c.ex||[]).length?`<section><div class="eyebrow">${T("Exemples","Örnek cümleler")}</div>${examples(c)}</section>`:""}
       ${familyBlock(c)}
+      ${sameTheme(c)}
       <section>
         <div class="eyebrow">${T("Apprentissage","Öğrenme")}</div>
         <div class="kv">
@@ -900,6 +906,7 @@ function renderDetail(app){
         <span id="delwrap"><button class="btn danger" id="del">${T("Supprimer","Sil")}</button></span>
       </section>
     </div>`;
+  app.querySelectorAll("[data-th]").forEach(l => l.onclick = e => { e.preventDefault(); Object.assign(dictState,{tag:"th:"+l.dataset.th,q:"",type:"",st:"",lv:"",limit:150}); go("dictionnaire"); });
   $("#edit").onclick = () => go("ajouter", { id:c.id, ret:"detail" });
   $("#back").onclick = () => { if (navCount > 1) history.back(); else go("dictionnaire"); };
   const say = $("#say"); if (say) say.onclick = () => speak(c.fr);
@@ -917,6 +924,20 @@ function familyBlock(c){
     ${Object.keys(groups).sort((a,b)=>orderT.indexOf(a)-orderT.indexOf(b)).map(t => `
       <div class="fgroup"><div class="ftitle">${esc(TYPES_PL[t]||t)}</div>
       ${groups[t].map(r => `<a href="#mot-${esc(r.id)}" class="flink"><span class="ff">${esc(r.fr)}</span><span class="ft">${esc(r.tr)}</span><span class="st st-${statusOf(r.id)}"></span></a>`).join("")}</div>`).join("")}
+  </section>`;
+}
+function hashStr(s){ let h = 2166136261; for (let i=0;i<s.length;i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function sameTheme(c){
+  const rel = (c.rel||[]).filter(getCard);
+  if (rel.length >= 4 || !(c.th||[]).length) return "";
+  const k = c.th[0], LVI = { A1:1, A2:2, B1:3, B2:4, C1:5, C2:6 }, lv = LVI[c.lv] || 0;
+  const pool = allCards().filter(o => o.id !== c.id && (o.th||[]).includes(k) && !rel.includes(o.id))
+    .map(o => [o, (lv && LVI[o.lv] ? Math.abs(LVI[o.lv]-lv) : 2) * 2 + (o.type===c.type?0:1) + (hashStr(c.id+o.id) % 1000)/1000]);
+  pool.sort((a,b)=>a[1]-b[1]);
+  const pick = pool.slice(0, rel.length ? 6 : 10).map(x=>x[0]);
+  if (!pick.length) return "";
+  return `<section class="family"><div class="eyebrow">${T("Même thème","Aynı kategoriden")} · <a href="#" data-th="${k}">${esc(thL(k))}</a></div>
+    ${pick.map(r => `<a href="#mot-${esc(r.id)}" class="flink"><span class="ff">${esc(r.fr)}</span><span class="ft">${esc(r.tr)}</span><span class="st st-${statusOf(r.id)}"></span></a>`).join("")}
   </section>`;
 }
 function askConfirm(btn, q, fn){
@@ -959,7 +980,8 @@ function renderEdit(app){
       </div>
       <div class="field" id="gfield" style="${draft.type==="nom"?"":"display:none"}"><label for="gen">${T("Genre","Cinsiyet")}</label><select id="gen">
         ${[["",T("automatique (d'après l'article)","otomatik (artikelden)")],["m",T("masculin (m)","eril (m)")],["f",T("féminin (f)","dişil (f)")],["mf",T("masculin et féminin (m / f)","eril ve dişil (m / f)")],["mpl",T("masculin pluriel","eril çoğul")],["fpl",T("féminin pluriel","dişil çoğul")]].map(([k,v])=>`<option value="${k}" ${(draft.g||"")===k?"selected":""}>${v}</option>`).join("")}</select></div>
-      <div class="field"><label for="tags">${T("Catégories","Kategoriler")} <span style="text-transform:none;letter-spacing:0;font-weight:400">(${T("séparées par des virgules","virgülle ayır")})</span></label>
+      <div class="field"><label for="thm">${T("Thème","Konu")}</label><select id="thm"><option value="">—</option>${themeKeys().map(k=>`<option value="${k}" ${(draft.th||[])[0]===k?"selected":""}>${esc(thL(k))}</option>`).join("")}</select></div>
+      <div class="field"><label for="tags">${T("Mes listes","Listelerim")} <span style="text-transform:none;letter-spacing:0;font-weight:400">(${T("séparées par des virgules","virgülle ayır")})</span></label>
         <input id="tags" list="taglist" value="${esc((draft.tags||[]).join(", "))}" placeholder="${T("ex. Voyage, Émotions","ör. Seyahat, Duygular")}"><datalist id="taglist">${tags.map(t=>`<option value="${esc(t)}">`).join("")}</datalist></div>
       <div class="field"><label>${T("Mots liés","İlişkili kelimeler")} <span style="text-transform:none;letter-spacing:0;font-weight:400">(${T("facultatif — le lien est ajouté dans les deux sens","isteğe bağlı — bağlantı iki yönlü eklenir")})</span></label>
         <div class="chips" id="relchips"></div>
@@ -970,6 +992,7 @@ function renderEdit(app){
     </form>`;
   const syncDraft = () => {
     draft.fr = $("#fr").value; draft.tr = $("#tr").value; draft.type = $("#type").value; draft.note = $("#note").value; draft.g = $("#gen").value;
+    draft.th = $("#thm").value ? [$("#thm").value].concat((draft.th||[]).slice(1).filter(x=>x!==$("#thm").value)) : [];
     draft.tags = $("#tags").value.split(",").map(s=>s.trim()).filter(Boolean);
     draft.ex = [...app.querySelectorAll(".exrow")].map(r => ({ fr: r.children[0].value, tr: r.children[1].value }));
   };
@@ -1005,7 +1028,7 @@ function renderEdit(app){
     const fr = draft.fr.trim(), tr = draft.tr.trim();
     if (!fr || !tr){ toast(T("Le français et le turc sont obligatoires","Fransızca ve Türkçe alanları zorunlu")); return; }
     const card = { id: editId || newId(), fr: fr.replace(/\s+/g," "), tr, type: draft.type, tags: draft.tags,
-                   rel: [...new Set(draft.rel)].filter(getCard), ...(draft.type==="nom" && draft.g ? { g: draft.g } : {}), ex: draft.ex.map(x=>({fr:x.fr.trim(),tr:x.tr.trim()})).filter(x=>x.fr), note: draft.note.trim() };
+                   rel: [...new Set(draft.rel)].filter(getCard), ...((draft.th||[]).length ? { th: draft.th } : {}), ...(draft.type==="nom" && draft.g ? { g: draft.g } : {}), ex: draft.ex.map(x=>({fr:x.fr.trim(),tr:x.tr.trim()})).filter(x=>x.fr), note: draft.note.trim() };
     const before = existing ? (existing.rel||[]) : [];
     const patch = { card };
     if (!existing) patch.created = now();
@@ -1034,7 +1057,7 @@ function renderStats(app){
   }
   for (const id in USER) for (const h of USER[id].hist||[]) if (h.t > now()-30*DAY){ lastMonth++; if (h.r >= 2) good++; }
   const byTag = {};
-  for (const card of allCards()) for (const tg of (card.tags && card.tags.length ? card.tags : ["Sans catégorie"])){ const b = byTag[tg] || (byTag[tg] = [0,0,0]); b[0]++; const st = stage(card.id); if (st==="known") b[1]++; else if (st==="learning") b[2]++; }
+  for (const card of allCards()) for (const tg of (card.th && card.th.length ? card.th.map(k=>"th:"+k) : card.tags && card.tags.length ? card.tags : ["Sans catégorie"])){ const b = byTag[tg] || (byTag[tg] = [0,0,0]); b[0]++; const st = stage(card.id); if (st==="known") b[1]++; else if (st==="learning") b[2]++; }
   const pct = n => c.total ? (n/c.total*100).toFixed(2)+"%" : "0";
   const dayName = i => i===0 ? T("Aujourd'hui","Bugün") : i===1 ? T("Demain","Yarın") : new Date(t0 + i*DAY + 3600e3).toLocaleDateString(LOC(),{weekday:"long"});
   const lastExp = META.lastExport;
@@ -1061,7 +1084,7 @@ function renderStats(app){
 
     <section class="panel"><div class="eyebrow" style="margin-bottom:6px">${T("Par catégorie","Kategoriye göre")}</div>
       <table><tr><th>${T("Catégorie","Kategori")}</th><th class="num">${T("Total","Toplam")}</th><th class="num">${T("En cours","Öğreniliyor")}</th><th class="num">${T("Acquis","Öğrenildi")}</th></tr>
-      ${Object.entries(byTag).sort((x,y)=>y[1][0]-x[1][0]).map(([k,v])=>`<tr><td><a href="#" data-tag="${esc(k)}">${esc(tagL(k))}</a></td><td class="num">${v[0]}</td><td class="num">${v[2]}</td><td class="num">${v[1]}</td></tr>`).join("")}</table>
+      ${Object.entries(byTag).sort((x,y)=>y[1][0]-x[1][0]).map(([k,v])=>`<tr><td><a href="#" data-tag="${esc(k)}">${esc(k.startsWith("th:")?thL(k.slice(3)):tagL(k))}</a></td><td class="num">${v[0]}</td><td class="num">${v[2]}</td><td class="num">${v[1]}</td></tr>`).join("")}</table>
     </section>
 
     <section class="panel" id="backup">

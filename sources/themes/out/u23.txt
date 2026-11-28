@@ -1,0 +1,72 @@
+denim|gi|Cette veste est en denim.|Bu ceket kot kumaşından.
+globalité|ni|Il faut voir le problème dans sa globalité.|Sorunu bütünlüğü içinde görmek gerekiyor.
+locatif|ev|Il investit dans l'immobilier locatif.|Kiralık gayrimenkule yatırım yapıyor.
+enneigement|do|L'enneigement est bon cette année.|Bu yıl kar kalınlığı iyi.
+légitimation|to|Il cherche une légitimation populaire.|Halk desteğiyle meşruiyet arıyor.
+américanisation|to|On critique l'américanisation de la culture.|Kültürün Amerikanlaşması eleştiriliyor.
+kafkaïen|ni|C'est une situation kafkaïenne.|Kafkaesk bir durum.
+quadriennal|ze|C'est un plan quadriennal.|Dört yıllık bir plan.
+substrat|bi|Les plantes poussent sur un substrat.|Bitkiler bir alt tabaka üzerinde büyür.
+eurasien|dn|La Turquie est un pays eurasien.|Türkiye bir Avrasya ülkesidir.
+exigible|ek|La somme est exigible immédiatement.|Tutarın hemen ödenmesi gerekiyor.
+incitatif|ek|Ce sont des mesures incitatives.|Teşvik edici önlemler.
+interculturel|to|Ils organisent un échange interculturel.|Kültürlerarası bir değişim düzenliyorlar.
+jumelage|sh|Notre ville a un jumelage avec une ville allemande.|Şehrimizin bir Alman şehriyle kardeş şehir ilişkisi var.
+linguistiquement|eg|Ces deux langues sont linguistiquement proches.|Bu iki dil dilbilimsel olarak yakın.
+micro-organisme|bi|Les bactéries sont des micro-organismes.|Bakteriler mikroorganizmadır.
+régalien|to|La justice est une fonction régalienne.|Adalet bir devlet işlevidir.
+réinscrire|eg|Il s'est réinscrit à l'université.|Üniversiteye yeniden kaydoldu.
+répulsif|hy|J'utilise un répulsif contre les moustiques.|Sivrisineklere karşı kovucu kullanıyorum.
+sémiologie|eg|Il étudie la sémiologie.|Göstergebilim okuyor.
+thésard|eg|Les thésards travaillent au laboratoire.|Doktora öğrencileri laboratuvarda çalışıyor.
+épidémiologiste|vu|L'épidémiologiste suit l'évolution du virus.|Epidemiyolog virüsün gelişimini takip ediyor.
+biotope|hy|Ce marais est un biotope fragile.|Bu bataklık hassas bir biyotop.
+chroniquement|vu|Il est chroniquement fatigué.|Kronik olarak yorgun.
+consultable|eg|Le document est consultable en ligne.|Belge çevrimiçi incelenebilir.
+fonctionnalité|bi|Cette application a de nouvelles fonctionnalités.|Bu uygulamanın yeni özellikleri var.
+guatémaltèque|dn|Il est guatémaltèque.|Guatemalalı.
+iconographique|sa|C'est une recherche iconographique.|İkonografik bir araştırma.
+océanographe|bi|L'océanographe étudie les courants marins.|Okyanusbilimci deniz akıntılarını inceliyor.
+paléolithique|ta|Ces outils datent du paléolithique.|Bu aletler Paleolitik çağdan kalma.
+paritaire|is|C'est une commission paritaire.|Eşit temsilli bir komisyon.
+résiliation|hu|Il a envoyé une lettre de résiliation.|Fesih mektubu gönderdi.
+technocratique|to|C'est une décision technocratique.|Teknokratik bir karar.
+fioul|ev|La maison est chauffée au fioul.|Ev mazotla ısıtılıyor.
+antiviral|vu|Il prend un traitement antiviral.|Antiviral tedavi görüyor.
+interactivité|bi|Ce site manque d'interactivité.|Bu site etkileşimden yoksun.
+submersion|do|Les côtes risquent la submersion.|Kıyılar su altında kalma riski taşıyor.
+autosuffisant|ek|Le pays est autosuffisant en blé.|Ülke buğdayda kendi kendine yetiyor.
+eldorado|ek|Ce pays est un eldorado pour les investisseurs.|Bu ülke yatırımcılar için bir eldorado.
+malus|ul|Il a un malus sur son assurance auto.|Araç sigortasında ceza primi var.
+revitalisant|gi|J'applique un soin revitalisant.|Canlandırıcı bir bakım ürünü sürüyorum.
+surtaxer|ek|Le gouvernement veut surtaxer les produits importés.|Hükümet ithal ürünlere ek vergi koymak istiyor.
+antibactérien|vu|C'est un savon antibactérien.|Antibakteriyel bir sabun.
+attribuable|ni|L'accident est attribuable à la fatigue.|Kaza yorgunluğa atfedilebilir.
+biaisé|ds|C'est une analyse biaisée.|Taraflı bir analiz.
+biométrie|bi|Le passeport utilise la biométrie.|Pasaport biyometri kullanıyor.
+circadien|vu|Le rythme circadien règle le sommeil.|Günlük ritim uykuyu düzenler.
+modélisme|sp|Il fait du modélisme ferroviaire.|Tren maketçiliği yapıyor.
+ocytocine|vu|L'ocytocine est l'hormone de l'attachement.|Oksitosin bağlanma hormonudur.
+rééligible|to|Le maire est rééligible.|Belediye başkanı yeniden seçilebilir.
+trekking|sp|Ils font du trekking au Népal.|Nepal'de doğa yürüyüşü yapıyorlar.
+attentiste|to|Le gouvernement adopte une politique attentiste.|Hükümet bekle-gör politikası izliyor.
+cleptomanie|vu|Elle souffre de cleptomanie.|Kleptomani hastası.
+dengue|vu|La dengue est transmise par un moustique.|Dang humması bir sivrisinekle bulaşır.
+interdépendant|ek|Les économies sont interdépendantes.|Ekonomiler karşılıklı bağımlıdır.
+mémorisation|eg|La mémorisation du vocabulaire demande du temps.|Kelime ezberlemek zaman alır.
+octet|bi|Un octet contient huit bits.|Bir bayt sekiz bit içerir.
+transnational|ek|C'est une entreprise transnationale.|Uluslarötesi bir şirket.
+traçabilité|yi|La traçabilité de la viande est garantie.|Etin izlenebilirliği garanti ediliyor.
+agroalimentaire|ek|Il travaille dans l'industrie agroalimentaire.|Gıda sanayisinde çalışıyor.
+dématérialisation|bi|La dématérialisation des factures progresse.|Faturaların dijitalleşmesi ilerliyor.
+dérogatoire|hu|C'est un régime dérogatoire.|İstisnai bir düzenleme.
+filaire|bi|J'utilise une souris filaire.|Kablolu fare kullanıyorum.
+féminisation|eg|On parle de la féminisation des noms de métiers.|Meslek adlarının kadınlaştırılmasından söz ediliyor.
+intercommunal|to|C'est un projet intercommunal.|Belediyeler arası bir proje.
+interconnexion|bi|L'interconnexion des réseaux est nécessaire.|Ağların ara bağlantısı gerekli.
+jogger|sp|Il jogge tous les matins.|Her sabah koşu yapıyor.
+lapalissade|ds|C'est une lapalissade !|Bu malumu ilam!
+lisibilité|eg|La lisibilité du texte est importante.|Metnin okunabilirliği önemli.
+multiculturalisme|to|Le Canada défend le multiculturalisme.|Kanada çokkültürlülüğü savunur.
+neurobiologie|bi|Il fait des recherches en neurobiologie.|Nörobiyoloji alanında araştırma yapıyor.
+préconisation|ds|Il suit les préconisations du médecin.|Doktorun tavsiyelerine uyuyor.

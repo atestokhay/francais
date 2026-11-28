@@ -78,6 +78,11 @@ def load_out():
             res[x[0]] = codes
             if len(y) >= 4 and y[2].strip():
                 EXS[x[0]] = {"fr": y[2].strip(), "tr": y[3].strip()}
+    extra = DIR / "extra_ex.txt"
+    if extra.exists():
+        for l in extra.read_text(encoding="utf-8").splitlines():
+            p = l.split("|")
+            if len(p) == 3: EXS.setdefault(p[0].strip(), {"fr": p[1].strip(), "tr": p[2].strip()})
     return res
 
 

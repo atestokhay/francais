@@ -1,0 +1,190 @@
+s0028|Nous avons passé de bonnes vacances.|Güzel bir tatil geçirdik.
+s0031|Tiens mon sac, s'il te plaît.|Çantamı tut lütfen.
+s0056|Arrête de parler !|Konuşmayı kes!
+s0058|J'ai décidé de partir.|Gitmeye karar verdim.
+s0076|Il craint le froid.|Soğuktan çekiniyor.
+s0077|J'espère que tu vas bien.|Umarım iyisindir.
+s0078|Je vous souhaite une bonne journée.|Size iyi günler dilerim.
+s0079|Il a accepté l'invitation.|Daveti kabul etti.
+s0080|Elle a refusé mon aide.|Yardımımı reddetti.
+s0083|Garde la monnaie.|Üstü kalsın.
+s0084|Laisse-moi tranquille.|Beni rahat bırak.
+s0088|Ils construisent une nouvelle école.|Yeni bir okul inşa ediyorlar.
+s0092|Le serveur sert le café.|Garson kahveyi servis ediyor.
+s0094|Montre-moi tes photos.|Bana fotoğraflarını göster.
+s0095|Il cache les cadeaux dans l'armoire.|Hediyeleri dolaba saklıyor.
+s0097|Le pompier a sauvé l'enfant.|İtfaiyeci çocuğu kurtardı.
+s0098|Il est guéri de sa grippe.|Gribinden iyileşti.
+s0099|Les enfants grandissent vite.|Çocuklar çabuk büyüyor.
+s0100|Mon père a vieilli.|Babam yaşlandı.
+s0102|Je balaie la cuisine.|Mutfağı süpürüyorum.
+s0103|Il aspire le salon.|Salonu elektrik süpürgesiyle süpürüyor.
+s0104|Elle repasse ses chemises.|Gömleklerini ütülüyor.
+s0105|Le linge sèche au soleil.|Çamaşırlar güneşte kuruyor.
+s0106|Plie tes vêtements.|Kıyafetlerini katla.
+s0107|J'arrose les fleurs le soir.|Akşamları çiçekleri suluyorum.
+s0109|Ne jette pas tes papiers par terre.|Kâğıtlarını yere atma.
+s0110|Nous trions nos déchets.|Çöplerimizi ayırıyoruz.
+s0114|Je me douche tous les matins.|Her sabah duş alıyorum.
+s0115|Brosse-toi les dents !|Dişlerini fırçala!
+s0116|Elle se coiffe devant le miroir.|Aynanın önünde saçını yapıyor.
+s0117|Il se rase chaque matin.|Her sabah tıraş oluyor.
+s0120|Chausse-toi, on part !|Ayakkabılarını giy, gidiyoruz!
+s0124|Il s'allonge sur le canapé.|Kanepeye uzanıyor.
+s0126|Je n'arrive pas à me garer.|Park edemiyorum.
+s0128|Ralentis, il y a une école !|Yavaşla, okul var!
+s0129|Il a accéléré sur l'autoroute.|Otoyolda hızlandı.
+s0131|Il pleut depuis ce matin.|Sabahtan beri yağmur yağıyor.
+s0132|Il neige en montagne.|Dağda kar yağıyor.
+s0133|Il a gelé cette nuit.|Bu gece don oldu.
+s0134|Le soleil brille.|Güneş parlıyor.
+s0135|Le vent souffle fort.|Rüzgâr sert esiyor.
+s0136|Les fleurs poussent au printemps.|Çiçekler ilkbaharda büyür.
+s0137|Nous avons planté un arbre.|Bir ağaç diktik.
+s0138|Les voitures polluent l'air.|Arabalar havayı kirletiyor.
+s0139|On recycle le verre et le papier.|Cam ve kâğıt geri dönüştürülüyor.
+s0141|J'économise pour acheter une voiture.|Araba almak için para biriktiriyorum.
+s0142|J'ai emprunté un livre à la bibliothèque.|Kütüphaneden bir kitap ödünç aldım.
+s0143|Tu peux me prêter ton stylo ?|Kalemini bana ödünç verebilir misin?
+s0145|J'ai commandé une pizza.|Bir pizza sipariş ettim.
+s0146|Le colis sera livré demain.|Koli yarın teslim edilecek.
+s0147|J'ai réservé une table pour deux.|İki kişilik bir masa ayırttım.
+s0155|Il salue ses voisins.|Komşularını selamlıyor.
+s0156|Nous déménageons à Lyon.|Lyon'a taşınıyoruz.
+s0158|Ils ont divorcé l'année dernière.|Geçen yıl boşandılar.
+s0161|Je m'ennuie ici.|Burada sıkılıyorum.
+s0215|Le partage des tâches est important.|İş bölümü önemlidir.
+s0220|Je te demande pardon.|Senden özür dilerim.
+s0238|Je vous exprime ma reconnaissance.|Size minnettarlığımı ifade ediyorum.
+s0243|C'est une question de survie.|Bu bir hayatta kalma meselesi.
+s0248|Faites une description de votre chambre.|Odanızı betimleyin.
+s0265|Il participe à un échange scolaire.|Bir okul değişim programına katılıyor.
+s0281|Il a demandé la permission de sortir.|Dışarı çıkmak için izin istedi.
+s0283|Il a tenu sa promesse.|Sözünü tuttu.
+s0305|La rentrée a lieu en septembre.|Okullar eylülde açılıyor.
+s0322|Le parcours du marathon passe par Paris.|Maratonun güzergâhı Paris'ten geçiyor.
+s0356|Cherche la définition dans le dictionnaire.|Tanımı sözlükte ara.
+s0363|Il parle sans arrêt.|Durmadan konuşuyor.
+s0413|Elle a un beau sourire.|Güzel bir gülümsemesi var.
+s0451|La tempête a détruit la maison.|Fırtına evi yıktı.
+s0457|La reproduction de ce document est interdite.|Bu belgenin çoğaltılması yasaktır.
+s0469|Le vendeur fait une démonstration.|Satıcı bir gösterim yapıyor.
+s0484|L'agrandissement de la maison a coûté cher.|Evin genişletilmesi pahalıya mal oldu.
+s0492|Excusez-moi pour le dérangement.|Rahatsızlık için özür dilerim.
+s0498|Le médecin écoute sa respiration.|Doktor solunumunu dinliyor.
+s0521|Le rejet de sa demande l'a déçu.|Talebinin reddedilmesi onu hayal kırıklığına uğrattı.
+s0528|Il fait de l'élevage de moutons.|Koyun yetiştiriciliği yapıyor.
+s0564|Le photographe lui demande de prendre la pose.|Fotoğrafçı ondan poz vermesini istiyor.
+s0567|On observe un allongement de l'espérance de vie.|Yaşam süresinde bir uzama görülüyor.
+s0662|Les fleurs sont mortes.|Çiçekler ölmüş.
+s0679|C'est une connaissance de mon père.|Babamın bir tanıdığı.
+s0680|Mon colocataire fait la cuisine.|Ev arkadaşım yemek yapıyor.
+s0681|Je déjeune avec mes collègues.|İş arkadaşlarımla öğle yemeği yiyorum.
+s0682|Je te présente ma fiancée.|Sana nişanlımı tanıştırayım.
+s0683|Le conjoint doit aussi signer.|Eşin de imzalaması gerekiyor.
+s0685|Ils sont en couple depuis deux ans.|İki yıldır birlikteler.
+s0686|Ça a été le coup de foudre.|İlk görüşte aşk oldu.
+s0687|J'ai fait connaissance avec mes voisins.|Komşularımla tanıştım.
+s0688|Je m'entends bien avec ma sœur.|Kız kardeşimle iyi anlaşıyorum.
+s0689|Il est tombé amoureux d'elle.|Ona âşık oldu.
+s0690|Elle sort avec un garçon de sa classe.|Sınıfından bir çocukla çıkıyor.
+s0691|Il a rompu avec sa copine.|Kız arkadaşından ayrıldı.
+s0692|Ils se sont séparés après dix ans.|On yıl sonra ayrıldılar.
+s0693|Il se dispute souvent avec son frère.|Kardeşiyle sık sık tartışıyor.
+s0694|Ils se sont réconciliés.|Barıştılar.
+s0695|Je te fais confiance.|Sana güveniyorum.
+s0696|J'ai confiance en toi.|Sana güvenim var.
+s0697|Il a trahi son meilleur ami.|En iyi arkadaşına ihanet etti.
+s0698|Mes parents me soutiennent.|Ailem beni destekliyor.
+s0700|Ne te moque pas de lui.|Onunla dalga geçme.
+s0701|Il faut appeler un médecin.|Bir doktor çağırmak gerekiyor.
+s0703|J'ai rendez-vous chez le dentiste.|Dişçiden randevum var.
+s0705|J'emmène mon chat chez le vétérinaire.|Kedimi veterinere götürüyorum.
+s0709|Elle est chercheuse en biologie.|Biyoloji alanında araştırmacı.
+s0712|Le juge a rendu son verdict.|Hâkim kararını açıkladı.
+s0715|Le facteur apporte le courrier.|Postacı postaları getiriyor.
+s0717|L'architecte dessine les plans.|Mimar planları çiziyor.
+s0720|C'est mon chanteur préféré.|En sevdiğim şarkıcı.
+s0721|Cet artiste expose au musée.|Bu sanatçı müzede sergi açıyor.
+s0722|Le photographe prend des photos du mariage.|Fotoğrafçı düğün fotoğrafları çekiyor.
+s0727|Je vais chez le coiffeur samedi.|Cumartesi kuaföre gidiyorum.
+s0728|Le pilote annonce l'atterrissage.|Pilot inişi anons ediyor.
+s0734|Je suis heureux de vous voir.|Sizi gördüğüme sevindim.
+s0736|Mon père est en colère.|Babam sinirli.
+s0737|Il se met en colère facilement.|Kolayca sinirlenir.
+s0739|Elle est fâchée contre moi.|Bana kızgın.
+s0741|Je m'inquiète pour mon examen.|Sınavım için endişeleniyorum.
+s0743|Tu es arrivé ! Quel soulagement !|Geldin! Oh be, ne rahatlık!
+s0745|Je suis déçu par son attitude.|Tavrı beni hayal kırıklığına uğrattı.
+s0746|Il est fier de son fils.|Oğluyla gurur duyuyor.
+s0747|Je suis fier de mon travail.|İşimle gurur duyuyorum.
+s0749|Il est jaloux de son frère.|Kardeşini kıskanıyor.
+s0750|Elle a l'air étonnée.|Şaşkın görünüyor.
+s0751|L'enfant effrayé pleure.|Korkmuş çocuk ağlıyor.
+s0752|J'ai peur des chiens.|Köpeklerden korkuyorum.
+s0753|Il est honteux de son mensonge.|Yalanından utanıyor.
+s0754|J'ai honte de ma réaction.|Tepkimden utanıyorum.
+s0755|Elle est très émue.|Çok duygulanmış.
+s0756|Je suis stressé avant les examens.|Sınavlardan önce stresliyim.
+s0757|Il est angoissé par l'avenir.|Gelecek konusunda kaygılı.
+s0758|Après le travail, je suis épuisé.|İşten sonra bitkinim.
+s0760|Ravi de vous rencontrer, monsieur.|Tanıştığımıza memnun oldum, beyefendi.
+s0777|Je bois un jus de fruits le matin.|Sabahları meyve suyu içiyorum.
+s0788|Coupez le poivron en lamelles.|Biberi şeritler halinde doğrayın.
+s0809|J'achète des légumes congelés.|Dondurulmuş sebze alıyorum.
+s0818|Mets le gâteau au four.|Keki fırına koy.
+s0825|J'ajoute du basilic à la sauce tomate.|Domates sosuna fesleğen ekliyorum.
+s0831|Ajoutez un verre de lentilles.|Bir bardak mercimek ekleyin.
+s0832|J'épluche les pommes de terre.|Patatesleri soyuyorum.
+s0834|Hachez l'oignon finement.|Soğanı ince doğrayın.
+s0835|Râpez le fromage.|Peyniri rendeleyin.
+s0836|Mélangez la farine et le sucre.|Unu ve şekeri karıştırın.
+s0837|Versez le lait dans la casserole.|Sütü tencereye dökün.
+s0839|Faites chauffer l'huile.|Yağı ısıtın.
+s0840|Préchauffez le four à 180 degrés.|Fırını 180 dereceye önceden ısıtın.
+s0841|Faites bouillir l'eau.|Suyu kaynatın.
+s0842|Faites cuire les pâtes dix minutes.|Makarnayı on dakika pişirin.
+s0843|Faites frire les pommes de terre.|Patatesleri kızartın.
+s0844|Faites griller le pain.|Ekmeği kızartın.
+s0845|Faites fondre le beurre.|Tereyağını eritin.
+s0846|Laissez mijoter une heure.|Bir saat ağır ateşte pişirin.
+s0847|Assaisonnez la salade.|Salatayı tatlandırın.
+s0848|Salez l'eau des pâtes.|Makarna suyunu tuzlayın.
+s0849|Salez et poivrez.|Tuz ve karabiber ekleyin.
+s0851|Égouttez les pâtes.|Makarnayı süzün.
+s0852|Remuez la sauce de temps en temps.|Sosu ara sıra karıştırın.
+s0853|Battez les œufs en neige.|Yumurta aklarını kar gibi çırpın.
+s0854|Laissez reposer la pâte une heure.|Hamuru bir saat dinlendirin.
+s0855|Ton ami est très sympathique.|Arkadaşın çok cana yakın.
+s0858|C'est un homme honnête.|Dürüst bir adam.
+s0859|Je te remercie de ta sincère amitié.|İçten dostluğun için teşekkür ederim.
+s0860|Le chien est un ami fidèle.|Köpek sadık bir dosttur.
+s0861|Sois patient, il va arriver.|Sabırlı ol, gelecek.
+s0864|Mes parents sont ouverts d'esprit.|Ailem açık fikirli.
+s0867|Sois raisonnable !|Mantıklı ol!
+s0871|C'est un menteur.|O bir yalancı.
+s0872|Il est tellement avare qu'il ne sort jamais.|O kadar cimri ki hiç dışarı çıkmıyor.
+s0873|Ne sois pas radin, paie-moi un café !|Cimrilik etme, bana bir kahve ısmarla!
+s0875|Il est nerveux avant l'entretien.|Mülakattan önce gergin.
+s0876|Il est arrogant avec ses collègues.|Meslektaşlarına karşı kibirli.
+s0877|Ne sois pas hypocrite.|İkiyüzlü olma.
+s0878|Tu es trop naïf.|Fazla safsın.
+s0879|Je suis maladroit, j'ai cassé un verre.|Sakarım, bir bardak kırdım.
+fl-auquel-pro|C'est le projet auquel je pense.|Düşündüğüm proje bu.
+fl-concernant-con|J'ai une question concernant le contrat.|Sözleşmeyle ilgili bir sorum var.
+fl-duquel-pro|C'est le parc près duquel j'habite.|Yakınında oturduğum park bu.
+fl-hop-exp|Allez, hop ! On y va.|Hadi, hop! Gidiyoruz.
+fl-hormis-con|Tout le monde est venu, hormis Paul.|Paul hariç herkes geldi.
+fl-moyennant-con|Il vous aidera moyennant finance.|Para karşılığında size yardım eder.
+fl-pardi-exp|Il a raté son train, pardi !|Trenini kaçırdı, tabii ki!
+fl-pfff-exp|Pfff, je suis fatigué.|Of, yorgunum.
+fl-quiconque-pro|Quiconque a vu quelque chose doit appeler la police.|Bir şey gören her kim varsa polisi aramalı.
+fl-le-tien-la-tienne-pro|Ce livre est le mien, pas le tien.|Bu kitap benimki, seninki değil.
+fl-via-con|Nous allons à Rome via Milan.|Milano üzerinden Roma'ya gidiyoruz.
+fl-ciao-exp|Ciao, à demain !|Çav, yarın görüşürüz!
+fl-hmm-exp|Hmm, c'est délicieux.|Hmm, çok lezzetli.
+fl-quid-pro|Et quid de ton projet ?|Peki ya projen?
+fl-toc-exp|Toc, toc ! Qui est là ?|Tak tak! Kim o?
+fl-touchant-con|Il a donné des informations touchant cette affaire.|Bu meseleye ilişkin bilgiler verdi.
+fl-vlan-exp|Vlan ! La porte a claqué.|Güm! Kapı çarptı.
+fl-es-con|Il est docteur ès lettres.|Edebiyat doktoru.
