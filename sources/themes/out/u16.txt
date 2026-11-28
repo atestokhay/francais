@@ -1,0 +1,300 @@
+claquement|ds|On entend un claquement de porte.|Bir kapı çarpma sesi duyuluyor.
+répit|ze|Il travaille sans répit.|Durmadan çalışıyor.
+assombrir|do|Les nuages assombrissent le ciel.|Bulutlar gökyüzünü karartıyor.
+rincer|ev|Rince bien les verres.|Bardakları iyice durula.
+douane|ul|Nous passons la douane.|Gümrükten geçiyoruz.
+cuvette|ev|Elle lave le linge dans une cuvette.|Çamaşırları bir leğende yıkıyor.
+scie|mz|Il coupe le bois avec une scie.|Odunu testereyle kesiyor.
+aurore|ze|Il se lève à l'aurore.|Şafakta kalkıyor.
+miner|du|Les soucis le minent.|Dertler onu yıpratıyor.
+prêcher|ta|Le prêtre prêche le dimanche.|Papaz pazar günleri vaaz veriyor.
+portant|vu|Il est bien portant.|Sağlıklı.
+bétail|hy|Le bétail broute dans le pré.|Büyükbaş hayvanlar çayırda otluyor.
+propagande|to|C'est de la propagande.|Bu propaganda.
+croupe|hy|Il monte en croupe derrière moi.|Atın sağrısına, arkama biniyor.
+joint|mz|Il faut changer le joint du robinet.|Musluğun contasını değiştirmek gerekiyor.
+contredire|ds|Il me contredit toujours.|Bana hep karşı çıkıyor.
+cygne|hy|Un cygne nage sur le lac.|Gölde bir kuğu yüzüyor.
+chapelet|ta|Elle récite son chapelet.|Tespih çekerek dua ediyor.
+resserrer|ey|Il faut resserrer la ceinture.|Kemerleri sıkmak gerekiyor.
+clochard|to|Un clochard dort sur le banc.|Bir evsiz bankta uyuyor.
+garnison|ta|La garnison défend la ville.|Garnizon şehri savunuyor.
+infirmerie|vu|L'élève est allé à l'infirmerie.|Öğrenci revire gitti.
+perroquet|hy|Le perroquet répète tout.|Papağan her şeyi tekrarlıyor.
+escorte|hu|Le président voyage sous escorte.|Cumhurbaşkanı refakatle yolculuk ediyor.
+adoucir|ey|Le miel adoucit la gorge.|Bal boğazı yumuşatır.
+allégresse|du|La foule chante avec allégresse.|Kalabalık coşkuyla şarkı söylüyor.
+matelot|is|Le matelot nettoie le pont.|Tayfa güverteyi temizliyor.
+infime|ni|La différence est infime.|Fark çok küçük.
+chanceux|du|Tu es vraiment chanceux.|Gerçekten şanslısın.
+contaminer|vu|L'eau a été contaminée.|Su kirlendi.
+argile|mz|Le potier travaille l'argile.|Çömlekçi kili işliyor.
+ci|dl|Je préfère celui-ci.|Bunu tercih ederim.
+carabine|sp|Il tire avec une carabine.|Karabina tüfekle atış yapıyor.
+noyau|yi|Attention au noyau de la cerise !|Kirazın çekirdeğine dikkat!
+réussi|ni|La fête était très réussie.|Parti çok başarılıydı.
+miraculeux|ni|C'est une guérison miraculeuse.|Mucizevi bir iyileşme.
+lugubre|ni|Cette maison a un air lugubre.|Bu evin kasvetli bir havası var.
+méditation|vu|Il fait de la méditation.|Meditasyon yapıyor.
+perche|sp|Il fait du saut à la perche.|Sırıkla atlama yapıyor.
+minet|hy|Viens, mon minet !|Gel kediciğim!
+obstination|du|Son obstination l'a mené au succès.|İnatçılığı onu başarıya götürdü.
+costaud|vu|C'est un garçon costaud.|İriyarı bir çocuk.
+raté|du|Il se sent comme un raté.|Kendini başarısız biri gibi hissediyor.
+souverain|to|Le peuple est souverain.|Halk egemendir.
+anxiété|du|Il souffre d'anxiété.|Kaygı bozukluğu yaşıyor.
+enfler|vu|Sa cheville a enflé.|Ayak bileği şişti.
+ample|gi|Elle porte une robe ample.|Bol bir elbise giyiyor.
+assoupir|vu|Il s'est assoupi devant la télé.|Televizyonun önünde uyuklamış.
+vigoureux|vu|C'est un vieillard vigoureux.|Dinç bir ihtiyar.
+bouder|du|L'enfant boude dans sa chambre.|Çocuk odasında surat asıyor.
+naval|ul|Il travaille dans un chantier naval.|Bir tersanede çalışıyor.
+armement|ta|Le pays augmente son armement.|Ülke silahlanmasını artırıyor.
+crasseux|ni|Ses mains sont crasseuses.|Elleri pis.
+barbare|ta|Les barbares ont envahi Rome.|Barbarlar Roma'yı istila etti.
+tampon|to|Il faut le tampon de la mairie.|Belediyenin kaşesi gerekiyor.
+coopérer|ey|Le suspect refuse de coopérer.|Şüpheli işbirliği yapmayı reddediyor.
+trempé|do|Je suis trempé jusqu'aux os.|İliklerime kadar ıslandım.
+broyer|ey|Il broie du noir depuis son départ.|Gidişinden beri kara kara düşünüyor.
+estrade|eg|Le professeur monte sur l'estrade.|Öğretmen kürsüye çıkıyor.
+tenu|ds|Vous êtes tenu de respecter le règlement.|Yönetmeliğe uymak zorundasınız.
+griffer|hy|Le chat m'a griffé.|Kedi beni tırmaladı.
+astiquer|ev|Il astique l'argenterie.|Gümüş takımını parlatıyor.
+courtoisie|du|Il répond avec courtoisie.|Nezaketle cevap veriyor.
+tinter|ds|Les verres tintent.|Bardaklar çınlıyor.
+défunt|ai|Il parle de son défunt père.|Merhum babasından bahsediyor.
+émaner|ey|Une odeur étrange émane de la cuisine.|Mutfaktan tuhaf bir koku yayılıyor.
+donneur|vu|Il est donneur de sang.|Kan bağışçısı.
+vernis|gi|Elle met du vernis à ongles.|Oje sürüyor.
+ferveur|du|Ils prient avec ferveur.|Şevkle dua ediyorlar.
+hideux|ni|Ce masque est hideux.|Bu maske çok çirkin.
+tablette|yi|J'ai mangé une tablette de chocolat.|Bir tablet çikolata yedim.
+crinière|hy|Le lion a une belle crinière.|Aslanın güzel bir yelesi var.
+transpercer|ey|La flèche a transpercé la cible.|Ok hedefi delip geçti.
+brut|ek|Mon salaire brut est de 3 000 euros.|Brüt maaşım 3.000 avro.
+totalité|ni|Il a payé la totalité de la somme.|Paranın tamamını ödedi.
+arête|yi|Attention aux arêtes du poisson.|Balığın kılçıklarına dikkat.
+approbation|ds|Il attend l'approbation de son chef.|Şefinin onayını bekliyor.
+bide|vu|Il a pris du bide.|Göbek yaptı.
+prodiguer|ey|Le médecin prodigue des conseils.|Doktor bol bol tavsiye veriyor.
+vêtu|gi|Il était vêtu de noir.|Siyahlar giymişti.
+cargo|ul|Le cargo transporte des conteneurs.|Yük gemisi konteyner taşıyor.
+bourdonnement|ds|J'entends un bourdonnement.|Bir vızıltı duyuyorum.
+miniature|sa|Il collectionne les voitures miniatures.|Minyatür araba biriktiriyor.
+vermine|hy|La maison est infestée de vermine.|Ev haşaratla dolu.
+complaisance|du|Il me regarde avec complaisance.|Bana hoşgörüyle bakıyor.
+lande|do|La lande bretonne est sauvage.|Bretanya fundalıkları vahşidir.
+tourné|yi|Le lait a tourné.|Süt kesilmiş.
+superstition|ta|C'est une vieille superstition.|Eski bir batıl inanç.
+purée|yi|Je fais de la purée de pommes de terre.|Patates püresi yapıyorum.
+butin|hu|Les voleurs partagent le butin.|Hırsızlar ganimeti paylaşıyor.
+insomnie|vu|Il souffre d'insomnie.|Uykusuzluk çekiyor.
+balustrade|ev|Il s'appuie sur la balustrade.|Korkuluğa dayanıyor.
+îlot|do|Un petit îlot se trouve au milieu du lac.|Gölün ortasında küçük bir adacık var.
+loque|gi|Ses vêtements sont en loques.|Giysileri paçavra hâlinde.
+marteler|mz|Le forgeron martèle le fer.|Demirci demiri çekiçliyor.
+bestiole|hy|Il y a une bestiole dans ma soupe !|Çorbamda bir böcek var!
+chauve-souris|hy|La chauve-souris dort la tête en bas.|Yarasa baş aşağı uyur.
+hystérique|du|Elle est devenue hystérique.|İsterik oldu.
+recoucher|vu|Je vais me recoucher.|Yeniden yatacağım.
+renversé|ni|Le verre est renversé.|Bardak ters dönmüş.
+pâleur|vu|Sa pâleur m'inquiète.|Solgunluğu beni endişelendiriyor.
+éclabousser|ey|La voiture m'a éclaboussé.|Araba üstüme su sıçrattı.
+affamé|yi|Les enfants sont affamés.|Çocuklar aç.
+épouvante|sa|J'aime les films d'épouvante.|Korku filmlerini severim.
+faisceau|bi|Un faisceau de lumière traverse la pièce.|Bir ışık demeti odayı geçiyor.
+pétale|hy|Les pétales de rose tombent.|Gül yaprakları dökülüyor.
+fracasser|ey|La vague a fracassé le bateau.|Dalga tekneyi parçaladı.
+immaculé|ni|La neige est immaculée.|Kar tertemiz.
+trappe|ev|Il ouvre la trappe du grenier.|Tavan arasının kapağını açıyor.
+arpenter|ey|Il arpente le couloir.|Koridorda bir aşağı bir yukarı yürüyor.
+taverne|yi|Ils boivent dans une taverne.|Bir meyhanede içiyorlar.
+crépiter|do|Le feu crépite dans la cheminée.|Ateş şöminede çıtırdıyor.
+bruyamment|ds|Il mange bruyamment.|Gürültüyle yemek yiyor.
+gravure|sa|Il collectionne les gravures anciennes.|Eski gravürler biriktiriyor.
+souveraineté|to|Le pays défend sa souveraineté.|Ülke egemenliğini savunuyor.
+extirper|ey|Il a extirpé la vérité de lui.|Gerçeği ondan söküp aldı.
+hameau|sh|Ils habitent un petit hameau.|Küçük bir mezrada oturuyorlar.
+capot|ul|Ouvre le capot de la voiture.|Arabanın kaputunu aç.
+râle|vu|On entend le râle du blessé.|Yaralının hırıltısı duyuluyor.
+griser|du|Le succès l'a grisé.|Başarı başını döndürdü.
+klaxon|ul|Il appuie sur le klaxon.|Kornaya basıyor.
+mât|ul|Le drapeau flotte en haut du mât.|Bayrak direğin tepesinde dalgalanıyor.
+apocalypse|ta|C'était une vision d'apocalypse.|Kıyamet gibi bir manzaraydı.
+spectre|ta|Le spectre de la guerre revient.|Savaşın hayaleti geri dönüyor.
+saper|ey|Il sape mon autorité.|Otoritemi baltalıyor.
+visser|mz|Visse bien le couvercle.|Kapağı iyice vidala.
+futé|du|C'est un petit malin, très futé.|Çok açıkgöz bir ufaklık.
+déluge|do|Après moi, le déluge.|Benden sonra tufan.
+rétrécir|gi|Mon pull a rétréci au lavage.|Kazağım yıkamada çekti.
+goudron|ul|La route est couverte de goudron.|Yol asfaltla kaplı.
+aigre|yi|Ce vin est aigre.|Bu şarap ekşi.
+frémissement|vu|Un frémissement parcourt la salle.|Salonda bir ürperti dolaşıyor.
+instinctif|du|C'est une réaction instinctive.|İçgüdüsel bir tepki.
+extraterrestre|bi|Il croit aux extraterrestres.|Uzaylılara inanıyor.
+rouille|mz|Il y a de la rouille sur le vélo.|Bisiklette pas var.
+solidement|ni|La porte est solidement fermée.|Kapı sağlamca kapalı.
+réfectoire|eg|Les élèves mangent au réfectoire.|Öğrenciler yemekhanede yiyor.
+passionnément|du|Il l'aime passionnément.|Onu tutkuyla seviyor.
+frayeur|du|Il a eu une grande frayeur.|Büyük bir korku yaşadı.
+obstinément|du|Il refuse obstinément.|İnatla reddediyor.
+saccager|hu|Les vandales ont saccagé le parc.|Vandallar parkı tahrip etti.
+décapiter|ta|Le roi a été décapité.|Kralın başı kesildi.
+appât|sp|Il met un appât au bout de l'hameçon.|Oltanın ucuna yem takıyor.
+agresseur|hu|La victime a reconnu son agresseur.|Kurban saldırganı tanıdı.
+pivoter|ey|La porte pivote sur ses gonds.|Kapı menteşeleri üzerinde dönüyor.
+improbable|ni|C'est très improbable.|Bu pek olası değil.
+glaise|do|La terre est faite de glaise.|Toprak balçıktan.
+mendier|to|Il mendie devant l'église.|Kilisenin önünde dileniyor.
+pétrifier|du|Il est resté pétrifié de peur.|Korkudan donakaldı.
+trôner|ey|Un grand piano trône au milieu du salon.|Salonun ortasında büyük bir piyano kurulu.
+bâtisse|sh|C'est une vieille bâtisse en pierre.|Taştan eski bir bina.
+stationner|ul|Il est interdit de stationner ici.|Buraya park etmek yasak.
+vénérer|ta|Ils vénèrent leurs ancêtres.|Atalarına saygıyla tapıyorlar.
+raffiné|du|Elle a des goûts raffinés.|İnce zevkleri var.
+pardessus|gi|Il porte un pardessus gris.|Gri bir palto giyiyor.
+jeté|ni|Les papiers jetés par terre traînent.|Yere atılmış kâğıtlar ortada duruyor.
+boudin|yi|Il mange du boudin noir.|Kan sucuğu yiyor.
+irritation|vu|J'ai une irritation de la peau.|Ciltte tahriş var.
+moelle|vu|La moelle épinière est dans la colonne.|Omurilik omurganın içindedir.
+retrousser|gi|Il retrousse ses manches.|Kollarını sıvıyor.
+autographe|sa|Il demande un autographe au chanteur.|Şarkıcıdan imza istiyor.
+irrégulier|eg|« Aller » est un verbe irrégulier.|"Aller" düzensiz bir fiildir.
+terrer|ey|Il se terre chez lui.|Evinde saklanıyor.
+homard|yi|Nous mangeons du homard.|Istakoz yiyoruz.
+microbe|vu|Lave-toi les mains, il y a des microbes.|Ellerini yıka, mikrop var.
+cale|ul|Les marchandises sont dans la cale.|Mallar ambarda.
+forge|mz|Le forgeron travaille à la forge.|Demirci demirhanede çalışıyor.
+désinvolture|du|Il répond avec désinvolture.|Umursamazca cevap veriyor.
+festin|yi|Ils ont préparé un festin.|Bir şölen hazırladılar.
+trombe|do|Il est entré en trombe.|Fırtına gibi içeri girdi.
+flambeau|ta|Ils se passent le flambeau.|Meşaleyi birbirlerine devrediyorlar.
+cruellement|ni|Il nous manque cruellement.|Onun yokluğunu çok hissediyoruz.
+contemplation|ds|Il reste en contemplation devant le tableau.|Tablonun önünde seyre dalıyor.
+échauffer|sp|Les joueurs s'échauffent.|Oyuncular ısınıyor.
+flatteur|du|C'est un compliment flatteur.|Gururu okşayan bir iltifat.
+horde|ni|Une horde de touristes envahit la place.|Bir turist güruhu meydanı istila ediyor.
+inlassablement|ze|Il répète inlassablement la même chose.|Yorulmadan aynı şeyi tekrarlıyor.
+jockey|sp|Le jockey monte le cheval.|Jokey ata biniyor.
+jupon|gi|Elle porte un jupon sous sa robe.|Elbisesinin altına jüpon giyiyor.
+mesquin|du|C'est un comportement mesquin.|Bayağı bir davranış.
+accouchement|vu|L'accouchement s'est bien passé.|Doğum sorunsuz geçti.
+maladroitement|ni|Il a renversé le verre maladroitement.|Beceriksizce bardağı devirdi.
+tumeur|vu|Le médecin a trouvé une tumeur.|Doktor bir tümör buldu.
+épuisement|vu|Il est tombé d'épuisement.|Bitkinlikten yere yığıldı.
+insouciant|du|C'est un enfant insouciant.|Kaygısız bir çocuk.
+pulvériser|sp|Il a pulvérisé le record.|Rekoru kırdı.
+crevé|ul|J'ai un pneu crevé.|Lastiğim patlak.
+effraction|hu|C'est un vol avec effraction.|Haneye tecavüzle hırsızlık.
+froideur|du|Il m'a accueilli avec froideur.|Beni soğukluk içinde karşıladı.
+halo|do|Un halo entoure la lune.|Ayın etrafında bir hale var.
+administrateur|is|L'administrateur gère le site.|Yönetici siteyi yönetiyor.
+anodin|ni|C'est une question anodine.|Önemsiz bir soru.
+défoncé|ul|La route est défoncée.|Yol çukurlarla dolu.
+brioche|yi|Je mange une brioche au petit-déjeuner.|Kahvaltıda brioş yiyorum.
+carapace|hy|La tortue rentre dans sa carapace.|Kaplumbağa kabuğuna giriyor.
+attirant|ni|C'est un homme très attirant.|Çok çekici bir adam.
+douillet|ev|Ce lit est douillet.|Bu yatak yumuşacık.
+épingler|hu|La police l'a épinglé.|Polis onu yakaladı.
+déambuler|ey|Ils déambulent dans les rues.|Sokaklarda aylak aylak dolaşıyorlar.
+millimètre|ni|C'est précis au millimètre.|Milimetresi milimetresine doğru.
+bobine|mz|Il change la bobine de fil.|İplik makarasını değiştiriyor.
+consentement|hu|On ne peut rien faire sans son consentement.|Onun rızası olmadan hiçbir şey yapılamaz.
+suspecter|hu|La police le suspecte de vol.|Polis ondan hırsızlık şüphesi duyuyor.
+émoi|du|La nouvelle a mis la ville en émoi.|Haber şehri telaşa verdi.
+lingerie|gi|Elle achète de la lingerie.|İç çamaşırı alıyor.
+trapu|vu|C'est un homme trapu.|Bodur ve tıknaz bir adam.
+intensément|ni|Il me regarde intensément.|Bana yoğun bir şekilde bakıyor.
+relent|ds|Il y a un relent de racisme dans ses propos.|Sözlerinde ırkçılık kokusu var.
+piment|yi|Ce plat contient du piment.|Bu yemekte acı biber var.
+ténébreux|du|C'est un homme beau et ténébreux.|Yakışıklı ve esrarengiz bir adam.
+courtisan|ta|Le roi était entouré de courtisans.|Kral saray adamlarıyla çevriliydi.
+écarlate|ni|Il est devenu écarlate.|Kıpkırmızı oldu.
+illico|ze|Il est parti illico.|Derhal gitti.
+égaler|sp|Il a égalé le record du monde.|Dünya rekoruna ulaştı.
+rageur|du|Il frappe la table d'un geste rageur.|Öfkeli bir hareketle masaya vuruyor.
+orphelinat|ai|Il a grandi dans un orphelinat.|Bir yetimhanede büyüdü.
+cadran|ze|Le cadran de la montre est noir.|Saatin kadranı siyah.
+intendant|is|L'intendant gère le château.|Kâhya şatoyu yönetiyor.
+évocation|ds|L'évocation de son nom la fait pleurer.|Adının anılması onu ağlatıyor.
+liqueur|yi|Il boit une liqueur après le dîner.|Akşam yemeğinden sonra likör içiyor.
+jaunir|ni|Les feuilles jaunissent en automne.|Yapraklar sonbaharda sararır.
+secte|ta|Il est membre d'une secte.|Bir tarikatın üyesi.
+assigner|hu|Il a été assigné en justice.|Hakkında dava açıldı.
+révérence|ta|Elle fait la révérence à la reine.|Kraliçeye reverans yapıyor.
+apôtre|ta|Jésus avait douze apôtres.|İsa'nın on iki havarisi vardı.
+piété|ta|Elle vit dans la piété.|Dindarlık içinde yaşıyor.
+omettre|ds|Il a omis un détail important.|Önemli bir ayrıntıyı atladı.
+attrister|du|Cette nouvelle m'attriste.|Bu haber beni üzüyor.
+muter|is|Il a été muté à Marseille.|Marsilya'ya tayin edildi.
+broussaille|do|Le chemin est envahi de broussailles.|Yolu çalılık kaplamış.
+déclic|ds|Ce voyage a été un déclic.|Bu yolculuk bir aydınlanma anı oldu.
+démesuré|ni|Il a une ambition démesurée.|Ölçüsüz bir hırsı var.
+maussade|do|Le temps est maussade.|Hava kasvetli.
+cyprès|hy|Les cyprès bordent le cimetière.|Mezarlık boyunca selviler var.
+avidité|du|Son avidité est sans limites.|Açgözlülüğünün sınırı yok.
+extraordinairement|ni|Elle est extraordinairement douée.|Olağanüstü derecede yetenekli.
+enclos|hy|Les moutons sont dans l'enclos.|Koyunlar ağılda.
+consigner|ul|J'ai consigné mes bagages à la gare.|Bavullarımı garda emanete bıraktım.
+rapprochement|ai|On observe un rapprochement entre les deux pays.|İki ülke arasında bir yakınlaşma görülüyor.
+capsule|yi|Il enlève la capsule de la bouteille.|Şişenin kapağını açıyor.
+terroriste|hu|Les terroristes ont été arrêtés.|Teröristler yakalandı.
+grossièreté|ds|Pardonnez ma grossièreté.|Kabalığımı bağışlayın.
+hareng|yi|J'aime le hareng fumé.|Füme ringa severim.
+moisir|yi|Le pain a moisi.|Ekmek küflendi.
+espadrille|gi|En été, je porte des espadrilles.|Yazın espadril giyiyorum.
+tenture|ev|Les tentures sont en velours.|Duvar örtüleri kadife.
+huissier|hu|L'huissier est venu saisir les meubles.|İcra memuru mobilyalara el koymaya geldi.
+fraude|hu|Il est accusé de fraude fiscale.|Vergi kaçakçılığıyla suçlanıyor.
+lavande|hy|Les champs de lavande sont violets.|Lavanta tarlaları mor.
+familiarité|du|Il me parle avec familiarité.|Benimle laubali konuşuyor.
+scanner|bi|Il a passé un scanner.|Tomografi çektirdi.
+ghetto|sh|Il a grandi dans un ghetto.|Bir gettoda büyüdü.
+muer|hy|Le serpent mue chaque année.|Yılan her yıl deri değiştirir.
+effondrement|ni|On craint l'effondrement du pont.|Köprünün çökmesinden korkuluyor.
+morbide|du|Il a une curiosité morbide.|Marazi bir merakı var.
+déserteur|ta|Le déserteur a été arrêté.|Asker kaçağı yakalandı.
+délibérément|ds|Il a menti délibérément.|Kasten yalan söyledi.
+spécimen|bi|C'est un spécimen rare.|Nadir bir örnek.
+dépouille|vu|La dépouille du président repose au Panthéon.|Cumhurbaşkanının naaşı Panthéon'da.
+cribler|ek|Il est criblé de dettes.|Borca batmış.
+prospectus|ek|On distribue des prospectus.|El ilanı dağıtılıyor.
+entêter|du|Il s'entête à vouloir partir.|Gitmek için inat ediyor.
+maisonnette|ev|Ils vivent dans une maisonnette.|Küçük bir evde yaşıyorlar.
+penchant|du|Il a un penchant pour le chocolat.|Çikolataya düşkün.
+lunaire|do|C'est un paysage lunaire.|Ay yüzeyi gibi bir manzara.
+anatomie|vu|Il étudie l'anatomie.|Anatomi çalışıyor.
+avalanche|do|Une avalanche a bloqué la route.|Bir çığ yolu kapattı.
+parchemin|ta|Le texte est écrit sur un parchemin.|Metin parşömene yazılmış.
+raccourcir|ey|Il faut raccourcir ce pantalon.|Bu pantolonu kısaltmak gerekiyor.
+intrusion|hu|C'est une intrusion dans ma vie privée.|Bu özel hayatıma bir müdahale.
+affirmation|ds|Cette affirmation est fausse.|Bu iddia yanlış.
+juvénile|ni|Il a un enthousiasme juvénile.|Genç bir coşkusu var.
+directive|to|La directive européenne entre en vigueur.|Avrupa yönergesi yürürlüğe giriyor.
+cavale|hu|Le prisonnier est en cavale.|Mahkûm firarda.
+détecteur|bi|Installez un détecteur de fumée.|Duman dedektörü takın.
+guidon|ul|Tiens bien le guidon !|Gidonu sıkı tut!
+renvoi|eg|Il a été menacé de renvoi.|Okuldan atılmakla tehdit edildi.
+traire|hy|Le fermier trait les vaches.|Çiftçi inekleri sağıyor.
+répercuter|ey|La hausse se répercute sur les prix.|Artış fiyatlara yansıyor.
+solennité|ta|La cérémonie s'est déroulée avec solennité.|Tören ciddiyetle gerçekleşti.
+désobéir|ai|L'enfant a désobéi à ses parents.|Çocuk ailesine itaat etmedi.
+plénitude|du|Il ressent une plénitude intérieure.|İçsel bir bütünlük hissediyor.
+gland|hy|Les écureuils mangent des glands.|Sincaplar meşe palamudu yer.
+trio|sa|Ils forment un trio musical.|Müzikal bir üçlü oluşturuyorlar.
+extra|ka|Ce gâteau est extra !|Bu pasta süper!
+clodo|to|Un clodo dort sous le pont.|Bir evsiz köprünün altında uyuyor.
+sacrément|dl|Il fait sacrément froid !|Müthiş soğuk!
+milice|ta|La milice patrouille dans la ville.|Milis şehirde devriye geziyor.
+rameau|hy|La colombe porte un rameau d'olivier.|Güvercin bir zeytin dalı taşıyor.
+réintégrer|is|Il a réintégré son poste.|Görevine geri döndü.
+déchéance|to|Il a connu la déchéance.|Sefalete düştü.
+toiture|ev|La toiture a besoin de réparations.|Çatının tamire ihtiyacı var.
+strident|ds|On entend un cri strident.|Tiz bir çığlık duyuluyor.
+teindre|gi|Elle a teint ses cheveux en blond.|Saçlarını sarıya boyadı.
+tram|ul|Je prends le tram pour aller au travail.|İşe gitmek için tramvaya biniyorum.
+métaphore|eg|Le poème est plein de métaphores.|Şiir metaforlarla dolu.
+ébaucher|sa|Il ébauche un portrait.|Bir portrenin taslağını çıkarıyor.
+emmerdeur|ka|Quel emmerdeur, celui-là !|Şu adam ne baş belası!
+mutuellement|ai|Ils s'aident mutuellement.|Birbirlerine yardım ediyorlar.
+écrasant|ni|Il a gagné avec une majorité écrasante.|Ezici bir çoğunlukla kazandı.
