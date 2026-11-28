@@ -1,0 +1,9641 @@
+[
+[
+"à",
+"b",
+"-e / -de",
+"Je vais à Paris.",
+"base"
+],
+[
+"À cause de ...",
+"b",
+"... yüzünden",
+"Je suis en retard à cause du trafic.",
+"liste"
+],
+[
+"à côté de",
+"b",
+"yanında",
+"La banque est à côté de la poste.",
+"liste"
+],
+[
+"à demain",
+"kalıp",
+"yarın görüşürüz",
+"Au revoir, à demain !",
+"base"
+],
+[
+"à droite de",
+"b",
+"sağında",
+"L'hôpital est à droite de la pharmacie.",
+"liste"
+],
+[
+"à gauche de",
+"b",
+"solunda",
+"Le parc est à gauche du musée.",
+"liste"
+],
+[
+"à l'aide de",
+"b",
+"yardımıyla",
+"Je l'ouvre à l'aide d'un couteau.",
+"avance"
+],
+[
+"à l'avenir",
+"z",
+"gelecekte",
+"À l'avenir, je serai plus prudent.",
+"avance"
+],
+[
+"à l'étranger",
+"z",
+"yurt dışında",
+"Il étudie à l'étranger.",
+"avance"
+],
+[
+"à l'heure",
+"kalıp",
+"zamanında",
+"Le cours commence à l'heure.",
+"base"
+],
+[
+"à l'intérieur / à l'extérieur",
+"z",
+"içeride / dışarıda",
+"Il fait chaud à l'intérieur.",
+"avance"
+],
+[
+"à la fois",
+"z",
+"hem ... hem de ...",
+"Elle est à la fois drôle et intelligente.",
+"avance"
+],
+[
+"à la poêle",
+"z",
+"tavada",
+"On cuisine les champignons à la poêle.",
+"liste"
+],
+[
+"à moins que (+ subj.)",
+"b",
+"-medikçe / hariç",
+"Je viens, à moins qu'il ne pleuve.",
+"avance"
+],
+[
+"À mon avis",
+"kalıp",
+"Bence / Fikrimce",
+"À mon avis, c'est une excellente idée.",
+"liste"
+],
+[
+"à partir de",
+"b",
+"-den itibaren",
+"À partir de demain, je commence un régime.",
+"avance"
+],
+[
+"à peu près",
+"z",
+"yaklaşık",
+"Il y a à peu près vingt personnes.",
+"avance"
+],
+[
+"à propos de",
+"b",
+"hakkında / -e dair",
+"Nous parlons à propos de ton projet.",
+"avance"
+],
+[
+"à tout à l'heure",
+"kalıp",
+"birazdan görüşürüz",
+"Je pars, à tout à l'heure !",
+"base"
+],
+[
+"à vrai dire",
+"kalıp",
+"doğrusunu söylemek gerekirse",
+"À vrai dire, je n'ai pas aimé ce film.",
+"avance"
+],
+[
+"accepter / refuser",
+"v",
+"kabul etmek / reddetmek",
+"J'accepte ton invitation.",
+"avance"
+],
+[
+"l'achat",
+"i",
+"satın alma",
+"Cet achat était inutile.",
+"avance"
+],
+[
+"acheter",
+"v",
+"satın almak",
+"J'achète une nouvelle chemise.",
+"liste"
+],
+[
+"acteur / actrice",
+"i",
+"aktör / aktris",
+"Il est un acteur célèbre.",
+"liste"
+],
+[
+"actuel(le)",
+"s",
+"güncel / şimdiki",
+"La situation actuelle est difficile.",
+"avance"
+],
+[
+"actuellement",
+"z",
+"şu anda / günümüzde",
+"Actuellement, je travaille à Paris.",
+"avance"
+],
+[
+"l'addition",
+"i",
+"hesap",
+"L'addition, s'il vous plaît.",
+"base"
+],
+[
+"adorer",
+"v",
+"bayılmak",
+"J'adore le chocolat.",
+"avance"
+],
+[
+"l'adresse",
+"i",
+"adres",
+"Quelle est ton adresse ?",
+"base"
+],
+[
+"l'aéroport",
+"i",
+"havalimanı",
+"Je vais à l'aéroport en taxi.",
+"liste"
+],
+[
+"affreux / affreuse",
+"s",
+"berbat / iğrenç",
+"Il fait un temps affreux.",
+"avance"
+],
+[
+"afin de / afin que",
+"b",
+"-mek için / -sin diye",
+"Je révise afin de réussir mon examen.",
+"avance"
+],
+[
+"l'Afrique",
+"i",
+"Afrika",
+"Le Maroc est en Afrique.",
+"base"
+],
+[
+"l'âge",
+"i",
+"yaş",
+"Quel âge as-tu ?",
+"base"
+],
+[
+"agréable",
+"s",
+"hoş",
+"C'est un endroit agréable.",
+"base"
+],
+[
+"l'agriculteur / l'agricultrice",
+"i",
+"çiftçi",
+"L'agriculteur travaille dans les champs.",
+"base"
+],
+[
+"l'agriculture",
+"i",
+"tarım",
+"L'agriculture dépend du climat.",
+"avance"
+],
+[
+"aider",
+"v",
+"yardım etmek",
+"Je t'aide à faire tes devoirs.",
+"base"
+],
+[
+"l'ail",
+"i",
+"sarımsak",
+"J'ajoute de l'ail dans la salade.",
+"liste"
+],
+[
+"aimer",
+"v",
+"sevmek, hoşlanmak",
+"J'aime écouter de la musique.",
+"liste"
+],
+[
+"ainsi",
+"b",
+"böylece / bu şekilde",
+"Ainsi, nous avons résolu le problème.",
+"avance"
+],
+[
+"ajouter",
+"v",
+"eklemek",
+"J'ajoute du sel.",
+"base"
+],
+[
+"l'Algérie",
+"i",
+"Cezayir",
+"Alger est la capitale de l'Algérie.",
+"base"
+],
+[
+"l'Allemagne",
+"i",
+"Almanya",
+"Berlin est la capitale de l'Allemagne.",
+"liste"
+],
+[
+"allemand(e)",
+"s",
+"Alman",
+"Ma professeure est allemande.",
+"base"
+],
+[
+"aller",
+"v",
+"gitmek",
+"Je vais à l'université.",
+"base"
+],
+[
+"un aller simple",
+"i",
+"tek yön bilet",
+"Un aller simple pour Paris, s'il vous plaît.",
+"base"
+],
+[
+"un aller-retour",
+"i",
+"gidiş-dönüş bilet",
+"Je voudrais un aller-retour pour Lyon.",
+"base"
+],
+[
+"alors",
+"z",
+"o zaman / bu durumda",
+"Il pleut, alors je reste à la maison.",
+"base"
+],
+[
+"alors que",
+"b",
+"oysa / -dığı halde",
+"Il sort alors que sa mère est malade.",
+"avance"
+],
+[
+"l'amande",
+"i",
+"badem",
+"Je mange des amandes.",
+"liste"
+],
+[
+"ambitieux / ambitieuse",
+"s",
+"hırslı",
+"C'est un jeune homme ambitieux.",
+"avance"
+],
+[
+"améliorer",
+"v",
+"iyileştirmek",
+"Je veux améliorer mon français.",
+"avance"
+],
+[
+"s'améliorer",
+"vp",
+"gelişmek / iyileşmek",
+"Mon français s'améliore.",
+"avance"
+],
+[
+"américain(e)",
+"s",
+"Amerikalı",
+"Mon ami est américain.",
+"base"
+],
+[
+"l'Amérique",
+"i",
+"Amerika",
+"Il voyage en Amérique du Sud.",
+"base"
+],
+[
+"l'ami(e)",
+"i",
+"arkadaş",
+"C'est mon amie.",
+"liste"
+],
+[
+"l'amitié",
+"i",
+"dostluk",
+"Notre amitié est très forte.",
+"avance"
+],
+[
+"l'amour",
+"i",
+"aşk / sevgi",
+"Il parle d'amour.",
+"avance"
+],
+[
+"amusant(e)",
+"s",
+"eğlenceli",
+"C'est un jeu amusant.",
+"base"
+],
+[
+"s'amuser",
+"vp",
+"eğlenmek",
+"Nous nous amusons beaucoup.",
+"base"
+],
+[
+"analyser",
+"v",
+"analiz etmek",
+"Nous analysons les résultats.",
+"avance"
+],
+[
+"anglais(e)",
+"s",
+"İngiliz",
+"Le thé anglais est connu.",
+"base"
+],
+[
+"l'Angleterre",
+"i",
+"İngiltere",
+"Londres est en Angleterre.",
+"liste"
+],
+[
+"l'animal",
+"i",
+"hayvan",
+"Le chat est un animal domestique.",
+"base"
+],
+[
+"l'année",
+"i",
+"yıl",
+"Cette année, j'étudie à l'université.",
+"liste"
+],
+[
+"l'année dernière",
+"kalıp",
+"geçen yıl",
+"L'année dernière, j'étais à Paris.",
+"base"
+],
+[
+"l'anniversaire",
+"i",
+"doğum günü / yıldönümü",
+"Mon anniversaire est en mars.",
+"base"
+],
+[
+"annuler",
+"v",
+"iptal etmek",
+"Ils annulent le vol.",
+"avance"
+],
+[
+"août",
+"i",
+"ağustos",
+"Il fait très chaud en août.",
+"base"
+],
+[
+"l'appartement",
+"i",
+"daire",
+"J'habite dans un appartement au quatrième étage.",
+"base"
+],
+[
+"appartenir à",
+"v",
+"-e ait olmak",
+"Ce livre appartient à ma sœur.",
+"avance"
+],
+[
+"appeler",
+"v",
+"aramak / çağırmak",
+"J'appelle ma mère.",
+"base"
+],
+[
+"s'appeler",
+"vp",
+"adı ... olmak",
+"Je m'appelle Deniz.",
+"base"
+],
+[
+"l'application",
+"i",
+"uygulama",
+"J'utilise une application pour apprendre le français.",
+"base"
+],
+[
+"apprécier",
+"v",
+"takdir etmek / beğenmek",
+"J'apprécie ton aide.",
+"avance"
+],
+[
+"apprendre",
+"v",
+"öğrenmek",
+"J'apprends le français.",
+"liste"
+],
+[
+"après",
+"b",
+"sonra",
+"Après le cours, je rentre.",
+"base"
+],
+[
+"après que",
+"b",
+"-dıktan sonra",
+"Il a téléphoné après que je suis parti.",
+"avance"
+],
+[
+"l'après-midi",
+"i",
+"öğleden sonra",
+"Je travaille l'après-midi.",
+"liste"
+],
+[
+"l'arbre",
+"i",
+"ağaç",
+"Il y a un grand arbre dans le jardin.",
+"base"
+],
+[
+"un architecte",
+"i",
+"mimar",
+"Il travaille comme architecte.",
+"liste"
+],
+[
+"l'argent",
+"i",
+"para",
+"J'ai besoin d'argent pour voyager.",
+"liste"
+],
+[
+"l'argent de poche",
+"i",
+"harçlık",
+"Je reçois de l'argent de poche chaque semaine.",
+"base"
+],
+[
+"l'Argentine",
+"i",
+"Arjantin",
+"Buenos Aires est en Argentine.",
+"base"
+],
+[
+"l'argument",
+"i",
+"argüman",
+"Ton argument est convaincant.",
+"avance"
+],
+[
+"l'armoire",
+"i",
+"gardırop / dolap",
+"Mes vêtements sont dans l'armoire.",
+"base"
+],
+[
+"l'arrêt de bus",
+"i",
+"otobüs durağı",
+"J'attends le bus à l'arrêt de bus.",
+"liste"
+],
+[
+"l'arrivée",
+"i",
+"varış",
+"L'arrivée est prévue à midi.",
+"base"
+],
+[
+"arriver",
+"v",
+"varmak, gelmek",
+"Le train arrive à la gare.",
+"liste"
+],
+[
+"un artiste",
+"i",
+"sanatçı",
+"C'est un artiste talentueux.",
+"liste"
+],
+[
+"l'ascenseur",
+"i",
+"asansör",
+"L'ascenseur est en panne.",
+"base"
+],
+[
+"l'Asie",
+"i",
+"Asya",
+"Le Japon est en Asie.",
+"base"
+],
+[
+"s'asseoir",
+"vp",
+"oturmak",
+"Asseyez-vous, s'il vous plaît.",
+"base"
+],
+[
+"assez",
+"z",
+"yeterince",
+"Je n'ai pas assez d'argent.",
+"base"
+],
+[
+"l'assiette",
+"i",
+"tabak",
+"Mets les assiettes sur la table.",
+"liste"
+],
+[
+"l'athlétisme",
+"i",
+"atletizm",
+"Elle pratique l'athlétisme.",
+"base"
+],
+[
+"atteindre",
+"v",
+"ulaşmak",
+"Nous avons atteint notre objectif.",
+"avance"
+],
+[
+"attendre",
+"v",
+"beklemek",
+"J'attends mon ami.",
+"liste"
+],
+[
+"au bout de",
+"b",
+"...-in sonunda",
+"La maison est au bout de la rue.",
+"liste"
+],
+[
+"au coin de",
+"b",
+"köşesinde",
+"La pharmacie est au coin de la rue.",
+"liste"
+],
+[
+"au contraire",
+"z",
+"tam tersine",
+"Je ne suis pas fatigué, au contraire !",
+"avance"
+],
+[
+"au début / à la fin",
+"kalıp",
+"başta / sonunda",
+"Au début, c'était difficile.",
+"avance"
+],
+[
+"au fond de",
+"b",
+"en sonunda / dibinde",
+"Le jardin est au fond de la rue.",
+"liste"
+],
+[
+"au four",
+"z",
+"fırında",
+"Je cuisine des pommes de terre au four.",
+"liste"
+],
+[
+"au lieu de",
+"b",
+"yerine",
+"Au lieu de dormir, il joue.",
+"avance"
+],
+[
+"au milieu de",
+"b",
+"ortasında",
+"La fontaine est au milieu de la place.",
+"base"
+],
+[
+"au moins / du moins",
+"z",
+"en azından",
+"Réponds-moi au moins par un message.",
+"avance"
+],
+[
+"au revoir",
+"kalıp",
+"hoşça kal",
+"Au revoir, à demain !",
+"base"
+],
+[
+"au sujet de",
+"b",
+"-in konusunda",
+"Je voudrais te parler au sujet de ton travail.",
+"avance"
+],
+[
+"au-dessous de",
+"b",
+"altında / aşağısında",
+"Le voisin habite au-dessous de chez moi.",
+"base"
+],
+[
+"au-dessus de",
+"b",
+"üzerinde",
+"La lampe est au-dessus de la table.",
+"base"
+],
+[
+"l'aubergine",
+"i",
+"patlıcan",
+"J'aime manger des aubergines.",
+"liste"
+],
+[
+"augmenter / diminuer",
+"v",
+"artmak / azalmak",
+"Les prix augmentent.",
+"avance"
+],
+[
+"aujourd'hui",
+"z",
+"bugün",
+"Aujourd'hui, il fait beau.",
+"liste"
+],
+[
+"aussi",
+"z",
+"de / ayrıca",
+"Moi aussi, j'aime le café.",
+"base"
+],
+[
+"l'Australie",
+"i",
+"Avustralya",
+"Les kangourous vivent en Australie.",
+"base"
+],
+[
+"Autant ... que ...",
+"kalıp",
+"... kadar ...",
+"J'ai autant de livres que toi.",
+"liste"
+],
+[
+"l'automne",
+"i",
+"sonbahar",
+"En automne, il pleut beaucoup.",
+"base"
+],
+[
+"autour de",
+"b",
+"etrafında",
+"Il y a des arbres autour de la maison.",
+"base"
+],
+[
+"autre",
+"s",
+"başka / diğer",
+"Je veux une autre tasse de thé.",
+"base"
+],
+[
+"autrefois",
+"z",
+"eskiden",
+"Autrefois, il n'y avait pas d'internet.",
+"avance"
+],
+[
+"l'Autriche",
+"i",
+"Avusturya",
+"Vienne est en Autriche.",
+"base"
+],
+[
+"avant",
+"b",
+"önce",
+"Je me lave les mains avant le repas.",
+"base"
+],
+[
+"avant que (+ subj.)",
+"b",
+"-meden önce",
+"Pars avant qu'il ne pleuve.",
+"avance"
+],
+[
+"l'avantage / l'inconvénient",
+"i",
+"avantaj / dezavantaj",
+"Cette solution a un seul inconvénient.",
+"avance"
+],
+[
+"avec",
+"b",
+"ile",
+"Je bois du café avec du lait.",
+"liste"
+],
+[
+"l'avenir",
+"i",
+"gelecek",
+"Je pense à mon avenir.",
+"avance"
+],
+[
+"l'avion",
+"i",
+"uçak",
+"L'avion arrive à midi.",
+"base"
+],
+[
+"un avocat / une avocate",
+"i",
+"avukat",
+"Elle travaille comme avocate.",
+"liste"
+],
+[
+"avoir",
+"v",
+"sahip olmak",
+"J'ai un chat.",
+"liste"
+],
+[
+"avoir ... ans",
+"kalıp",
+"... yaşında olmak",
+"J'ai dix-huit ans.",
+"base"
+],
+[
+"avoir besoin de",
+"kalıp",
+"-e ihtiyacı olmak",
+"J'ai besoin d'un dictionnaire.",
+"base"
+],
+[
+"avoir chaud / avoir froid",
+"kalıp",
+"sıcaklamak / üşümek",
+"J'ai froid, je ferme la fenêtre.",
+"base"
+],
+[
+"avoir de la chance",
+"kalıp",
+"şanslı olmak",
+"J'ai de la chance de te connaître.",
+"avance"
+],
+[
+"avoir envie de",
+"kalıp",
+"canı istemek",
+"J'ai envie d'un café.",
+"base"
+],
+[
+"avoir faim",
+"kalıp",
+"acıkmak",
+"J'ai faim, je mange un sandwich.",
+"base"
+],
+[
+"avoir l'air",
+"kalıp",
+"... gibi görünmek",
+"Tu as l'air fatigué.",
+"avance"
+],
+[
+"avoir lieu",
+"kalıp",
+"gerçekleşmek",
+"Le concert a lieu samedi.",
+"avance"
+],
+[
+"avoir mal à",
+"kalıp",
+"-i ağrımak",
+"J'ai mal à la tête.",
+"base"
+],
+[
+"avoir peur",
+"kalıp",
+"korkmak",
+"J'ai peur des chiens.",
+"base"
+],
+[
+"avoir raison / avoir tort",
+"kalıp",
+"haklı / haksız olmak",
+"Tu as tort de ne pas venir.",
+"avance"
+],
+[
+"avoir soif",
+"kalıp",
+"susamak",
+"J'ai soif, je bois de l'eau.",
+"base"
+],
+[
+"avoir sommeil",
+"kalıp",
+"uykusu gelmek",
+"J'ai sommeil, je vais me coucher.",
+"base"
+],
+[
+"avril",
+"i",
+"nisan",
+"En avril, il pleut souvent.",
+"base"
+],
+[
+"le balcon",
+"i",
+"balkon",
+"J'ai des fleurs sur le balcon.",
+"liste"
+],
+[
+"la banane",
+"i",
+"muz",
+"Le singe mange une banane.",
+"base"
+],
+[
+"la banque",
+"i",
+"banka",
+"Je vais à la banque retirer de l'argent.",
+"liste"
+],
+[
+"la barbe",
+"i",
+"sakal",
+"Il porte une barbe.",
+"liste"
+],
+[
+"le basket",
+"i",
+"basketbol",
+"Je joue au basket avec mes amis.",
+"liste"
+],
+[
+"le bateau",
+"i",
+"gemi / tekne",
+"Nous traversons le Bosphore en bateau.",
+"base"
+],
+[
+"bavard(e)",
+"s",
+"geveze",
+"Mon amie est très bavarde.",
+"liste"
+],
+[
+"beau / belle",
+"s",
+"güzel / yakışıklı",
+"Paris est une belle ville.",
+"liste"
+],
+[
+"le beau-frère",
+"i",
+"enişte / kayınbirader",
+"Mon beau-frère est pilote.",
+"base"
+],
+[
+"le beau-père",
+"i",
+"üvey baba / kayınpeder",
+"Le beau-père de mon ami est très gentil.",
+"liste"
+],
+[
+"beaucoup",
+"z",
+"çok",
+"Je travaille beaucoup.",
+"base"
+],
+[
+"beaucoup de",
+"kalıp",
+"çok ...",
+"Il y a beaucoup de monde.",
+"base"
+],
+[
+"le bébé",
+"i",
+"bebek",
+"Le bébé dort.",
+"base"
+],
+[
+"belge",
+"s",
+"Belçikalı",
+"Il aime la bière belge.",
+"base"
+],
+[
+"la Belgique",
+"i",
+"Belçika",
+"Bruxelles est en Belgique.",
+"base"
+],
+[
+"la belle-mère",
+"i",
+"üvey anne / kayınvalide",
+"La belle-mère cuisine bien.",
+"liste"
+],
+[
+"la belle-sœur",
+"i",
+"yenge / baldız",
+"Ma belle-sœur habite à Ankara.",
+"base"
+],
+[
+"bénéficier de",
+"v",
+"-den yararlanmak",
+"Les étudiants bénéficient d'une réduction.",
+"avance"
+],
+[
+"le besoin",
+"i",
+"ihtiyaç",
+"J'ai besoin de repos.",
+"avance"
+],
+[
+"bête",
+"s",
+"aptal / salak",
+"Ce n'est pas une question bête.",
+"liste"
+],
+[
+"le beurre",
+"i",
+"tereyağı",
+"Je mange du pain avec du beurre.",
+"liste"
+],
+[
+"la bibliothèque",
+"i",
+"kütüphane",
+"J'étudie à la bibliothèque.",
+"liste"
+],
+[
+"bien / mal",
+"z",
+"iyi / kötü (zarf)",
+"Il parle bien français.",
+"base"
+],
+[
+"bien que (+ subj.)",
+"b",
+"-e rağmen",
+"Bien qu'il soit fatigué, il continue de travailler.",
+"avance"
+],
+[
+"bien sûr",
+"kalıp",
+"elbette",
+"Tu viens ? — Bien sûr !",
+"base"
+],
+[
+"bientôt",
+"z",
+"yakında",
+"À bientôt !",
+"liste"
+],
+[
+"la bière",
+"i",
+"bira",
+"Il boit une bière.",
+"base"
+],
+[
+"le billet",
+"i",
+"bilet",
+"J'achète un billet de train.",
+"base"
+],
+[
+"bizarre / étrange",
+"s",
+"garip / tuhaf",
+"C'est bizarre, il n'est pas là.",
+"avance"
+],
+[
+"blanc / blanche",
+"s",
+"beyaz",
+"La neige est blanche.",
+"base"
+],
+[
+"bleu(e)",
+"s",
+"mavi",
+"Le ciel est bleu.",
+"base"
+],
+[
+"blond(e)",
+"s",
+"sarışın",
+"Elle a les cheveux blonds.",
+"liste"
+],
+[
+"le bœuf",
+"i",
+"sığır eti",
+"Je préfère le bœuf au poulet.",
+"base"
+],
+[
+"boire",
+"v",
+"içmek",
+"Je bois de l'eau.",
+"liste"
+],
+[
+"une boîte de",
+"i",
+"bir kutu ...",
+"J'achète une boîte de thon.",
+"base"
+],
+[
+"bon / bonne",
+"s",
+"iyi",
+"C'est une bonne idée.",
+"liste"
+],
+[
+"bon marché",
+"s",
+"ucuz",
+"Ce restaurant est bon marché.",
+"base"
+],
+[
+"le bonbon",
+"i",
+"şeker (tatlı)",
+"Les enfants aiment les bonbons.",
+"base"
+],
+[
+"le bonheur / le malheur",
+"i",
+"mutluluk / talihsizlik",
+"Le bonheur n'est pas dans l'argent.",
+"avance"
+],
+[
+"bonjour",
+"kalıp",
+"günaydın / merhaba",
+"Bonjour tout le monde.",
+"liste"
+],
+[
+"bonne journée",
+"kalıp",
+"iyi günler",
+"Bonne journée !",
+"base"
+],
+[
+"bonne nuit",
+"kalıp",
+"iyi geceler",
+"Bonne nuit, à demain.",
+"base"
+],
+[
+"bonsoir",
+"kalıp",
+"iyi akşamlar",
+"Bonsoir mes amis.",
+"liste"
+],
+[
+"la bouche",
+"i",
+"ağız",
+"Ouvre la bouche, s'il te plaît.",
+"base"
+],
+[
+"le boucher / la bouchère",
+"i",
+"kasap (kişi)",
+"Le boucher coupe la viande.",
+"base"
+],
+[
+"la boucherie",
+"i",
+"kasap",
+"J'achète de la viande à la boucherie.",
+"liste"
+],
+[
+"bouilli(e)",
+"s",
+"haşlanmış",
+"Je préfère les œufs bouillis.",
+"liste"
+],
+[
+"le boulanger / la boulangère",
+"i",
+"fırıncı",
+"Le boulanger fait du bon pain.",
+"liste"
+],
+[
+"la boulangerie",
+"i",
+"fırın / pastane",
+"J'achète des croissants à la boulangerie.",
+"liste"
+],
+[
+"le boulevard",
+"i",
+"bulvar",
+"Notre hôtel est sur le grand boulevard.",
+"liste"
+],
+[
+"la bourse",
+"i",
+"burs / borsa",
+"Il a reçu une bourse d'études.",
+"avance"
+],
+[
+"la bouteille",
+"i",
+"şişe",
+"La bouteille est vide.",
+"base"
+],
+[
+"la bouteille de",
+"i",
+"... şişesi",
+"J'achète une bouteille d'eau.",
+"liste"
+],
+[
+"la boxe",
+"i",
+"boks",
+"Il fait de la boxe.",
+"base"
+],
+[
+"le bras",
+"i",
+"kol",
+"Il a le bras cassé.",
+"base"
+],
+[
+"le Brésil",
+"i",
+"Brezilya",
+"Il vit au Brésil.",
+"base"
+],
+[
+"se brosser les dents",
+"vp",
+"dişlerini fırçalamak",
+"Je me brosse les dents après le repas.",
+"base"
+],
+[
+"brun(e)",
+"s",
+"esmer / kumral",
+"Il a les cheveux bruns.",
+"liste"
+],
+[
+"le bureau",
+"i",
+"ofis / çalışma masası",
+"Mon père est au bureau.",
+"base"
+],
+[
+"le bus / l'autobus",
+"i",
+"otobüs",
+"Je prends le bus tous les jours.",
+"base"
+],
+[
+"le but / l'objectif",
+"i",
+"amaç / hedef",
+"Mon objectif est de parler couramment.",
+"avance"
+],
+[
+"c'est dommage",
+"kalıp",
+"yazık / ne yazık",
+"C'est dommage que tu ne viennes pas.",
+"avance"
+],
+[
+"c'est pourquoi",
+"kalıp",
+"işte bu yüzden",
+"J'ai peur, c'est pourquoi je reste ici.",
+"avance"
+],
+[
+"c'est-à-dire",
+"kalıp",
+"yani",
+"Il vient demain, c'est-à-dire samedi.",
+"avance"
+],
+[
+"ça dépend",
+"kalıp",
+"duruma bağlı",
+"— Tu viens ? — Ça dépend.",
+"avance"
+],
+[
+"ça m'est égal",
+"kalıp",
+"fark etmez / umurumda değil",
+"Thé ou café, ça m'est égal.",
+"avance"
+],
+[
+"ça ne fait rien",
+"kalıp",
+"önemli değil",
+"Tu es en retard ? Ça ne fait rien.",
+"avance"
+],
+[
+"Ça va ?",
+"kalıp",
+"Nasılsın? / İyi misin?",
+"Ça va ? — Oui, ça va bien.",
+"base"
+],
+[
+"la cacahuète",
+"i",
+"yer fıstığı",
+"J'aime manger des cacahuètes.",
+"liste"
+],
+[
+"le cadeau",
+"i",
+"hediye",
+"J'achète un cadeau pour mon ami.",
+"base"
+],
+[
+"le café",
+"i",
+"kahve / kafe",
+"Je bois un café le matin.",
+"liste"
+],
+[
+"le cahier",
+"i",
+"defter",
+"J'écris dans mon cahier.",
+"liste"
+],
+[
+"le caissier / la caissière",
+"i",
+"kasiyer",
+"La caissière est aimable.",
+"base"
+],
+[
+"calme",
+"s",
+"sakin",
+"La bibliothèque est un endroit calme.",
+"liste"
+],
+[
+"la campagne",
+"i",
+"kırsal / köy",
+"J'habite à la campagne.",
+"liste"
+],
+[
+"le Canada",
+"i",
+"Kanada",
+"Ottawa est la capitale du Canada.",
+"liste"
+],
+[
+"le canapé",
+"i",
+"kanepe / koltuk",
+"Je m'assois sur le canapé.",
+"liste"
+],
+[
+"capable",
+"s",
+"yetenekli / -ebilen",
+"Il est capable de tout.",
+"avance"
+],
+[
+"la capitale",
+"i",
+"başkent",
+"Ankara est la capitale de la Turquie.",
+"base"
+],
+[
+"car",
+"b",
+"çünkü (yazı dilinde)",
+"Je reste, car il pleut.",
+"base"
+],
+[
+"la carotte",
+"i",
+"havuç",
+"Je mange une carotte.",
+"liste"
+],
+[
+"le carrefour",
+"i",
+"kavşak",
+"Tournez à gauche au carrefour.",
+"base"
+],
+[
+"la carte bancaire",
+"i",
+"banka kartı",
+"Je paie avec ma carte bancaire.",
+"base"
+],
+[
+"les cartes",
+"i",
+"kartlar / kağıt oyunu",
+"Nous jouons aux cartes.",
+"liste"
+],
+[
+"casser",
+"v",
+"kırmak",
+"J'ai cassé un verre.",
+"avance"
+],
+[
+"la casserole",
+"i",
+"tencere",
+"La soupe cuit dans la casserole.",
+"liste"
+],
+[
+"la cause",
+"i",
+"neden",
+"Quelle est la cause du problème ?",
+"avance"
+],
+[
+"ce / cet / ces",
+"s",
+"bu / şu (eril, ünlüyle başlayan, çoğul)",
+"Ce livre est intéressant. J'aime ces fleurs.",
+"base"
+],
+[
+"ce matin / ce soir",
+"kalıp",
+"bu sabah / bu akşam",
+"Ce soir, nous allons au cinéma.",
+"base"
+],
+[
+"célibataire",
+"s",
+"bekâr",
+"Mon frère est célibataire.",
+"base"
+],
+[
+"cent",
+"sy",
+"yüz",
+"Il y a cent personnes.",
+"base"
+],
+[
+"le centre commercial",
+"i",
+"alışveriş merkezi",
+"Je fais du shopping au centre commercial.",
+"liste"
+],
+[
+"le centre-ville",
+"i",
+"şehir merkezi",
+"Le centre-ville est très animé.",
+"liste"
+],
+[
+"cependant",
+"b",
+"ancak / bununla birlikte",
+"Il est jeune ; cependant, il est très expérimenté.",
+"avance"
+],
+[
+"les céréales",
+"i",
+"tahıl / gevrek",
+"Je mange des céréales le matin.",
+"liste"
+],
+[
+"la cerise",
+"i",
+"kiraz",
+"J'adore les cerises.",
+"base"
+],
+[
+"certain(e)",
+"s",
+"kesin / bazı",
+"Je suis certain de ma réponse.",
+"avance"
+],
+[
+"certainement",
+"z",
+"kesinlikle",
+"Il va certainement réussir.",
+"avance"
+],
+[
+"cette",
+"s",
+"bu (dişil)",
+"Je regarde cette photo.",
+"liste"
+],
+[
+"la chaise",
+"i",
+"sandalye",
+"Je m'assois sur la chaise.",
+"liste"
+],
+[
+"la chambre",
+"i",
+"yatak odası",
+"Ma chambre est grande.",
+"liste"
+],
+[
+"le champignon",
+"i",
+"mantar",
+"Je cherche des champignons dans la forêt.",
+"liste"
+],
+[
+"changer",
+"v",
+"değiştirmek / değişmek",
+"Il change de travail.",
+"avance"
+],
+[
+"la chanson",
+"i",
+"şarkı",
+"J'adore cette chanson.",
+"base"
+],
+[
+"chanter",
+"v",
+"şarkı söylemek",
+"Elle chante très bien.",
+"base"
+],
+[
+"le chanteur / la chanteuse",
+"i",
+"şarkıcı",
+"C'est un chanteur populaire.",
+"liste"
+],
+[
+"le chapeau",
+"i",
+"şapka",
+"Il porte un chapeau.",
+"liste"
+],
+[
+"chaque",
+"s",
+"her bir",
+"Chaque matin, je bois un café.",
+"base"
+],
+[
+"le chat",
+"i",
+"kedi",
+"Mon chat dort sur le canapé.",
+"base"
+],
+[
+"le château",
+"i",
+"şato / kale",
+"Nous visitons un vieux château.",
+"base"
+],
+[
+"chaud(e)",
+"s",
+"sıcak",
+"Le café est chaud.",
+"liste"
+],
+[
+"le chauffeur / la chauffeuse",
+"i",
+"şoför",
+"Le chauffeur conduit le bus.",
+"liste"
+],
+[
+"les chaussettes",
+"i",
+"çorap",
+"J'ai perdu une chaussette.",
+"base"
+],
+[
+"les chaussures",
+"i",
+"ayakkabı",
+"Je cherche des chaussures de sport.",
+"base"
+],
+[
+"chauve",
+"s",
+"kel",
+"Il est chauve.",
+"liste"
+],
+[
+"la chemise",
+"i",
+"gömlek",
+"Je porte une chemise blanche.",
+"liste"
+],
+[
+"cher / chère",
+"s",
+"sevgili / pahalı",
+"Cette robe est trop chère.",
+"liste"
+],
+[
+"chercher",
+"v",
+"aramak",
+"Je cherche mon portable.",
+"base"
+],
+[
+"le chercheur / la chercheuse",
+"i",
+"araştırmacı",
+"Il est chercheur en informatique.",
+"liste"
+],
+[
+"le cheval",
+"i",
+"at",
+"Je fais du cheval le dimanche.",
+"base"
+],
+[
+"les cheveux",
+"i",
+"saç",
+"Elle a les cheveux longs.",
+"base"
+],
+[
+"chez",
+"b",
+"-in evinde / yanında",
+"Je vais chez mon ami.",
+"base"
+],
+[
+"le chien",
+"i",
+"köpek",
+"Mon chien aime courir.",
+"base"
+],
+[
+"la chimie",
+"i",
+"kimya",
+"Je fais de la chimie au laboratoire.",
+"base"
+],
+[
+"la Chine",
+"i",
+"Çin",
+"La Chine est un très grand pays.",
+"base"
+],
+[
+"chinois(e)",
+"s",
+"Çinli",
+"Elle étudie le chinois.",
+"base"
+],
+[
+"le chocolat",
+"i",
+"çikolata",
+"J'aime manger du chocolat.",
+"liste"
+],
+[
+"choisir",
+"v",
+"seçmek",
+"Je choisis une robe.",
+"base"
+],
+[
+"le choix",
+"i",
+"seçim",
+"C'est un choix difficile.",
+"avance"
+],
+[
+"le chômage",
+"i",
+"işsizlik",
+"Le chômage augmente chez les jeunes.",
+"avance"
+],
+[
+"le chômeur",
+"i",
+"işsiz",
+"Mon voisin est au chômage.",
+"base"
+],
+[
+"la chose",
+"i",
+"şey",
+"J'ai quelque chose à te dire.",
+"liste"
+],
+[
+"le chou",
+"i",
+"lahana",
+"Je cuisine le chou.",
+"liste"
+],
+[
+"le ciel",
+"i",
+"gök",
+"Le ciel est bleu.",
+"base"
+],
+[
+"le cinéma",
+"i",
+"sinema",
+"Nous allons au cinéma ce soir.",
+"liste"
+],
+[
+"cinq",
+"sy",
+"beş",
+"J'ai cinq euros.",
+"base"
+],
+[
+"cinquante",
+"sy",
+"elli",
+"Ce livre coûte cinquante euros.",
+"base"
+],
+[
+"le citron",
+"i",
+"limon",
+"J'ajoute du citron dans le thé.",
+"base"
+],
+[
+"la classe",
+"i",
+"sınıf",
+"Il y a vingt élèves dans la classe.",
+"base"
+],
+[
+"le clavier",
+"i",
+"klavye",
+"Je tape sur le clavier.",
+"base"
+],
+[
+"la clé",
+"i",
+"anahtar",
+"J'ai perdu ma clé.",
+"base"
+],
+[
+"le cœur",
+"i",
+"kalp",
+"Mon cœur bat vite.",
+"base"
+],
+[
+"le coiffeur / la coiffeuse",
+"i",
+"kuaför",
+"Je vais chez le coiffeur.",
+"liste"
+],
+[
+"la colère",
+"i",
+"öfke",
+"Il est rouge de colère.",
+"avance"
+],
+[
+"le collègue / la collègue",
+"i",
+"iş arkadaşı",
+"Mon collègue parle trois langues.",
+"base"
+],
+[
+"combien (de)",
+"z",
+"kaç / ne kadar",
+"Combien coûte ce livre ?",
+"base"
+],
+[
+"comme",
+"b",
+"gibi / -dığı için",
+"Elle chante comme une professionnelle.",
+"base"
+],
+[
+"commencer",
+"v",
+"başlamak",
+"Les cours commencent à neuf heures.",
+"liste"
+],
+[
+"comment",
+"z",
+"nasıl",
+"Comment vas-tu ?",
+"base"
+],
+[
+"le commerçant / la commerçante",
+"i",
+"esnaf / tüccar",
+"Le commerçant ouvre son magasin.",
+"liste"
+],
+[
+"le commerce",
+"i",
+"ticaret",
+"Il travaille dans le commerce.",
+"avance"
+],
+[
+"le commissariat",
+"i",
+"karakol",
+"Le commissariat est près de la gare.",
+"base"
+],
+[
+"comparer",
+"v",
+"karşılaştırmak",
+"Je compare les prix.",
+"avance"
+],
+[
+"la compétence",
+"i",
+"yetkinlik / beceri",
+"Il a de nombreuses compétences.",
+"avance"
+],
+[
+"complet / complète",
+"s",
+"tam / dolu",
+"L'hôtel est complet.",
+"avance"
+],
+[
+"comprendre",
+"v",
+"anlamak",
+"Je comprends la leçon.",
+"liste"
+],
+[
+"le comptable / la comptable",
+"i",
+"muhasebeci",
+"Elle est comptable dans une banque.",
+"base"
+],
+[
+"le compte",
+"i",
+"hesap",
+"J'ouvre un compte en banque.",
+"avance"
+],
+[
+"le concert",
+"i",
+"konser",
+"Nous allons au concert samedi.",
+"base"
+],
+[
+"le concombre",
+"i",
+"salatalık",
+"La salade contient du concombre.",
+"base"
+],
+[
+"conduire",
+"v",
+"araba sürmek",
+"Mon père conduit vite.",
+"base"
+],
+[
+"la confiance",
+"i",
+"güven",
+"J'ai confiance en toi.",
+"avance"
+],
+[
+"la confiture",
+"i",
+"reçel",
+"Je mange du pain avec de la confiture.",
+"liste"
+],
+[
+"la connaissance",
+"i",
+"bilgi / tanıdık",
+"Il a de bonnes connaissances en histoire.",
+"avance"
+],
+[
+"connaître",
+"v",
+"tanımak / bilmek",
+"Je connais cette ville.",
+"liste"
+],
+[
+"conscient(e)",
+"s",
+"bilinçli / farkında",
+"Il est conscient du problème.",
+"avance"
+],
+[
+"conseiller",
+"v",
+"tavsiye etmek",
+"Je te conseille ce film.",
+"avance"
+],
+[
+"la conséquence",
+"i",
+"sonuç / etki",
+"Cette décision aura des conséquences.",
+"avance"
+],
+[
+"construire / détruire",
+"v",
+"inşa etmek / yıkmak",
+"Ils construisent un pont.",
+"avance"
+],
+[
+"content(e)",
+"s",
+"memnun / sevinçli",
+"Je suis content de te voir.",
+"base"
+],
+[
+"continuer",
+"v",
+"devam etmek",
+"Continuez tout droit.",
+"liste"
+],
+[
+"contre",
+"b",
+"karşı",
+"Nous jouons contre cette équipe.",
+"base"
+],
+[
+"convaincre",
+"v",
+"ikna etmek",
+"Il m'a convaincu de venir.",
+"avance"
+],
+[
+"convenir à",
+"v",
+"-e uygun olmak",
+"Cette date me convient.",
+"avance"
+],
+[
+"le copain / la copine",
+"i",
+"arkadaş / sevgili (konuşma dili)",
+"Ma copine s'appelle Zeynep.",
+"base"
+],
+[
+"la Corée du Sud",
+"i",
+"Güney Kore",
+"Séoul est en Corée du Sud.",
+"base"
+],
+[
+"le costume",
+"i",
+"takım elbise",
+"Mon père met un costume au travail.",
+"base"
+],
+[
+"le cou",
+"i",
+"boyun",
+"Il porte une écharpe autour du cou.",
+"base"
+],
+[
+"se coucher",
+"vp",
+"yatmak",
+"Je me couche tard.",
+"base"
+],
+[
+"le couloir",
+"i",
+"koridor",
+"Ma chambre est au bout du couloir.",
+"liste"
+],
+[
+"couper",
+"v",
+"kesmek",
+"Je coupe les oignons.",
+"base"
+],
+[
+"le courage / la patience",
+"i",
+"cesaret / sabır",
+"Il faut de la patience pour apprendre.",
+"avance"
+],
+[
+"courageux / courageuse",
+"s",
+"cesur",
+"C'est un étudiant courageux.",
+"liste"
+],
+[
+"la courgette",
+"i",
+"kabak",
+"Je cuisine des courgettes.",
+"liste"
+],
+[
+"courir",
+"v",
+"koşmak",
+"Je cours le matin.",
+"base"
+],
+[
+"le cours",
+"i",
+"ders",
+"Le cours de français commence à neuf heures.",
+"base"
+],
+[
+"la course",
+"i",
+"koşu / yarış",
+"Je fais de la course à pied.",
+"liste"
+],
+[
+"les courses",
+"i",
+"alışveriş (market vb.)",
+"Je fais les courses au supermarché.",
+"liste"
+],
+[
+"court(e)",
+"s",
+"kısa",
+"Il a les cheveux courts.",
+"base"
+],
+[
+"le cousin",
+"i",
+"kuzen (erkek)",
+"Mon cousin habite à İzmir.",
+"liste"
+],
+[
+"la cousine",
+"i",
+"kuzen (kız)",
+"Ma cousine étudie à l'université.",
+"liste"
+],
+[
+"le coût",
+"i",
+"maliyet",
+"Le coût de la vie augmente.",
+"avance"
+],
+[
+"le couteau",
+"i",
+"bıçak",
+"Je coupe le pain avec un couteau.",
+"base"
+],
+[
+"le couteau de chef",
+"i",
+"şef bıçağı",
+"J'utilise un couteau de chef pour couper les légumes.",
+"liste"
+],
+[
+"coûter",
+"v",
+"(fiyatı) olmak",
+"Combien coûte ce livre ?",
+"base"
+],
+[
+"le crayon",
+"i",
+"kurşun kalem",
+"J'écris avec un crayon.",
+"liste"
+],
+[
+"créer",
+"v",
+"yaratmak / oluşturmak",
+"Elle crée son entreprise.",
+"avance"
+],
+[
+"la crêpe",
+"i",
+"krep",
+"Je mange une crêpe au chocolat.",
+"liste"
+],
+[
+"la crise",
+"i",
+"kriz",
+"Le pays traverse une crise économique.",
+"avance"
+],
+[
+"critiquer",
+"v",
+"eleştirmek",
+"Elle critique toujours son frère.",
+"avance"
+],
+[
+"croire",
+"v",
+"inanmak",
+"Je crois que tu as raison.",
+"base"
+],
+[
+"la croissance",
+"i",
+"büyüme",
+"La croissance économique ralentit.",
+"avance"
+],
+[
+"cru(e)",
+"s",
+"çiğ",
+"Je mange des légumes crus.",
+"base"
+],
+[
+"la cuillère",
+"i",
+"kaşık",
+"Je mange la soupe avec une cuillère.",
+"liste"
+],
+[
+"la cuisine",
+"i",
+"mutfak",
+"Je prépare le dîner dans la cuisine.",
+"liste"
+],
+[
+"cuisiner",
+"v",
+"yemek pişirmek",
+"Je cuisine le dimanche.",
+"base"
+],
+[
+"le cuisinier / la cuisinière",
+"i",
+"aşçı",
+"Le cuisinier prépare un bon repas.",
+"liste"
+],
+[
+"cuit(e)",
+"s",
+"pişmiş",
+"Le riz est cuit.",
+"base"
+],
+[
+"la culture",
+"i",
+"kültür",
+"Je m'intéresse à la culture française.",
+"avance"
+],
+[
+"culturel(le)",
+"s",
+"kültürel",
+"Nous visitons un centre culturel.",
+"avance"
+],
+[
+"curieux / curieuse",
+"s",
+"meraklı",
+"Les enfants sont curieux.",
+"base"
+],
+[
+"le cyclisme",
+"i",
+"bisiklet sporu",
+"Je fais du cyclisme le week-end.",
+"liste"
+],
+[
+"d'abord",
+"z",
+"önce / ilk olarak",
+"D'abord, je prends mon petit-déjeuner.",
+"liste"
+],
+[
+"d'accord",
+"kalıp",
+"tamam / anlaştık",
+"D'accord, à huit heures.",
+"base"
+],
+[
+"d'ailleurs",
+"b",
+"zaten / hem de",
+"Il est parti ; d'ailleurs, personne ne l'a vu.",
+"avance"
+],
+[
+"d'habitude",
+"z",
+"genellikle",
+"D'habitude, je me lève à sept heures.",
+"base"
+],
+[
+"d'une part ... d'autre part ...",
+"kalıp",
+"bir yandan ... diğer yandan ...",
+"D'une part, c'est cher ; d'autre part, c'est de bonne qualité.",
+"avance"
+],
+[
+"le Danemark",
+"i",
+"Danimarka",
+"Copenhague est au Danemark.",
+"base"
+],
+[
+"le danger",
+"i",
+"tehlike",
+"Attention, danger !",
+"avance"
+],
+[
+"dangereux / dangereuse",
+"s",
+"tehlikeli",
+"La route est dangereuse.",
+"avance"
+],
+[
+"dans",
+"b",
+"içinde / -de",
+"Je vis dans une grande ville.",
+"liste"
+],
+[
+"la danse",
+"i",
+"dans",
+"J'aime la danse.",
+"liste"
+],
+[
+"danser",
+"v",
+"dans etmek",
+"Nous dansons à la fête.",
+"base"
+],
+[
+"le danseur / la danseuse",
+"i",
+"dansçı",
+"La danseuse est très élégante.",
+"base"
+],
+[
+"la date",
+"i",
+"tarih",
+"Quelle est la date aujourd'hui ?",
+"base"
+],
+[
+"de",
+"b",
+"-den / -in",
+"Je viens de Turquie.",
+"base"
+],
+[
+"de moins en moins",
+"z",
+"gitgide daha az",
+"Je sors de moins en moins.",
+"avance"
+],
+[
+"de plus en plus",
+"z",
+"gitgide daha fazla",
+"Il fait de plus en plus froid.",
+"avance"
+],
+[
+"de rien",
+"kalıp",
+"rica ederim",
+"— Merci ! — De rien.",
+"base"
+],
+[
+"de sorte que",
+"b",
+"öyle ki / böylece",
+"Il a parlé fort, de sorte que tout le monde l'a entendu.",
+"avance"
+],
+[
+"le débat",
+"i",
+"tartışma / münazara",
+"Le débat dure deux heures.",
+"avance"
+],
+[
+"se débrouiller",
+"vp",
+"idare etmek / başının çaresine bakmak",
+"Je me débrouille en français.",
+"avance"
+],
+[
+"décembre",
+"i",
+"aralık",
+"Noël est en décembre.",
+"base"
+],
+[
+"les déchets",
+"i",
+"atıklar",
+"Il faut réduire les déchets.",
+"avance"
+],
+[
+"la décision",
+"i",
+"karar",
+"Il a pris la bonne décision.",
+"avance"
+],
+[
+"la découverte",
+"i",
+"keşif",
+"Cette découverte a changé le monde.",
+"avance"
+],
+[
+"découvrir",
+"v",
+"keşfetmek",
+"Je découvre la ville.",
+"avance"
+],
+[
+"décrire",
+"v",
+"tarif etmek",
+"Décris-moi ta maison.",
+"avance"
+],
+[
+"déçu(e)",
+"s",
+"hayal kırıklığına uğramış",
+"Il est déçu par le résultat.",
+"avance"
+],
+[
+"dedans / dehors",
+"z",
+"içinde / dışarıda",
+"Il pleut, restons dedans.",
+"avance"
+],
+[
+"défendre",
+"v",
+"savunmak",
+"Il défend son opinion.",
+"avance"
+],
+[
+"déjà",
+"z",
+"zaten / çoktan",
+"J'ai déjà visité Paris.",
+"liste"
+],
+[
+"déjeuner",
+"v",
+"öğle yemeği yemek",
+"Je déjeune à midi.",
+"liste"
+],
+[
+"délicieux / délicieuse",
+"s",
+"nefis",
+"Ce gâteau est délicieux.",
+"base"
+],
+[
+"demain",
+"z",
+"yarın",
+"Demain, c'est lundi.",
+"liste"
+],
+[
+"demander",
+"v",
+"sormak / istemek",
+"Je demande l'heure.",
+"base"
+],
+[
+"le demi-frère",
+"i",
+"üvey kardeş (erkek)",
+"Mon demi-frère est étudiant.",
+"liste"
+],
+[
+"la demi-sœur",
+"i",
+"üvey kardeş (kız)",
+"Ma demi-sœur aime lire.",
+"liste"
+],
+[
+"la démocratie",
+"i",
+"demokrasi",
+"La démocratie repose sur le vote.",
+"avance"
+],
+[
+"la dent",
+"i",
+"diş",
+"Je me brosse les dents.",
+"base"
+],
+[
+"un dentiste",
+"i",
+"diş hekimi",
+"Je vais chez le dentiste.",
+"liste"
+],
+[
+"le départ",
+"i",
+"hareket / kalkış",
+"Le départ est à neuf heures.",
+"base"
+],
+[
+"se dépêcher",
+"vp",
+"acele etmek",
+"Dépêche-toi, on est en retard !",
+"base"
+],
+[
+"dépendre de",
+"v",
+"-e bağlı olmak",
+"Ça dépend de toi.",
+"avance"
+],
+[
+"la dépense",
+"i",
+"harcama",
+"Les dépenses augmentent chaque mois.",
+"avance"
+],
+[
+"dépenser",
+"v",
+"harcamak",
+"Je dépense trop d'argent.",
+"avance"
+],
+[
+"depuis",
+"b",
+"-den beri",
+"J'habite ici depuis deux ans.",
+"base"
+],
+[
+"dernier / dernière",
+"s",
+"son / geçen",
+"C'est le dernier bus.",
+"base"
+],
+[
+"derrière",
+"b",
+"arkasında",
+"Le jardin est derrière la maison.",
+"liste"
+],
+[
+"descendre",
+"v",
+"inmek",
+"Je descends à la prochaine station.",
+"base"
+],
+[
+"désormais",
+"z",
+"bundan böyle",
+"Désormais, je me lèverai plus tôt.",
+"avance"
+],
+[
+"le dessin",
+"i",
+"çizim / resim",
+"J'aime le dessin.",
+"base"
+],
+[
+"détester",
+"v",
+"nefret etmek",
+"Je déteste le mensonge.",
+"liste"
+],
+[
+"la dette",
+"i",
+"borç",
+"Il rembourse sa dette.",
+"avance"
+],
+[
+"deux",
+"sy",
+"iki",
+"J'ai deux sœurs.",
+"base"
+],
+[
+"devant",
+"b",
+"önünde",
+"J'attends devant la porte.",
+"liste"
+],
+[
+"le développement",
+"i",
+"gelişme / kalkınma",
+"Le développement durable est important.",
+"avance"
+],
+[
+"développer",
+"v",
+"geliştirmek",
+"Nous développons une application.",
+"avance"
+],
+[
+"devenir",
+"v",
+"olmak / dönüşmek",
+"Je veux devenir ingénieur.",
+"base"
+],
+[
+"devoir",
+"v",
+"-meli / -malı (zorunluluk)",
+"Je dois étudier mes leçons.",
+"liste"
+],
+[
+"le devoir / les devoirs",
+"i",
+"ödev",
+"Je fais mes devoirs le soir.",
+"base"
+],
+[
+"le dictionnaire",
+"i",
+"sözlük",
+"Je cherche un mot dans le dictionnaire.",
+"liste"
+],
+[
+"différent(e)",
+"s",
+"farklı",
+"Nos opinions sont différentes.",
+"avance"
+],
+[
+"difficile",
+"s",
+"zor",
+"Le français est une langue difficile.",
+"liste"
+],
+[
+"la difficulté",
+"i",
+"zorluk",
+"J'ai des difficultés en grammaire.",
+"avance"
+],
+[
+"dimanche",
+"i",
+"pazar",
+"Dimanche, nous déjeunons en famille.",
+"base"
+],
+[
+"dîner",
+"v",
+"akşam yemeği yemek",
+"Nous dînons à vingt heures.",
+"liste"
+],
+[
+"le diplôme",
+"i",
+"diploma",
+"Elle a un diplôme d'ingénieur.",
+"base"
+],
+[
+"dire",
+"v",
+"söylemek / demek",
+"Qu'est-ce que tu dis ?",
+"liste"
+],
+[
+"le directeur / la directrice",
+"i",
+"müdür / direktör",
+"Le directeur de l'entreprise est absent.",
+"liste"
+],
+[
+"discret / discrète",
+"s",
+"ağırbaşlı / dikkat çekmeyen",
+"Il est discret et poli.",
+"avance"
+],
+[
+"discuter",
+"v",
+"tartışmak / sohbet etmek",
+"Nous discutons de politique.",
+"avance"
+],
+[
+"disponible",
+"s",
+"müsait",
+"Je suis disponible demain.",
+"avance"
+],
+[
+"se disputer",
+"vp",
+"kavga etmek / tartışmak",
+"Ils se disputent souvent.",
+"avance"
+],
+[
+"divorcé(e)",
+"s",
+"boşanmış",
+"Ses parents sont divorcés.",
+"base"
+],
+[
+"dix",
+"sy",
+"on",
+"Dix personnes sont là.",
+"base"
+],
+[
+"dix-huit",
+"sy",
+"on sekiz",
+"À dix-huit ans, on est majeur.",
+"base"
+],
+[
+"dix-neuf",
+"sy",
+"on dokuz",
+"Le bus dix-neuf passe ici.",
+"base"
+],
+[
+"dix-sept",
+"sy",
+"on yedi",
+"Il habite au numéro dix-sept.",
+"base"
+],
+[
+"le doigt",
+"i",
+"parmak",
+"Elle a de longs doigts.",
+"base"
+],
+[
+"donc",
+"b",
+"bu yüzden / dolayısıyla",
+"J'ai faim, donc je mange une pomme.",
+"liste"
+],
+[
+"donner",
+"v",
+"vermek",
+"Je donne un livre à mon frère.",
+"base"
+],
+[
+"dormir",
+"v",
+"uyumak",
+"Je dors huit heures par nuit.",
+"liste"
+],
+[
+"le dos",
+"i",
+"sırt",
+"J'ai mal au dos.",
+"base"
+],
+[
+"la douche",
+"i",
+"duş",
+"La douche est dans la salle de bains.",
+"base"
+],
+[
+"la douleur",
+"i",
+"ağrı / acı",
+"J'ai une douleur au dos.",
+"base"
+],
+[
+"douze",
+"sy",
+"on iki",
+"Il y a douze mois dans l'année.",
+"base"
+],
+[
+"le droit",
+"i",
+"hak / hukuk",
+"Il étudie le droit à l'université.",
+"avance"
+],
+[
+"drôle",
+"s",
+"komik / eğlenceli",
+"Ce film est très drôle.",
+"liste"
+],
+[
+"du / de la / des",
+"tan",
+"bölüntü tanımlığı (biraz)",
+"Je mange du pain et de la salade.",
+"base"
+],
+[
+"l'e-mail / le mail",
+"i",
+"e-posta",
+"J'envoie un mail au professeur.",
+"base"
+],
+[
+"l'eau",
+"i",
+"su",
+"Je bois de l'eau.",
+"base"
+],
+[
+"l'écharpe",
+"i",
+"atkı / eşarp",
+"Elle porte une écharpe rouge.",
+"base"
+],
+[
+"les échecs",
+"i",
+"satranç",
+"Je joue aux échecs avec mon ami.",
+"liste"
+],
+[
+"l'école",
+"i",
+"okul",
+"Les enfants vont à l'école.",
+"base"
+],
+[
+"l'école primaire",
+"i",
+"ilkokul",
+"Mon petit frère est à l'école primaire.",
+"base"
+],
+[
+"l'économie",
+"i",
+"ekonomi",
+"L'économie du pays est en croissance.",
+"avance"
+],
+[
+"économique",
+"s",
+"ekonomik",
+"La situation économique est difficile.",
+"avance"
+],
+[
+"écouter",
+"v",
+"dinlemek",
+"J'écoute de la musique.",
+"base"
+],
+[
+"l'écran",
+"i",
+"ekran",
+"L'écran est cassé.",
+"base"
+],
+[
+"écrire",
+"v",
+"yazmak",
+"J'écris une lettre.",
+"liste"
+],
+[
+"l'écrivain / l'écrivaine",
+"i",
+"yazar",
+"Victor Hugo est un écrivain célèbre.",
+"liste"
+],
+[
+"l'éducation",
+"i",
+"eğitim / terbiye",
+"L'éducation est essentielle.",
+"avance"
+],
+[
+"efficace",
+"s",
+"etkili",
+"C'est une méthode efficace.",
+"avance"
+],
+[
+"l'église",
+"i",
+"kilise",
+"L'église est au centre-ville.",
+"base"
+],
+[
+"égoïste",
+"s",
+"bencil",
+"Il est un peu égoïste.",
+"avance"
+],
+[
+"l'Égypte",
+"i",
+"Mısır",
+"Le Caire est en Égypte.",
+"base"
+],
+[
+"l'électricien / l'électricienne",
+"i",
+"elektrikçi",
+"L'électricien répare la lampe.",
+"liste"
+],
+[
+"l'élève",
+"i",
+"öğrenci (okul)",
+"Les élèves écoutent le professeur.",
+"base"
+],
+[
+"empêcher",
+"v",
+"engellemek",
+"La pluie nous empêche de sortir.",
+"avance"
+],
+[
+"l'emploi",
+"i",
+"iş / istihdam",
+"Elle cherche un emploi.",
+"avance"
+],
+[
+"emprunter / prêter",
+"v",
+"ödünç almak / ödünç vermek",
+"Je te prête mon livre.",
+"avance"
+],
+[
+"en",
+"b",
+"-de / -e (ülke, dil, ulaşım, ay)",
+"J'habite en France et je voyage en train.",
+"base"
+],
+[
+"en avance",
+"kalıp",
+"erken gelmiş",
+"Le train est en avance.",
+"base"
+],
+[
+"en bonne santé",
+"kalıp",
+"sağlıklı",
+"Il mange bien, il est en bonne santé.",
+"base"
+],
+[
+"en ce qui concerne",
+"kalıp",
+"-e gelince / ile ilgili olarak",
+"En ce qui concerne le prix, c'est négociable.",
+"avance"
+],
+[
+"en effet",
+"b",
+"gerçekten de / nitekim",
+"Il est malade ; en effet, il tousse beaucoup.",
+"avance"
+],
+[
+"en face de",
+"b",
+"karşısında",
+"La poste est en face de la banque.",
+"base"
+],
+[
+"en général",
+"z",
+"genel olarak",
+"En général, je me couche tôt.",
+"avance"
+],
+[
+"en même temps",
+"z",
+"aynı zamanda",
+"Il mange et lit en même temps.",
+"avance"
+],
+[
+"en outre / de plus",
+"b",
+"ayrıca / üstelik",
+"En outre, le projet coûte moins cher.",
+"avance"
+],
+[
+"en particulier",
+"z",
+"özellikle",
+"J'aime la musique, en particulier le jazz.",
+"avance"
+],
+[
+"en raison de",
+"b",
+"nedeniyle",
+"Le vol est annulé en raison du mauvais temps.",
+"avance"
+],
+[
+"en retard",
+"kalıp",
+"geç kalmış",
+"Je suis en retard.",
+"base"
+],
+[
+"en revanche",
+"b",
+"buna karşılık",
+"Il est lent, en revanche il est très précis.",
+"avance"
+],
+[
+"en tout cas / de toute façon",
+"z",
+"her halükârda",
+"De toute façon, je viendrai.",
+"avance"
+],
+[
+"enchanté(e)",
+"kalıp",
+"memnun oldum",
+"Enchanté, je m'appelle Ali.",
+"base"
+],
+[
+"encore",
+"z",
+"hâlâ / yine",
+"Tu veux encore du thé ?",
+"base"
+],
+[
+"s'endormir",
+"vp",
+"uykuya dalmak",
+"Je m'endors tard le soir.",
+"liste"
+],
+[
+"l'énergie",
+"i",
+"enerji",
+"L'énergie solaire est renouvelable.",
+"avance"
+],
+[
+"l'enfant",
+"i",
+"çocuk",
+"L'enfant joue dans le parc.",
+"liste"
+],
+[
+"enfin",
+"z",
+"nihayet / son olarak",
+"Enfin, c'est le week-end !",
+"base"
+],
+[
+"ennuyeux / ennuyeuse",
+"s",
+"sıkıcı",
+"Le film est ennuyeux.",
+"base"
+],
+[
+"énorme",
+"s",
+"devasa",
+"Il a un chien énorme.",
+"avance"
+],
+[
+"l'enseignant / l'enseignante",
+"i",
+"öğretmen",
+"L'enseignante explique la leçon.",
+"liste"
+],
+[
+"ensemble",
+"z",
+"birlikte",
+"Nous étudions ensemble.",
+"base"
+],
+[
+"ensoleillé(e)",
+"s",
+"güneşli",
+"Aujourd'hui, c'est une journée ensoleillée.",
+"base"
+],
+[
+"ensuite",
+"z",
+"sonra / ardından",
+"Ensuite, je vais à l'école.",
+"base"
+],
+[
+"entendre",
+"v",
+"duymak",
+"Je n'entends rien.",
+"base"
+],
+[
+"s'entendre avec",
+"vp",
+"geçinmek",
+"Je m'entends bien avec mes voisins.",
+"avance"
+],
+[
+"entier / entière",
+"s",
+"bütün / tam",
+"J'ai travaillé toute la journée entière.",
+"avance"
+],
+[
+"entre",
+"b",
+"arasında",
+"Le café est entre la banque et la poste.",
+"base"
+],
+[
+"l'entrée",
+"i",
+"giriş",
+"L'entrée du musée est gratuite.",
+"base"
+],
+[
+"l'entreprise",
+"i",
+"şirket",
+"Il travaille dans une grande entreprise.",
+"base"
+],
+[
+"entrer",
+"v",
+"girmek",
+"Entrez, s'il vous plaît.",
+"base"
+],
+[
+"environ",
+"z",
+"yaklaşık",
+"Le trajet dure environ une heure.",
+"avance"
+],
+[
+"l'environnement",
+"i",
+"çevre",
+"Nous devons protéger l'environnement.",
+"avance"
+],
+[
+"envisager",
+"v",
+"düşünmek / göz önünde bulundurmak",
+"J'envisage de partir à l'étranger.",
+"avance"
+],
+[
+"envoyer",
+"v",
+"göndermek",
+"J'envoie un message à ma sœur.",
+"base"
+],
+[
+"l'épaule",
+"i",
+"omuz",
+"J'ai mal à l'épaule.",
+"base"
+],
+[
+"l'épicerie",
+"i",
+"bakkal",
+"L'épicerie est au coin de la rue.",
+"base"
+],
+[
+"éprouver / ressentir",
+"v",
+"hissetmek",
+"Il ressent de la fierté.",
+"avance"
+],
+[
+"l'équipe",
+"i",
+"takım",
+"Notre équipe est très forte.",
+"base"
+],
+[
+"l'équitation",
+"i",
+"binicilik",
+"Je fais de l'équitation.",
+"liste"
+],
+[
+"l'escalade",
+"i",
+"tırmanış",
+"J'aime l'escalade en montagne.",
+"liste"
+],
+[
+"l'escalier",
+"i",
+"merdiven",
+"Je monte l'escalier.",
+"base"
+],
+[
+"l'escrime",
+"i",
+"eskrim",
+"Il pratique l'escrime.",
+"liste"
+],
+[
+"l'Espagne",
+"i",
+"İspanya",
+"Madrid est en Espagne.",
+"liste"
+],
+[
+"espagnol(e)",
+"s",
+"İspanyol",
+"Il parle espagnol.",
+"base"
+],
+[
+"essayer",
+"v",
+"denemek",
+"J'essaie cette veste.",
+"base"
+],
+[
+"essentiel(le)",
+"s",
+"temel / vazgeçilmez",
+"Le sommeil est essentiel.",
+"avance"
+],
+[
+"l'est",
+"i",
+"doğu",
+"Le soleil se lève à l'est.",
+"base"
+],
+[
+"est-ce que",
+"kalıp",
+"soru kalıbı",
+"Est-ce que tu viens ?",
+"base"
+],
+[
+"et",
+"b",
+"ve",
+"J'ai un frère et une sœur.",
+"liste"
+],
+[
+"l'étage",
+"i",
+"kat",
+"J'habite au deuxième étage.",
+"base"
+],
+[
+"les États-Unis",
+"i",
+"Amerika Birleşik Devletleri",
+"Il vit aux États-Unis.",
+"liste"
+],
+[
+"l'été",
+"i",
+"yaz",
+"En été, nous allons à la plage.",
+"base"
+],
+[
+"étonnant(e) / surprenant(e)",
+"s",
+"şaşırtıcı",
+"C'est une nouvelle étonnante.",
+"avance"
+],
+[
+"l'étranger",
+"i",
+"yabancı / yurt dışı",
+"Il habite à l'étranger.",
+"base"
+],
+[
+"étranger / étrangère",
+"s",
+"yabancı",
+"J'apprends une langue étrangère.",
+"avance"
+],
+[
+"être",
+"v",
+"olmak",
+"Je suis étudiant.",
+"liste"
+],
+[
+"être en train de",
+"kalıp",
+"-mekte olmak",
+"Je suis en train de lire.",
+"avance"
+],
+[
+"être passionné(e) par",
+"v",
+"-e tutkuyla bağlı olmak",
+"Je suis passionné par la musique.",
+"liste"
+],
+[
+"être sur le point de",
+"kalıp",
+"-mek üzere olmak",
+"Le film est sur le point de commencer.",
+"avance"
+],
+[
+"l'étudiant / l'étudiante",
+"i",
+"üniversite öğrencisi",
+"Je suis étudiante à Galatasaray.",
+"base"
+],
+[
+"étudier",
+"v",
+"çalışmak (ders) / okumak",
+"J'étudie le français.",
+"base"
+],
+[
+"l'euro",
+"i",
+"avro",
+"Ça coûte dix euros.",
+"base"
+],
+[
+"l'Europe",
+"i",
+"Avrupa",
+"La Turquie est en Europe et en Asie.",
+"base"
+],
+[
+"évident(e)",
+"s",
+"apaçık / aşikâr",
+"C'est évident !",
+"avance"
+],
+[
+"éviter",
+"v",
+"kaçınmak",
+"J'évite de manger trop de sucre.",
+"avance"
+],
+[
+"évoquer",
+"v",
+"anmak / değinmek",
+"Il évoque ses souvenirs d'enfance.",
+"avance"
+],
+[
+"l'examen",
+"i",
+"sınav",
+"J'ai un examen demain.",
+"base"
+],
+[
+"s'excuser",
+"vp",
+"özür dilemek",
+"Je m'excuse pour mon retard.",
+"avance"
+],
+[
+"excusez-moi / pardon",
+"kalıp",
+"affedersiniz / pardon",
+"Excusez-moi, où est la gare ?",
+"base"
+],
+[
+"l'exercice",
+"i",
+"alıştırma",
+"Cet exercice est difficile.",
+"base"
+],
+[
+"exiger",
+"v",
+"talep etmek / şart koşmak",
+"Le professeur exige du silence.",
+"avance"
+],
+[
+"l'expérience",
+"i",
+"deneyim / deney",
+"Elle a beaucoup d'expérience.",
+"avance"
+],
+[
+"expliquer",
+"v",
+"açıklamak",
+"Le professeur explique la leçon.",
+"base"
+],
+[
+"l'exposé",
+"i",
+"sunum / ödev sunumu",
+"Je prépare un exposé sur la Turquie.",
+"avance"
+],
+[
+"fâché(e)",
+"s",
+"kızgın / öfkeli",
+"Il est fâché avec son ami.",
+"liste"
+],
+[
+"se fâcher",
+"vp",
+"kızmak / küsmek",
+"Il se fâche pour un rien.",
+"avance"
+],
+[
+"facile",
+"s",
+"kolay",
+"Cet exercice est très facile.",
+"liste"
+],
+[
+"le facteur",
+"i",
+"postacı",
+"Le facteur apporte une lettre.",
+"liste"
+],
+[
+"la faculté",
+"i",
+"fakülte",
+"La faculté de droit est près d'ici.",
+"base"
+],
+[
+"faible",
+"s",
+"zayıf / güçsüz",
+"Il se sent faible aujourd'hui.",
+"liste"
+],
+[
+"faire",
+"v",
+"yapmak",
+"Je fais du sport.",
+"liste"
+],
+[
+"faire attention (à)",
+"kalıp",
+"dikkat etmek",
+"Fais attention à la marche !",
+"avance"
+],
+[
+"faire des courses",
+"v",
+"alışveriş yapmak",
+"Je fais des courses au supermarché.",
+"liste"
+],
+[
+"faire la connaissance de",
+"kalıp",
+"tanışmak",
+"J'ai fait la connaissance de ta sœur.",
+"avance"
+],
+[
+"faire la queue",
+"kalıp",
+"sıra beklemek",
+"Nous faisons la queue pour le cinéma.",
+"avance"
+],
+[
+"faire la vaisselle",
+"v",
+"bulaşık yıkamak",
+"Après le dîner, je fais la vaisselle.",
+"liste"
+],
+[
+"faire partie de",
+"kalıp",
+"-in bir parçası olmak",
+"Je fais partie d'un club de lecture.",
+"avance"
+],
+[
+"la famille",
+"i",
+"aile",
+"J'aime ma famille.",
+"liste"
+],
+[
+"la farine",
+"i",
+"un",
+"Il faut de la farine pour le gâteau.",
+"base"
+],
+[
+"fascinant(e)",
+"s",
+"büyüleyici",
+"L'histoire de Rome est fascinante.",
+"avance"
+],
+[
+"la fatigue",
+"i",
+"yorgunluk",
+"La fatigue se voit sur son visage.",
+"avance"
+],
+[
+"fatigué(e)",
+"s",
+"yorgun",
+"Je suis fatigué après le travail.",
+"liste"
+],
+[
+"faux / fausse",
+"s",
+"yanlış",
+"Ta réponse est fausse.",
+"liste"
+],
+[
+"féliciter",
+"v",
+"tebrik etmek",
+"Je te félicite pour ta réussite !",
+"avance"
+],
+[
+"la femme",
+"i",
+"kadın / eş",
+"La femme lit un livre.",
+"liste"
+],
+[
+"la fenêtre",
+"i",
+"pencere",
+"Ouvre la fenêtre, s'il te plaît.",
+"liste"
+],
+[
+"fermer",
+"v",
+"kapatmak",
+"Ferme la porte.",
+"liste"
+],
+[
+"la fête",
+"i",
+"parti / bayram",
+"Il y a une fête chez moi.",
+"base"
+],
+[
+"le feu rouge",
+"i",
+"trafik ışığı",
+"Arrêtez-vous au feu rouge.",
+"base"
+],
+[
+"la feuille",
+"i",
+"yaprak / sayfa",
+"Il y a une feuille sur la table.",
+"liste"
+],
+[
+"février",
+"i",
+"şubat",
+"Février est le mois le plus court.",
+"base"
+],
+[
+"la fièvre",
+"i",
+"ateş",
+"J'ai de la fièvre.",
+"base"
+],
+[
+"la fille",
+"i",
+"kız / kız çocuk",
+"La petite fille joue dans le jardin.",
+"liste"
+],
+[
+"le film",
+"i",
+"film",
+"Nous regardons un film.",
+"base"
+],
+[
+"le fils",
+"i",
+"oğul",
+"Leur fils a cinq ans.",
+"base"
+],
+[
+"finalement",
+"z",
+"sonunda / nihayetinde",
+"Finalement, nous sommes restés à la maison.",
+"avance"
+],
+[
+"finir",
+"v",
+"bitirmek",
+"Je finis mon travail.",
+"liste"
+],
+[
+"la Finlande",
+"i",
+"Finlandiya",
+"Helsinki est en Finlande.",
+"liste"
+],
+[
+"la fleur",
+"i",
+"çiçek",
+"J'offre des fleurs à ma mère.",
+"base"
+],
+[
+"le fleuriste",
+"i",
+"çiçekçi",
+"J'achète des roses chez le fleuriste.",
+"base"
+],
+[
+"le fleuve",
+"i",
+"büyük nehir",
+"Le fleuve traverse la ville.",
+"base"
+],
+[
+"le football",
+"i",
+"futbol",
+"Mon frère joue au football.",
+"base"
+],
+[
+"la forêt",
+"i",
+"orman",
+"Il y a beaucoup d'arbres dans la forêt.",
+"liste"
+],
+[
+"la formation",
+"i",
+"eğitim / yetiştirme",
+"Il suit une formation professionnelle.",
+"avance"
+],
+[
+"formidable",
+"s",
+"muhteşem / harika",
+"Nous avons passé un week-end formidable.",
+"avance"
+],
+[
+"fort(e)",
+"s",
+"güçlü / kuvvetli",
+"Il est fort en mathématiques.",
+"liste"
+],
+[
+"la fourchette",
+"i",
+"çatal",
+"Je mange avec une fourchette.",
+"liste"
+],
+[
+"frais / fraîche",
+"s",
+"taze / serin",
+"Le pain est frais.",
+"base"
+],
+[
+"la fraise",
+"i",
+"çilek",
+"J'aime manger des fraises.",
+"liste"
+],
+[
+"franc / franche",
+"s",
+"dürüst / açık sözlü",
+"C'est un ami franc.",
+"liste"
+],
+[
+"le français / l'anglais / le turc",
+"i",
+"Fransızca / İngilizce / Türkçe (dil)",
+"J'apprends le français.",
+"base"
+],
+[
+"français(e)",
+"s",
+"Fransız",
+"Le fromage français est célèbre.",
+"base"
+],
+[
+"la France",
+"i",
+"Fransa",
+"Paris est la capitale de la France.",
+"base"
+],
+[
+"fréquent(e) / rare",
+"s",
+"sık / nadir",
+"C'est un problème fréquent.",
+"avance"
+],
+[
+"le frère",
+"i",
+"erkek kardeş",
+"Mon frère étudie à l'université.",
+"liste"
+],
+[
+"le frigo",
+"i",
+"buzdolabı",
+"Il y a du lait dans le frigo.",
+"liste"
+],
+[
+"frisé(e) / bouclé(e)",
+"s",
+"kıvırcık",
+"Ma sœur a les cheveux bouclés.",
+"base"
+],
+[
+"frit(e)",
+"s",
+"kızartılmış",
+"Je mange des pommes de terre frites.",
+"liste"
+],
+[
+"froid(e)",
+"s",
+"soğuk",
+"L'eau est froide.",
+"liste"
+],
+[
+"le fromage",
+"i",
+"peynir",
+"Je mange du fromage avec du pain.",
+"base"
+],
+[
+"gagner",
+"v",
+"kazanmak",
+"Notre équipe gagne le match.",
+"base"
+],
+[
+"les gants",
+"i",
+"eldiven",
+"En hiver, je porte des gants.",
+"base"
+],
+[
+"le garage",
+"i",
+"garaj",
+"La voiture est dans le garage.",
+"liste"
+],
+[
+"le garçon",
+"i",
+"erkek çocuk",
+"Le garçon joue au football.",
+"liste"
+],
+[
+"la gare",
+"i",
+"gar / tren istasyonu",
+"Le train part de la gare.",
+"liste"
+],
+[
+"le gâteau",
+"i",
+"pasta / kek",
+"Ma mère fait un gâteau.",
+"base"
+],
+[
+"gêné(e)",
+"s",
+"mahcup / rahatsız",
+"Elle est gênée de parler en public.",
+"avance"
+],
+[
+"généreux / généreuse",
+"s",
+"cömert",
+"Mon oncle est très généreux.",
+"base"
+],
+[
+"génial(e)",
+"s",
+"harika",
+"C'est une idée géniale !",
+"avance"
+],
+[
+"le genou",
+"i",
+"diz",
+"Elle s'est blessée au genou.",
+"base"
+],
+[
+"les gens",
+"i",
+"insanlar",
+"Les gens sont gentils ici.",
+"base"
+],
+[
+"gentil / gentille",
+"s",
+"kibar / nazik",
+"Elle est très gentille avec tout le monde.",
+"liste"
+],
+[
+"la géographie",
+"i",
+"coğrafya",
+"Le cours de géographie est intéressant.",
+"base"
+],
+[
+"la glace",
+"i",
+"dondurma / buz",
+"Je mange une glace au chocolat.",
+"liste"
+],
+[
+"la gomme",
+"i",
+"silgi",
+"J'utilise une gomme pour effacer.",
+"liste"
+],
+[
+"goûter",
+"v",
+"tatmak",
+"Goûte cette soupe.",
+"base"
+],
+[
+"le gouvernement",
+"i",
+"hükûmet",
+"Le gouvernement annonce de nouvelles mesures.",
+"avance"
+],
+[
+"grâce à",
+"b",
+"sayesinde",
+"J'ai réussi grâce à mes amis.",
+"avance"
+],
+[
+"la grammaire",
+"i",
+"dilbilgisi",
+"La grammaire française est compliquée.",
+"base"
+],
+[
+"grand(e)",
+"s",
+"büyük / uzun",
+"Istanbul est une grande ville.",
+"liste"
+],
+[
+"la grand-mère",
+"i",
+"büyükanne / nine",
+"Ma grand-mère cuisine très bien.",
+"liste"
+],
+[
+"le grand-père",
+"i",
+"büyükbaba / dede",
+"Mon grand-père raconte des histoires.",
+"liste"
+],
+[
+"les grands-parents",
+"i",
+"büyükanne ve büyükbaba",
+"Mes grands-parents habitent au village.",
+"base"
+],
+[
+"la Grèce",
+"i",
+"Yunanistan",
+"Athènes est en Grèce.",
+"liste"
+],
+[
+"le grenier",
+"i",
+"tavan arası",
+"Il y a de vieux livres dans le grenier.",
+"liste"
+],
+[
+"grillé(e)",
+"s",
+"ızgara / kızarmış",
+"Je mange du poisson grillé.",
+"liste"
+],
+[
+"gris(e)",
+"s",
+"gri",
+"Le chat est gris.",
+"base"
+],
+[
+"gros(se)",
+"s",
+"şişman / büyük",
+"Le chat est gros.",
+"liste"
+],
+[
+"la guitare",
+"i",
+"gitar",
+"Je joue de la guitare.",
+"liste"
+],
+[
+"la gymnastique",
+"i",
+"jimnastik",
+"Je fais de la gymnastique.",
+"base"
+],
+[
+"s'habiller",
+"vp",
+"giyinmek",
+"Je m'habille le matin.",
+"liste"
+],
+[
+"habiter",
+"v",
+"yaşamak / ikamet etmek",
+"J'habite à Istanbul.",
+"liste"
+],
+[
+"habituel(le)",
+"s",
+"alışılmış",
+"Je prends mon café habituel.",
+"avance"
+],
+[
+"le handball",
+"i",
+"hentbol",
+"Elle joue au handball.",
+"base"
+],
+[
+"l'heure",
+"i",
+"saat",
+"Quelle heure est-il ?",
+"liste"
+],
+[
+"heureux / heureuse",
+"s",
+"mutlu",
+"Je suis très heureux aujourd'hui.",
+"liste"
+],
+[
+"hier",
+"z",
+"dün",
+"Hier, je suis allé au cinéma.",
+"liste"
+],
+[
+"l'histoire",
+"i",
+"tarih / hikâye",
+"J'aime l'histoire de France.",
+"base"
+],
+[
+"l'hiver",
+"i",
+"kış",
+"En hiver, il fait froid.",
+"base"
+],
+[
+"l'homme",
+"i",
+"adam / insan",
+"L'homme lit le journal.",
+"liste"
+],
+[
+"l'homme d'affaires / la femme d'affaires",
+"i",
+"iş insanı",
+"Son père est homme d'affaires.",
+"base"
+],
+[
+"honnête / sincère",
+"s",
+"dürüst / samimi",
+"C'est une personne honnête.",
+"avance"
+],
+[
+"l'hôpital",
+"i",
+"hastane",
+"Le médecin travaille à l'hôpital.",
+"liste"
+],
+[
+"l'hôtel",
+"i",
+"otel",
+"Nous séjournons dans un hôtel.",
+"liste"
+],
+[
+"l'huile",
+"i",
+"sıvı yağ",
+"J'ajoute un peu d'huile dans la salade.",
+"liste"
+],
+[
+"huit",
+"sy",
+"sekiz",
+"Je me lève à huit heures.",
+"base"
+],
+[
+"ici",
+"z",
+"burada",
+"Je suis ici depuis midi.",
+"base"
+],
+[
+"l'idée",
+"i",
+"fikir",
+"J'ai une bonne idée.",
+"avance"
+],
+[
+"l'identité",
+"i",
+"kimlik",
+"Chacun a sa propre identité.",
+"avance"
+],
+[
+"il / elle",
+"zm",
+"o (erkek / kadın)",
+"Il travaille, elle étudie.",
+"base"
+],
+[
+"il est vrai que",
+"kalıp",
+"doğrudur ki",
+"Il est vrai que c'est cher.",
+"avance"
+],
+[
+"il fait beau / mauvais",
+"kalıp",
+"hava güzel / kötü",
+"Il fait beau aujourd'hui.",
+"base"
+],
+[
+"il faut",
+"kalıp",
+"gerekir / lazım",
+"Il faut étudier pour réussir.",
+"base"
+],
+[
+"il me semble que",
+"kalıp",
+"bana öyle geliyor ki",
+"Il me semble que tu as raison.",
+"avance"
+],
+[
+"il neige",
+"kalıp",
+"kar yağıyor",
+"Il neige en montagne.",
+"base"
+],
+[
+"il paraît que",
+"kalıp",
+"söylenene göre",
+"Il paraît qu'il va neiger demain.",
+"avance"
+],
+[
+"il pleut",
+"kalıp",
+"yağmur yağıyor",
+"Il pleut, prends ton parapluie.",
+"base"
+],
+[
+"il s'agit de",
+"kalıp",
+"söz konusu olan ...",
+"Dans ce film, il s'agit d'une famille.",
+"avance"
+],
+[
+"il vaut mieux",
+"kalıp",
+"... daha iyi olur",
+"Il vaut mieux partir tôt.",
+"avance"
+],
+[
+"il y a",
+"kalıp",
+"var",
+"Il y a un chat dans le jardin.",
+"base"
+],
+[
+"il y a + süre",
+"kalıp",
+"... önce",
+"Il est arrivé il y a une heure.",
+"base"
+],
+[
+"l'île",
+"i",
+"ada",
+"Nous visitons une belle île.",
+"liste"
+],
+[
+"ils / elles",
+"zm",
+"onlar (erkek-karma / kadın)",
+"Elles sont étudiantes.",
+"base"
+],
+[
+"imaginer",
+"v",
+"hayal etmek / tahmin etmek",
+"Imagine un monde sans guerre.",
+"avance"
+],
+[
+"l'immeuble",
+"i",
+"apartman / bina",
+"Mon immeuble a six étages.",
+"base"
+],
+[
+"important(e)",
+"s",
+"önemli",
+"C'est un examen important.",
+"base"
+],
+[
+"l'impôt",
+"i",
+"vergi",
+"Il paie ses impôts.",
+"avance"
+],
+[
+"incroyable",
+"s",
+"inanılmaz",
+"Cette histoire est incroyable.",
+"avance"
+],
+[
+"l'Inde",
+"i",
+"Hindistan",
+"New Delhi est en Inde.",
+"liste"
+],
+[
+"indispensable",
+"s",
+"vazgeçilmez",
+"Le dictionnaire est indispensable.",
+"avance"
+],
+[
+"l'industrie",
+"i",
+"sanayi",
+"L'industrie automobile est importante.",
+"avance"
+],
+[
+"un infirmier / une infirmière",
+"i",
+"hemşire",
+"L'infirmière aide le médecin.",
+"liste"
+],
+[
+"l'information",
+"i",
+"bilgi / haber",
+"J'ai besoin d'une information.",
+"avance"
+],
+[
+"l'informatique",
+"i",
+"bilişim / bilgisayar bilimi",
+"J'étudie l'informatique.",
+"base"
+],
+[
+"un ingénieur / une ingénieure",
+"i",
+"mühendis",
+"Il est ingénieur en informatique.",
+"liste"
+],
+[
+"inquiet / inquiète",
+"s",
+"endişeli",
+"Ma mère est inquiète.",
+"base"
+],
+[
+"s'inquiéter",
+"vp",
+"endişelenmek",
+"Ne t'inquiète pas !",
+"avance"
+],
+[
+"l'inscription",
+"i",
+"kayıt",
+"L'inscription à l'université est obligatoire.",
+"avance"
+],
+[
+"s'inscrire",
+"vp",
+"kaydolmak",
+"Je m'inscris à un cours de dessin.",
+"avance"
+],
+[
+"intelligent(e)",
+"s",
+"zeki",
+"C'est une élève intelligente.",
+"liste"
+],
+[
+"interdire",
+"v",
+"yasaklamak",
+"On interdit de fumer ici.",
+"avance"
+],
+[
+"intéressant(e)",
+"s",
+"ilginç",
+"Ce livre est très intéressant.",
+"base"
+],
+[
+"s'intéresser à",
+"vp",
+"-e ilgi duymak",
+"Je m'intéresse à l'histoire.",
+"avance"
+],
+[
+"l'internet",
+"i",
+"internet",
+"Il n'y a pas d'internet ici.",
+"base"
+],
+[
+"inventer",
+"v",
+"icat etmek",
+"Il a inventé une machine.",
+"avance"
+],
+[
+"inviter",
+"v",
+"davet etmek",
+"J'invite mes amis à dîner.",
+"base"
+],
+[
+"l'Italie",
+"i",
+"İtalya",
+"Rome est la capitale de l'Italie.",
+"liste"
+],
+[
+"italien(ne)",
+"s",
+"İtalyan",
+"La cuisine italienne est délicieuse.",
+"base"
+],
+[
+"jaloux / jalouse",
+"s",
+"kıskanç",
+"Il n'est pas jaloux.",
+"liste"
+],
+[
+"jamais",
+"z",
+"asla / hiç",
+"Je ne mange jamais de fast-food.",
+"liste"
+],
+[
+"la jambe",
+"i",
+"bacak",
+"Il a mal à la jambe.",
+"base"
+],
+[
+"le jambon",
+"i",
+"jambon",
+"Je prends un sandwich au jambon.",
+"base"
+],
+[
+"janvier",
+"i",
+"ocak",
+"Il neige en janvier.",
+"base"
+],
+[
+"le Japon",
+"i",
+"Japonya",
+"Tokyo est au Japon.",
+"liste"
+],
+[
+"japonais(e)",
+"s",
+"Japon (sıfat)",
+"Il mange de la cuisine japonaise.",
+"base"
+],
+[
+"le jardin",
+"i",
+"bahçe",
+"Il y a des fleurs dans le jardin.",
+"liste"
+],
+[
+"jaune",
+"s",
+"sarı",
+"Le citron est jaune.",
+"base"
+],
+[
+"je",
+"zm",
+"ben",
+"Je suis étudiant.",
+"base"
+],
+[
+"je ne suis pas d'accord",
+"kalıp",
+"katılmıyorum",
+"Je ne suis pas d'accord avec cette idée.",
+"avance"
+],
+[
+"je pense que",
+"kalıp",
+"bence / sanırım",
+"Je pense que c'est une bonne idée.",
+"avance"
+],
+[
+"je suis d'accord",
+"kalıp",
+"katılıyorum",
+"Je suis d'accord avec toi.",
+"avance"
+],
+[
+"le jean",
+"i",
+"kot pantolon",
+"Il porte un jean bleu.",
+"base"
+],
+[
+"jeudi",
+"i",
+"perşembe",
+"Jeudi, nous avons un examen.",
+"base"
+],
+[
+"jeune",
+"s",
+"genç",
+"C'est un jeune homme.",
+"liste"
+],
+[
+"la jeunesse",
+"i",
+"gençlik",
+"La jeunesse est pleine d'espoir.",
+"avance"
+],
+[
+"les jeux vidéos",
+"i",
+"video oyunları",
+"Mon frère aime jouer aux jeux vidéos.",
+"liste"
+],
+[
+"le jogging",
+"i",
+"koşu / jogging",
+"Je fais du jogging le matin.",
+"liste"
+],
+[
+"la joie / la tristesse",
+"i",
+"sevinç / hüzün",
+"Elle pleure de joie.",
+"avance"
+],
+[
+"joli(e)",
+"s",
+"sevimli / hoş",
+"Cette robe est jolie.",
+"liste"
+],
+[
+"jouer",
+"v",
+"oynamak / çalmak",
+"Les enfants jouent dans le jardin.",
+"base"
+],
+[
+"le joueur / la joueuse",
+"i",
+"oyuncu",
+"C'est un bon joueur.",
+"base"
+],
+[
+"le jour",
+"i",
+"gün",
+"Il y a sept jours dans une semaine.",
+"liste"
+],
+[
+"le journal",
+"i",
+"gazete",
+"Mon père lit le journal.",
+"base"
+],
+[
+"un journaliste / une journaliste",
+"i",
+"gazeteci",
+"Le journaliste écrit un article.",
+"liste"
+],
+[
+"la journée",
+"i",
+"gün (süre olarak)",
+"Bonne journée !",
+"base"
+],
+[
+"le judo",
+"i",
+"judo",
+"Il fait du judo.",
+"liste"
+],
+[
+"un juge",
+"i",
+"hakim",
+"Le juge travaille au tribunal.",
+"liste"
+],
+[
+"juillet",
+"i",
+"temmuz",
+"Nous partons en vacances en juillet.",
+"base"
+],
+[
+"juin",
+"i",
+"haziran",
+"Les examens ont lieu en juin.",
+"base"
+],
+[
+"la jupe",
+"i",
+"etek",
+"Elle porte une jupe noire.",
+"base"
+],
+[
+"le jus",
+"i",
+"meyve suyu",
+"Je prends un jus de pomme.",
+"base"
+],
+[
+"jusqu'à",
+"b",
+"-e kadar",
+"Allez jusqu'au feu rouge.",
+"base"
+],
+[
+"jusqu'à ce que (+ subj.)",
+"b",
+"-ene kadar",
+"J'attends jusqu'à ce qu'il revienne.",
+"avance"
+],
+[
+"la justice",
+"i",
+"adalet",
+"Chacun a droit à la justice.",
+"avance"
+],
+[
+"le karaté",
+"i",
+"karate",
+"Mon ami fait du karaté.",
+"liste"
+],
+[
+"le kick-boxing",
+"i",
+"kick boks",
+"Elle fait du kick-boxing.",
+"liste"
+],
+[
+"un kilo de",
+"i",
+"bir kilo ...",
+"Je prends un kilo de tomates.",
+"base"
+],
+[
+"là / là-bas",
+"z",
+"orada / şurada",
+"Mon école est là-bas.",
+"base"
+],
+[
+"le lac",
+"i",
+"göl",
+"Nous nageons dans le lac.",
+"liste"
+],
+[
+"le lait",
+"i",
+"süt",
+"Je bois un verre de lait.",
+"liste"
+],
+[
+"la lampe",
+"i",
+"lamba",
+"Allume la lampe, s'il te plaît.",
+"liste"
+],
+[
+"la langue",
+"i",
+"dil / dil (organ)",
+"Je parle trois langues.",
+"base"
+],
+[
+"large / étroit(e)",
+"s",
+"geniş / dar",
+"La rue est étroite.",
+"avance"
+],
+[
+"le lave-vaisselle",
+"i",
+"bulaşık makinesi",
+"Je mets les assiettes dans le lave-vaisselle.",
+"base"
+],
+[
+"laver",
+"v",
+"yıkamak",
+"Je lave la voiture.",
+"base"
+],
+[
+"se laver",
+"vp",
+"yıkanmak",
+"Je me lave les mains.",
+"base"
+],
+[
+"le / la / les",
+"tan",
+"belirli tanımlık (the)",
+"Le livre est sur la table.",
+"base"
+],
+[
+"la leçon",
+"i",
+"ders konusu / ders",
+"La leçon est facile.",
+"base"
+],
+[
+"la lecture",
+"i",
+"okuma",
+"La lecture est mon passe-temps préféré.",
+"base"
+],
+[
+"léger / légère",
+"s",
+"hafif",
+"Ce sac est léger.",
+"liste"
+],
+[
+"le lendemain",
+"i",
+"ertesi gün",
+"Le lendemain, il est parti.",
+"base"
+],
+[
+"lent(e)",
+"s",
+"yavaş",
+"La tortue est lente.",
+"liste"
+],
+[
+"leur / leurs",
+"s",
+"onların",
+"Leurs enfants sont petits.",
+"base"
+],
+[
+"se lever",
+"vp",
+"kalkmak",
+"Je me lève à sept heures.",
+"base"
+],
+[
+"la liberté",
+"i",
+"özgürlük",
+"La liberté d'expression est un droit.",
+"avance"
+],
+[
+"la librairie",
+"i",
+"kitabevi",
+"J'achète un roman à la librairie.",
+"base"
+],
+[
+"libre",
+"s",
+"boş / özgür",
+"Tu es libre samedi ?",
+"base"
+],
+[
+"la limonade",
+"i",
+"limonata",
+"Je bois une limonade fraîche.",
+"liste"
+],
+[
+"lire",
+"v",
+"okumak",
+"Je lis un roman.",
+"base"
+],
+[
+"le lit",
+"i",
+"yatak",
+"Je dors dans mon lit.",
+"liste"
+],
+[
+"un litre de",
+"i",
+"bir litre ...",
+"J'achète un litre de lait.",
+"base"
+],
+[
+"la livraison",
+"i",
+"teslimat",
+"La livraison prend trois jours.",
+"avance"
+],
+[
+"le livre",
+"i",
+"kitap",
+"Je lis un livre intéressant.",
+"liste"
+],
+[
+"la loi",
+"i",
+"yasa",
+"Nul n'est au-dessus de la loi.",
+"avance"
+],
+[
+"loin de",
+"b",
+"-den uzak",
+"Ma maison est loin de l'université.",
+"liste"
+],
+[
+"le loisir",
+"i",
+"boş zaman etkinliği / hobi",
+"Mes loisirs sont la lecture et le sport.",
+"base"
+],
+[
+"long / longue",
+"s",
+"uzun",
+"Elle a les cheveux longs.",
+"base"
+],
+[
+"longtemps",
+"z",
+"uzun süre",
+"J'attends depuis longtemps.",
+"base"
+],
+[
+"lorsque",
+"b",
+"-dığında",
+"Lorsque je suis arrivé, il dormait.",
+"avance"
+],
+[
+"lourd(e)",
+"s",
+"ağır",
+"Cette valise est lourde.",
+"liste"
+],
+[
+"le loyer",
+"i",
+"kira",
+"Le loyer est très cher.",
+"base"
+],
+[
+"lundi",
+"i",
+"pazartesi",
+"Lundi, j'ai cours de français.",
+"base"
+],
+[
+"les lunettes",
+"i",
+"gözlük",
+"Il porte des lunettes.",
+"base"
+],
+[
+"la lutte",
+"i",
+"güreş",
+"Il pratique la lutte.",
+"liste"
+],
+[
+"le lycée",
+"i",
+"lise",
+"Ma sœur est au lycée.",
+"base"
+],
+[
+"la machine à laver",
+"i",
+"çamaşır makinesi",
+"La machine à laver est en panne.",
+"base"
+],
+[
+"le maçon",
+"i",
+"duvar ustası",
+"Le maçon construit une maison.",
+"base"
+],
+[
+"le magasin",
+"i",
+"dükkân / mağaza",
+"Le magasin ferme à sept heures.",
+"base"
+],
+[
+"magnifique",
+"s",
+"muhteşem",
+"La vue est magnifique.",
+"avance"
+],
+[
+"mai",
+"i",
+"mayıs",
+"Le 19 mai est un jour férié en Turquie.",
+"base"
+],
+[
+"maigre",
+"s",
+"zayıf",
+"Il est grand et maigre.",
+"liste"
+],
+[
+"la main",
+"i",
+"el",
+"Je me lave les mains.",
+"base"
+],
+[
+"maintenant",
+"z",
+"şimdi",
+"Maintenant, je dois étudier.",
+"liste"
+],
+[
+"la mairie",
+"i",
+"belediye",
+"La mairie est sur la place.",
+"base"
+],
+[
+"mais",
+"b",
+"ama / fakat",
+"Je veux venir, mais je suis fatigué.",
+"liste"
+],
+[
+"la maison",
+"i",
+"ev",
+"Ma maison est petite.",
+"base"
+],
+[
+"malade",
+"s",
+"hasta",
+"Il est malade, il reste au lit.",
+"liste"
+],
+[
+"la maladie",
+"i",
+"hastalık",
+"La grippe est une maladie.",
+"base"
+],
+[
+"malgré",
+"b",
+"-e rağmen",
+"Nous sortons malgré la pluie.",
+"avance"
+],
+[
+"manger",
+"v",
+"yemek yemek",
+"Je mange une pomme.",
+"liste"
+],
+[
+"manquer",
+"v",
+"kaçırmak / özlemek / eksik olmak",
+"Tu me manques.",
+"avance"
+],
+[
+"le manteau",
+"i",
+"palto / mont",
+"Il fait froid, prends ton manteau.",
+"base"
+],
+[
+"se maquiller",
+"vp",
+"makyaj yapmak",
+"Elle se maquille avant de sortir.",
+"liste"
+],
+[
+"la marche",
+"i",
+"yürüyüş",
+"Je fais de la marche tous les jours.",
+"liste"
+],
+[
+"le marché",
+"i",
+"pazar / market",
+"J'achète des fruits au marché.",
+"liste"
+],
+[
+"marcher",
+"v",
+"yürümek / çalışmak (cihaz)",
+"Je marche dix minutes pour aller à l'école.",
+"base"
+],
+[
+"mardi",
+"i",
+"salı",
+"Mardi, je vais à la bibliothèque.",
+"base"
+],
+[
+"le mari",
+"i",
+"koca / eş",
+"Le mari travaille dans un bureau.",
+"liste"
+],
+[
+"marié(e)",
+"s",
+"evli",
+"Ma sœur est mariée.",
+"base"
+],
+[
+"se marier",
+"vp",
+"evlenmek",
+"Ils se sont mariés l'année dernière.",
+"liste"
+],
+[
+"la marmite",
+"i",
+"büyük tencere / kazan",
+"La soupe bout dans la marmite.",
+"liste"
+],
+[
+"le Maroc",
+"i",
+"Fas",
+"Rabat est la capitale du Maroc.",
+"liste"
+],
+[
+"marron",
+"s",
+"kahverengi",
+"Il a les yeux marron.",
+"base"
+],
+[
+"mars",
+"i",
+"mart",
+"Le printemps commence en mars.",
+"base"
+],
+[
+"le match",
+"i",
+"maç",
+"Le match commence à vingt heures.",
+"base"
+],
+[
+"les mathématiques / les maths",
+"i",
+"matematik",
+"J'aime les maths.",
+"base"
+],
+[
+"le matin",
+"i",
+"sabah",
+"Je bois du café le matin.",
+"liste"
+],
+[
+"la matinée",
+"i",
+"sabah (süre)",
+"Je travaille dans la matinée.",
+"base"
+],
+[
+"mauvais(e)",
+"s",
+"kötü",
+"C'est un mauvais film.",
+"liste"
+],
+[
+"le mécanicien / la mécanicienne",
+"i",
+"tamirci / mekaniker",
+"Le mécanicien répare la voiture.",
+"liste"
+],
+[
+"méchant(e)",
+"s",
+"kötü kalpli / huysuz",
+"Ce chien n'est pas méchant.",
+"liste"
+],
+[
+"mécontent(e)",
+"s",
+"memnun olmayan",
+"Le client est mécontent.",
+"avance"
+],
+[
+"le médecin",
+"i",
+"doktor",
+"Le médecin examine le patient.",
+"liste"
+],
+[
+"les médias",
+"i",
+"medya",
+"Les médias influencent l'opinion.",
+"avance"
+],
+[
+"le médicament",
+"i",
+"ilaç",
+"Je prends un médicament.",
+"base"
+],
+[
+"même",
+"s",
+"aynı",
+"Nous avons le même professeur.",
+"base"
+],
+[
+"le mémoire",
+"i",
+"tez / bitirme çalışması",
+"Elle écrit son mémoire de master.",
+"avance"
+],
+[
+"la mémoire / le souvenir",
+"i",
+"hafıza / anı",
+"J'ai de beaux souvenirs d'enfance.",
+"avance"
+],
+[
+"la menthe",
+"i",
+"nane",
+"J'aime le thé à la menthe.",
+"liste"
+],
+[
+"le menu",
+"i",
+"menü",
+"Je prends le menu du jour.",
+"base"
+],
+[
+"la mer",
+"i",
+"deniz",
+"Nous nageons dans la mer.",
+"base"
+],
+[
+"merci (beaucoup)",
+"kalıp",
+"teşekkürler (çok)",
+"Merci beaucoup pour ton aide.",
+"base"
+],
+[
+"mercredi",
+"i",
+"çarşamba",
+"Mercredi, je suis libre.",
+"base"
+],
+[
+"la mère",
+"i",
+"anne",
+"Ma mère travaille à la maison.",
+"liste"
+],
+[
+"le message",
+"i",
+"mesaj",
+"J'écris un message à mon amie.",
+"base"
+],
+[
+"le métier / la profession",
+"i",
+"meslek",
+"Quel est ton métier ?",
+"base"
+],
+[
+"le métier d'avenir",
+"kalıp",
+"geleceğin mesleği",
+"L'informatique est un métier d'avenir.",
+"avance"
+],
+[
+"le métro",
+"i",
+"metro",
+"Je vais à l'université en métro.",
+"base"
+],
+[
+"mettre",
+"v",
+"koymak / giymek",
+"Je mets mon manteau.",
+"base"
+],
+[
+"mettre la table",
+"kalıp",
+"sofrayı kurmak",
+"Je mets la table pour le dîner.",
+"avance"
+],
+[
+"le meuble",
+"i",
+"mobilya",
+"Nous achetons de nouveaux meubles.",
+"base"
+],
+[
+"le Mexique",
+"i",
+"Meksika",
+"Mexico est la capitale du Mexique.",
+"liste"
+],
+[
+"midi",
+"i",
+"öğle (12:00)",
+"Je déjeune à midi.",
+"base"
+],
+[
+"le miel",
+"i",
+"bal",
+"Je mets du miel dans le thé.",
+"base"
+],
+[
+"mieux",
+"z",
+"daha iyi",
+"Je me sens mieux aujourd'hui.",
+"base"
+],
+[
+"mille",
+"sy",
+"bin",
+"Ce téléphone coûte mille euros.",
+"base"
+],
+[
+"un million",
+"sy",
+"bir milyon",
+"Istanbul a plus de quinze millions d'habitants.",
+"base"
+],
+[
+"mince",
+"s",
+"ince / zayıf",
+"Elle est mince et élégante.",
+"liste"
+],
+[
+"minuit",
+"i",
+"gece yarısı",
+"Je me couche avant minuit.",
+"base"
+],
+[
+"la minute",
+"i",
+"dakika",
+"Attends cinq minutes.",
+"base"
+],
+[
+"le miroir",
+"i",
+"ayna",
+"Je me regarde dans le miroir.",
+"liste"
+],
+[
+"moderne",
+"s",
+"modern",
+"Ma chambre est très moderne.",
+"avance"
+],
+[
+"modeste",
+"s",
+"alçakgönüllü",
+"Malgré son succès, il reste modeste.",
+"avance"
+],
+[
+"moi / toi / lui / eux",
+"zm",
+"vurgu zamirleri (ben, sen, o, onlar)",
+"Moi, j'aime le thé ; et toi ?",
+"base"
+],
+[
+"le mois",
+"i",
+"ay",
+"Il y a douze mois dans une année.",
+"liste"
+],
+[
+"mon / ma / mes",
+"s",
+"benim",
+"Ma sœur s'appelle Elif.",
+"base"
+],
+[
+"le monde",
+"i",
+"dünya",
+"Il y a beaucoup de gens dans le monde.",
+"liste"
+],
+[
+"mondial(e)",
+"s",
+"dünya çapında",
+"C'est un problème mondial.",
+"avance"
+],
+[
+"la mondialisation",
+"i",
+"küreselleşme",
+"La mondialisation change le commerce.",
+"avance"
+],
+[
+"la montagne",
+"i",
+"dağ",
+"Nous faisons du ski à la montagne.",
+"liste"
+],
+[
+"monter",
+"v",
+"çıkmak / binmek",
+"Je monte dans le bus.",
+"base"
+],
+[
+"la mosquée",
+"i",
+"cami",
+"La mosquée est très ancienne.",
+"base"
+],
+[
+"le mot",
+"i",
+"kelime",
+"Je ne connais pas ce mot.",
+"base"
+],
+[
+"le mot de passe",
+"i",
+"şifre",
+"J'ai oublié mon mot de passe.",
+"base"
+],
+[
+"la moto",
+"i",
+"motosiklet",
+"Il a une grosse moto.",
+"base"
+],
+[
+"mourir",
+"v",
+"ölmek",
+"Les fleurs meurent en hiver.",
+"base"
+],
+[
+"la moustache",
+"i",
+"bıyık",
+"Il porte une moustache.",
+"liste"
+],
+[
+"le Mozambique",
+"i",
+"Mozambik",
+"Maputo est la capitale du Mozambique.",
+"liste"
+],
+[
+"le mur",
+"i",
+"duvar",
+"Il y a un tableau sur le mur.",
+"base"
+],
+[
+"musclé / musclée",
+"s",
+"kaslı",
+"Il fait du sport, il est musclé.",
+"liste"
+],
+[
+"le musée",
+"i",
+"müze",
+"Nous visitons un musée d'art.",
+"liste"
+],
+[
+"le musicien / la musicienne",
+"i",
+"müzisyen",
+"Le musicien joue du piano.",
+"liste"
+],
+[
+"la musique",
+"i",
+"müzik",
+"J'écoute de la musique.",
+"base"
+],
+[
+"nager",
+"v",
+"yüzmek",
+"Je nage à la piscine.",
+"base"
+],
+[
+"naître",
+"v",
+"doğmak",
+"Je suis né en 2007.",
+"base"
+],
+[
+"la natation",
+"i",
+"yüzme",
+"Je fais de la natation en été.",
+"liste"
+],
+[
+"national(e) / international(e)",
+"s",
+"ulusal / uluslararası",
+"C'est un festival international.",
+"avance"
+],
+[
+"la nationalité",
+"i",
+"uyruk",
+"Ma nationalité est turque.",
+"base"
+],
+[
+"ne ... pas",
+"b",
+"olumsuzluk eki (değil / -ma/-me)",
+"Je ne mange pas de viande.",
+"liste"
+],
+[
+"ne ... personne",
+"kalıp",
+"kimse ... değil",
+"Je ne connais personne ici.",
+"base"
+],
+[
+"ne ... plus",
+"kalıp",
+"artık ... değil",
+"Je ne fume plus.",
+"base"
+],
+[
+"ne ... rien",
+"kalıp",
+"hiçbir şey ... değil",
+"Je ne comprends rien.",
+"base"
+],
+[
+"néanmoins",
+"b",
+"bununla birlikte",
+"Le projet est difficile ; néanmoins, nous allons essayer.",
+"avance"
+],
+[
+"nécessaire",
+"s",
+"gerekli",
+"C'est nécessaire de réserver.",
+"avance"
+],
+[
+"la neige",
+"i",
+"kar",
+"Les enfants jouent dans la neige.",
+"base"
+],
+[
+"nettoyer",
+"v",
+"temizlemek",
+"Je nettoie ma chambre.",
+"base"
+],
+[
+"neuf",
+"sy",
+"dokuz",
+"Il a neuf ans.",
+"base"
+],
+[
+"neuf / neuve",
+"s",
+"yepyeni",
+"J'ai un vélo neuf.",
+"base"
+],
+[
+"le neveu",
+"i",
+"erkek yeğen",
+"Mon neveu a dix ans.",
+"liste"
+],
+[
+"le nez",
+"i",
+"burun",
+"Il a un grand nez. / Elle a un petit nez.",
+"liste"
+],
+[
+"la nièce",
+"i",
+"kız yeğen",
+"Ma nièce va à l'école.",
+"liste"
+],
+[
+"noir(e)",
+"s",
+"siyah",
+"Je porte un manteau noir.",
+"base"
+],
+[
+"la noisette",
+"i",
+"fındık",
+"J'aime manger des noisettes.",
+"liste"
+],
+[
+"la noix",
+"i",
+"ceviz",
+"Le gâteau aux noix est délicieux.",
+"liste"
+],
+[
+"le nom",
+"i",
+"isim / soyadı",
+"Quel est votre nom de famille ?",
+"base"
+],
+[
+"le nord",
+"i",
+"kuzey",
+"La Norvège est au nord de l'Europe.",
+"base"
+],
+[
+"la Norvège",
+"i",
+"Norveç",
+"Oslo est la capitale de la Norvège.",
+"liste"
+],
+[
+"notamment",
+"z",
+"başta / özellikle",
+"Il parle plusieurs langues, notamment l'arabe.",
+"avance"
+],
+[
+"la note",
+"i",
+"not",
+"J'ai une bonne note en français.",
+"base"
+],
+[
+"notre / nos",
+"s",
+"bizim",
+"Notre professeur est gentil.",
+"base"
+],
+[
+"nous",
+"zm",
+"biz",
+"Nous habitons à Istanbul.",
+"base"
+],
+[
+"nouveau / nouvelle",
+"s",
+"yeni",
+"C'est une nouvelle voiture.",
+"liste"
+],
+[
+"novembre",
+"i",
+"kasım",
+"Il fait froid en novembre.",
+"base"
+],
+[
+"le nuage",
+"i",
+"bulut",
+"Il y a des nuages dans le ciel.",
+"base"
+],
+[
+"nuageux / nuageuse",
+"s",
+"bulutlu",
+"Le temps est nuageux.",
+"base"
+],
+[
+"la nuit",
+"i",
+"gece",
+"Je dors la nuit.",
+"liste"
+],
+[
+"obtenir",
+"v",
+"elde etmek",
+"Elle a obtenu son diplôme.",
+"avance"
+],
+[
+"occupé(e)",
+"s",
+"meşgul",
+"Je suis occupé aujourd'hui.",
+"base"
+],
+[
+"s'occuper de",
+"vp",
+"-le ilgilenmek",
+"Je m'occupe de mon petit frère.",
+"avance"
+],
+[
+"octobre",
+"i",
+"ekim",
+"En octobre, les feuilles tombent.",
+"base"
+],
+[
+"l'œil / les yeux",
+"i",
+"göz / gözler",
+"Il a les yeux bleus.",
+"base"
+],
+[
+"l'œuf",
+"i",
+"yumurta",
+"Je mange un œuf au petit-déjeuner.",
+"liste"
+],
+[
+"l'œuf poché",
+"i",
+"poşe yumurta",
+"Je préfère l'œuf poché.",
+"liste"
+],
+[
+"offrir",
+"v",
+"hediye etmek",
+"J'offre des fleurs à ma mère.",
+"base"
+],
+[
+"l'oignon",
+"i",
+"soğan",
+"Je coupe un oignon.",
+"liste"
+],
+[
+"l'oiseau",
+"i",
+"kuş",
+"Un oiseau chante dans l'arbre.",
+"base"
+],
+[
+"on",
+"zm",
+"biz / insanlar (konuşma dilinde)",
+"On va au cinéma ce soir ?",
+"base"
+],
+[
+"l'oncle",
+"i",
+"amca / dayı",
+"Mon oncle habite à İzmir.",
+"liste"
+],
+[
+"onze",
+"sy",
+"on bir",
+"Le match commence à onze heures.",
+"base"
+],
+[
+"l'opinion",
+"i",
+"görüş",
+"Chacun a son opinion.",
+"avance"
+],
+[
+"optimiste / pessimiste",
+"s",
+"iyimser / kötümser",
+"Je suis plutôt optimiste.",
+"avance"
+],
+[
+"l'orage",
+"i",
+"fırtına / gök gürültülü sağanak",
+"Il y a un orage ce soir.",
+"base"
+],
+[
+"l'orange",
+"i",
+"portakal",
+"Je bois un jus d'orange.",
+"base"
+],
+[
+"orange",
+"s",
+"turuncu",
+"J'aime la couleur orange.",
+"base"
+],
+[
+"l'ordinateur",
+"i",
+"bilgisayar",
+"J'utilise mon ordinateur pour étudier.",
+"liste"
+],
+[
+"l'ordonnance",
+"i",
+"reçete",
+"Le médecin écrit une ordonnance.",
+"base"
+],
+[
+"l'oreille",
+"i",
+"kulak",
+"J'ai mal à l'oreille.",
+"base"
+],
+[
+"ou",
+"b",
+"veya / ya da",
+"Tu veux du thé ou du café ?",
+"liste"
+],
+[
+"où",
+"z",
+"nerede / nereye",
+"Où habites-tu ?",
+"base"
+],
+[
+"oublier",
+"v",
+"unutmak",
+"J'oublie toujours mes clés.",
+"base"
+],
+[
+"l'ouest",
+"i",
+"batı",
+"Istanbul est dans l'ouest du pays.",
+"base"
+],
+[
+"oui / non",
+"z",
+"evet / hayır",
+"Oui, je veux bien. — Non, merci.",
+"base"
+],
+[
+"ouvert(e)",
+"s",
+"açık",
+"Le magasin est ouvert.",
+"liste"
+],
+[
+"ouvrir",
+"v",
+"açmak",
+"Ouvre la porte.",
+"liste"
+],
+[
+"la page",
+"i",
+"sayfa",
+"Ouvrez votre livre à la page dix.",
+"base"
+],
+[
+"le pain",
+"i",
+"ekmek",
+"J'achète du pain frais.",
+"liste"
+],
+[
+"la paix / la guerre",
+"i",
+"barış / savaş",
+"Tout le monde veut la paix.",
+"avance"
+],
+[
+"le pantalon",
+"i",
+"pantolon",
+"Je porte un pantalon noir.",
+"liste"
+],
+[
+"la papeterie",
+"i",
+"kırtasiye",
+"J'achète des cahiers à la papeterie.",
+"base"
+],
+[
+"un paquet de",
+"i",
+"bir paket ...",
+"J'achète un paquet de biscuits.",
+"liste"
+],
+[
+"par",
+"b",
+"tarafından / ile (aracılığıyla)",
+"Je voyage par train.",
+"base"
+],
+[
+"par conséquent",
+"b",
+"bu nedenle / sonuç olarak",
+"Il pleut ; par conséquent, le match est annulé.",
+"avance"
+],
+[
+"par contre",
+"b",
+"ama öte yandan (konuşma dili)",
+"Le film est long, par contre il est excellent.",
+"avance"
+],
+[
+"par exemple",
+"kalıp",
+"örneğin",
+"J'aime les sports, par exemple le tennis.",
+"avance"
+],
+[
+"par rapport à",
+"b",
+"-e kıyasla / -e göre",
+"Par rapport à l'an dernier, c'est mieux.",
+"avance"
+],
+[
+"le parapluie",
+"i",
+"şemsiye",
+"Je prends mon parapluie.",
+"base"
+],
+[
+"le parc",
+"i",
+"park",
+"Les enfants jouent dans le parc.",
+"liste"
+],
+[
+"parce que",
+"b",
+"çünkü",
+"Je reste à la maison parce que je suis malade.",
+"base"
+],
+[
+"les parents",
+"i",
+"ebeveynler / anne-baba",
+"Mes parents habitent à İzmir.",
+"liste"
+],
+[
+"paresseux / paresseuse",
+"s",
+"tembel",
+"Il n'est pas paresseux, il travaille bien.",
+"liste"
+],
+[
+"parfois",
+"z",
+"bazen",
+"Parfois, je regarde la télé le soir.",
+"liste"
+],
+[
+"parler",
+"v",
+"konuşmak",
+"Je parle français.",
+"liste"
+],
+[
+"une part de",
+"i",
+"bir dilim / pay",
+"Je veux une part de gâteau.",
+"liste"
+],
+[
+"partager",
+"v",
+"paylaşmak",
+"Nous partageons un appartement.",
+"avance"
+],
+[
+"participer à",
+"v",
+"-e katılmak",
+"Je participe à un concours.",
+"avance"
+],
+[
+"partir",
+"v",
+"ayrılmak / yola çıkmak",
+"Je pars à huit heures.",
+"base"
+],
+[
+"partout",
+"z",
+"her yerde",
+"Il y a des fleurs partout.",
+"base"
+],
+[
+"pas encore",
+"z",
+"henüz değil",
+"Je n'ai pas encore mangé.",
+"base"
+],
+[
+"le passé",
+"i",
+"geçmiş",
+"Il parle de son passé.",
+"avance"
+],
+[
+"le passeport",
+"i",
+"pasaport",
+"N'oublie pas ton passeport.",
+"base"
+],
+[
+"se passer",
+"vp",
+"olmak / geçmek (olay)",
+"Qu'est-ce qui se passe ?",
+"avance"
+],
+[
+"passer devant",
+"v",
+"önünden geçmek",
+"Passez devant la banque.",
+"liste"
+],
+[
+"passionnant(e)",
+"s",
+"heyecan verici",
+"C'est un livre passionnant.",
+"avance"
+],
+[
+"les pâtes",
+"i",
+"makarna",
+"J'aime manger des pâtes.",
+"liste"
+],
+[
+"patient(e) / impatient(e)",
+"s",
+"sabırlı / sabırsız",
+"Sois patient !",
+"avance"
+],
+[
+"le patinage",
+"i",
+"buz pateni",
+"Nous faisons du patinage en hiver.",
+"base"
+],
+[
+"la pâtisserie",
+"i",
+"pastane",
+"La pâtisserie vend de bons gâteaux.",
+"base"
+],
+[
+"le pâtissier / la pâtissière",
+"i",
+"pastacı",
+"Le pâtissier fait de bons gâteaux.",
+"liste"
+],
+[
+"le patrimoine",
+"i",
+"miras / kültürel miras",
+"Ce monument fait partie du patrimoine mondial.",
+"avance"
+],
+[
+"le patron / la patronne",
+"i",
+"patron",
+"La patronne est très exigeante.",
+"base"
+],
+[
+"payer",
+"v",
+"ödemek",
+"Je paie par carte.",
+"base"
+],
+[
+"le pays",
+"i",
+"ülke",
+"La France est un beau pays.",
+"liste"
+],
+[
+"les Pays-Bas",
+"i",
+"Hollanda",
+"Amsterdam est aux Pays-Bas.",
+"base"
+],
+[
+"la peau",
+"i",
+"cilt / deri",
+"Elle a la peau claire.",
+"base"
+],
+[
+"la pêche",
+"i",
+"balık avı / şeftali",
+"Mon grand-père aime la pêche.",
+"base"
+],
+[
+"le peintre",
+"i",
+"ressam / boyacı",
+"Le peintre travaille dans son atelier.",
+"base"
+],
+[
+"la peinture",
+"i",
+"resim / boya",
+"J'aime la peinture et l'art.",
+"liste"
+],
+[
+"pendant",
+"b",
+"boyunca / süresince",
+"Je travaille pendant les vacances.",
+"base"
+],
+[
+"penser",
+"v",
+"düşünmek",
+"Je pense à mes vacances.",
+"base"
+],
+[
+"perdre",
+"v",
+"kaybetmek",
+"J'ai perdu mon stylo.",
+"base"
+],
+[
+"le père",
+"i",
+"baba",
+"Mon père travaille dans une entreprise.",
+"liste"
+],
+[
+"permettre",
+"v",
+"izin vermek / olanak tanımak",
+"Cela me permet de gagner du temps.",
+"avance"
+],
+[
+"le Pérou",
+"i",
+"Peru",
+"Lima est la capitale du Pérou.",
+"liste"
+],
+[
+"le persil",
+"i",
+"maydanoz",
+"J'ajoute du persil dans la soupe.",
+"liste"
+],
+[
+"la personne",
+"i",
+"kişi",
+"Il y a dix personnes dans la salle.",
+"base"
+],
+[
+"petit(e)",
+"s",
+"küçük / kısa",
+"C'est un petit chat.",
+"liste"
+],
+[
+"le petit-déjeuner",
+"i",
+"kahvaltı",
+"Je prends mon petit-déjeuner à huit heures.",
+"liste"
+],
+[
+"le petit-fils / la petite-fille",
+"i",
+"erkek torun / kız torun",
+"Ma grand-mère adore sa petite-fille.",
+"base"
+],
+[
+"peu",
+"z",
+"az",
+"Je dors peu.",
+"base"
+],
+[
+"peu à peu",
+"z",
+"yavaş yavaş",
+"Peu à peu, je comprends le français.",
+"avance"
+],
+[
+"un peu de",
+"kalıp",
+"biraz ...",
+"Je veux un peu de sucre.",
+"base"
+],
+[
+"peut-être",
+"z",
+"belki",
+"Peut-être demain.",
+"base"
+],
+[
+"la pharmacie",
+"i",
+"eczane",
+"J'achète des médicaments à la pharmacie.",
+"liste"
+],
+[
+"un pharmacien / une pharmacienne",
+"i",
+"eczacı",
+"Le pharmacien me donne des conseils.",
+"liste"
+],
+[
+"le photographe",
+"i",
+"fotoğrafçı",
+"Le photographe prend de belles photos.",
+"liste"
+],
+[
+"la photographie / photo",
+"i",
+"fotoğraf",
+"J'aime la photographie.",
+"liste"
+],
+[
+"la phrase",
+"i",
+"cümle",
+"Écris une phrase.",
+"base"
+],
+[
+"la physique",
+"i",
+"fizik",
+"La physique est difficile.",
+"base"
+],
+[
+"le piano",
+"i",
+"piyano",
+"Elle joue du piano.",
+"liste"
+],
+[
+"le pied",
+"i",
+"ayak",
+"J'y vais à pied.",
+"base"
+],
+[
+"le pilote",
+"i",
+"pilot",
+"Le pilote conduit l'avion.",
+"liste"
+],
+[
+"le ping-pong",
+"i",
+"masa tenisi",
+"Nous jouons au ping-pong.",
+"liste"
+],
+[
+"la piscine",
+"i",
+"yüzme havuzu",
+"Nous nageons à la piscine.",
+"liste"
+],
+[
+"la pistache",
+"i",
+"antep fıstığı",
+"J'aime la glace à la pistache.",
+"liste"
+],
+[
+"la place",
+"i",
+"meydan / yer",
+"Il y a une belle place en ville.",
+"liste"
+],
+[
+"la plage",
+"i",
+"plaj / sahil",
+"Nous allons à la plage en été.",
+"liste"
+],
+[
+"se plaindre",
+"vp",
+"şikâyet etmek",
+"Il se plaint toujours du temps.",
+"avance"
+],
+[
+"le plan",
+"i",
+"şehir planı / harita",
+"J'ai un plan de la ville.",
+"base"
+],
+[
+"la planche à découper",
+"i",
+"kesme tahtası",
+"Je coupe les légumes sur la planche à découper.",
+"liste"
+],
+[
+"plein(e) / vide",
+"s",
+"dolu / boş",
+"Le frigo est vide.",
+"base"
+],
+[
+"pleurer",
+"v",
+"ağlamak",
+"Le bébé pleure.",
+"base"
+],
+[
+"le plombier",
+"i",
+"tesisatçı",
+"Le plombier répare le robinet.",
+"base"
+],
+[
+"la pluie",
+"i",
+"yağmur",
+"La pluie tombe depuis ce matin.",
+"base"
+],
+[
+"plus / moins",
+"z",
+"daha fazla / daha az",
+"J'ai moins de temps que toi.",
+"base"
+],
+[
+"plus tard",
+"z",
+"daha sonra",
+"Je ferai mes devoirs plus tard.",
+"liste"
+],
+[
+"plusieurs",
+"s",
+"birkaç / çeşitli",
+"J'ai plusieurs amis français.",
+"base"
+],
+[
+"la poêle",
+"i",
+"tava",
+"Je cuis les œufs dans la poêle.",
+"liste"
+],
+[
+"le point de vue",
+"i",
+"bakış açısı",
+"De mon point de vue, c'est inutile.",
+"avance"
+],
+[
+"la poire",
+"i",
+"armut",
+"La poire est très sucrée.",
+"base"
+],
+[
+"le poisson",
+"i",
+"balık",
+"Je mange du poisson grillé.",
+"liste"
+],
+[
+"la poissonnerie",
+"i",
+"balıkçı",
+"J'achète du poisson à la poissonnerie.",
+"base"
+],
+[
+"le poivre",
+"i",
+"karabiber",
+"J'ajoute du sel et du poivre.",
+"liste"
+],
+[
+"poli(e)",
+"s",
+"kibar / nazik",
+"C'est un garçon poli.",
+"liste"
+],
+[
+"le policier / la policière",
+"i",
+"polis",
+"Le policier aide les gens.",
+"liste"
+],
+[
+"la politique",
+"i",
+"siyaset / politika",
+"Il s'intéresse à la politique.",
+"avance"
+],
+[
+"la pollution",
+"i",
+"kirlilik",
+"La pollution de l'air est un problème.",
+"avance"
+],
+[
+"la Pologne",
+"i",
+"Polonya",
+"Varsovie est en Pologne.",
+"base"
+],
+[
+"la pomme",
+"i",
+"elma",
+"Je mange une pomme.",
+"base"
+],
+[
+"une pomme de terre",
+"i",
+"patates",
+"Je mange des pommes de terre.",
+"liste"
+],
+[
+"le pompier / la pompière",
+"i",
+"itfaiyeci",
+"Le pompier éteint le feu.",
+"liste"
+],
+[
+"le pont",
+"i",
+"köprü",
+"Nous traversons le pont.",
+"liste"
+],
+[
+"la population",
+"i",
+"nüfus",
+"La population de la ville augmente.",
+"avance"
+],
+[
+"le portable",
+"i",
+"cep telefonu",
+"J'ai oublié mon portable.",
+"base"
+],
+[
+"la porte",
+"i",
+"kapı",
+"Ferme la porte, s'il te plaît.",
+"base"
+],
+[
+"porter",
+"v",
+"taşımak / giymek",
+"Elle porte une robe bleue.",
+"base"
+],
+[
+"le Portugal",
+"i",
+"Portekiz",
+"Lisbonne est la capitale du Portugal.",
+"liste"
+],
+[
+"possible / impossible",
+"s",
+"mümkün / imkânsız",
+"C'est possible.",
+"base"
+],
+[
+"la poste",
+"i",
+"postane",
+"J'envoie une lettre à la poste.",
+"liste"
+],
+[
+"un pot de",
+"i",
+"bir kavanoz ...",
+"J'achète un pot de confiture.",
+"liste"
+],
+[
+"le poulet",
+"i",
+"tavuk",
+"Je mange du poulet rôti.",
+"liste"
+],
+[
+"pour",
+"b",
+"için",
+"Ce cadeau est pour toi.",
+"base"
+],
+[
+"pour que (+ subj.)",
+"b",
+"-sin diye",
+"Je parle lentement pour que tu comprennes.",
+"avance"
+],
+[
+"pourquoi",
+"z",
+"neden",
+"Pourquoi tu pleures ?",
+"base"
+],
+[
+"pourtant",
+"b",
+"oysa / yine de",
+"Il a beaucoup étudié, pourtant il a échoué.",
+"avance"
+],
+[
+"pourvu que (+ subj.)",
+"b",
+"-mek şartıyla",
+"Je viendrai pourvu que tu m'invites.",
+"avance"
+],
+[
+"pouvoir",
+"v",
+"-ebilmek / -abilmek",
+"Je peux t'aider.",
+"liste"
+],
+[
+"précis(e) / exact(e)",
+"s",
+"kesin / tam doğru",
+"Donne-moi l'heure exacte.",
+"avance"
+],
+[
+"préférer",
+"v",
+"tercih etmek",
+"Je préfère le thé au café.",
+"liste"
+],
+[
+"premier / première",
+"s",
+"birinci",
+"Prenez la première rue à droite.",
+"liste"
+],
+[
+"prendre",
+"v",
+"almak / binmek",
+"Je prends le bus pour aller à l'université.",
+"liste"
+],
+[
+"prendre rendez-vous",
+"kalıp",
+"randevu almak",
+"Je prends rendez-vous chez le dentiste.",
+"avance"
+],
+[
+"prendre son petit-déjeuner",
+"v",
+"kahvaltı yapmak",
+"Je prends mon petit-déjeuner le matin.",
+"liste"
+],
+[
+"prendre une décision",
+"kalıp",
+"karar vermek",
+"Il doit prendre une décision rapidement.",
+"avance"
+],
+[
+"prendre une douche",
+"v",
+"duş almak",
+"Je prends une douche le matin.",
+"liste"
+],
+[
+"le prénom",
+"i",
+"ad (ilk isim)",
+"Mon prénom est Ali.",
+"base"
+],
+[
+"préparer",
+"v",
+"hazırlamak",
+"Je prépare le dîner.",
+"base"
+],
+[
+"se préparer",
+"vp",
+"hazırlanmak",
+"Je me prépare pour sortir.",
+"base"
+],
+[
+"près de",
+"b",
+"yakınında",
+"Ma maison est près de la gare.",
+"liste"
+],
+[
+"présenter",
+"v",
+"tanıştırmak / sunmak",
+"Je te présente mon ami.",
+"base"
+],
+[
+"le président / la présidente",
+"i",
+"başkan / cumhurbaşkanı",
+"Le président parle à la télévision.",
+"base"
+],
+[
+"presque",
+"z",
+"neredeyse",
+"J'ai presque fini.",
+"avance"
+],
+[
+"prêt(e)",
+"s",
+"hazır",
+"Je suis prêt.",
+"base"
+],
+[
+"prétendre",
+"v",
+"iddia etmek",
+"Il prétend ne rien savoir.",
+"avance"
+],
+[
+"prévoir",
+"v",
+"öngörmek / planlamak",
+"Nous prévoyons un voyage en juillet.",
+"avance"
+],
+[
+"principal(e)",
+"s",
+"ana",
+"Voici l'entrée principale.",
+"avance"
+],
+[
+"le printemps",
+"i",
+"ilkbahar",
+"Au printemps, les fleurs sortent.",
+"base"
+],
+[
+"privé(e)",
+"s",
+"özel",
+"C'est une école privée.",
+"avance"
+],
+[
+"le prix",
+"i",
+"fiyat / ödül",
+"Quel est le prix de ce livre ?",
+"base"
+],
+[
+"probablement",
+"z",
+"muhtemelen",
+"Il est probablement en retard.",
+"avance"
+],
+[
+"le problème",
+"i",
+"sorun / problem",
+"Nous avons un petit problème.",
+"liste"
+],
+[
+"prochain(e)",
+"s",
+"gelecek / sıradaki",
+"Le prochain train part à midi.",
+"base"
+],
+[
+"proche",
+"s",
+"yakın",
+"La gare est proche.",
+"base"
+],
+[
+"produire",
+"v",
+"üretmek",
+"Cette usine produit des voitures.",
+"avance"
+],
+[
+"un professeur / une professeure",
+"i",
+"öğretmen / profesör",
+"Le professeur enseigne le français.",
+"liste"
+],
+[
+"profiter de",
+"v",
+"-den faydalanmak / tadını çıkarmak",
+"Profite de tes vacances !",
+"avance"
+],
+[
+"profond(e)",
+"s",
+"derin",
+"Le lac est très profond.",
+"avance"
+],
+[
+"le programmeur / la programmeuse",
+"i",
+"programcı",
+"Mon frère est programmeur.",
+"base"
+],
+[
+"le progrès",
+"i",
+"ilerleme",
+"La science fait des progrès.",
+"avance"
+],
+[
+"le projet",
+"i",
+"proje / plan",
+"Nous avons un projet de voyage.",
+"avance"
+],
+[
+"se promener",
+"vp",
+"gezmek / yürüyüşe çıkmak",
+"Nous nous promenons au parc.",
+"base"
+],
+[
+"proposer",
+"v",
+"önermek",
+"Je te propose de sortir ce soir.",
+"avance"
+],
+[
+"propre / sale",
+"s",
+"temiz / kirli",
+"Ma chambre est propre.",
+"base"
+],
+[
+"protéger",
+"v",
+"korumak",
+"Il faut protéger la nature.",
+"avance"
+],
+[
+"public / publique",
+"s",
+"kamusal / halka açık",
+"Le jardin public est fermé.",
+"avance"
+],
+[
+"puis",
+"z",
+"sonra / ardından",
+"Je mange, puis je sors.",
+"liste"
+],
+[
+"le pull",
+"i",
+"kazak",
+"J'ai un pull en laine.",
+"base"
+],
+[
+"qu'est-ce que",
+"kalıp",
+"ne (soru kalıbı)",
+"Qu'est-ce que tu fais ?",
+"base"
+],
+[
+"le quai",
+"i",
+"peron / rıhtım",
+"Le train est sur le quai numéro trois.",
+"base"
+],
+[
+"la qualité / le défaut",
+"i",
+"nitelik / kusur",
+"Sa plus grande qualité est la patience.",
+"avance"
+],
+[
+"quand",
+"z",
+"ne zaman",
+"Quand commence le cours ?",
+"base"
+],
+[
+"quant à",
+"b",
+"-e gelince",
+"Quant à moi, je préfère rester ici.",
+"avance"
+],
+[
+"quarante",
+"sy",
+"kırk",
+"Mon père a quarante ans.",
+"base"
+],
+[
+"le quartier",
+"i",
+"mahalle",
+"J'aime mon quartier.",
+"base"
+],
+[
+"quatorze",
+"sy",
+"on dört",
+"Le 14 juillet est une fête nationale en France.",
+"base"
+],
+[
+"quatre",
+"sy",
+"dört",
+"Quatre plus quatre font huit.",
+"base"
+],
+[
+"quatre-vingt-dix",
+"sy",
+"doksan",
+"Il a quatre-vingt-dix ans.",
+"base"
+],
+[
+"quatre-vingts",
+"sy",
+"seksen",
+"Le musée est à quatre-vingts kilomètres.",
+"base"
+],
+[
+"dès que",
+"b",
+"-ir -mez",
+"Appelle-moi dès que tu arrives.",
+"avance"
+],
+[
+"quel / quelle",
+"s",
+"hangi / nasıl bir",
+"Quelle heure est-il ?",
+"base"
+],
+[
+"quelque chose / quelqu'un",
+"zm",
+"bir şey / biri",
+"J'ai quelque chose à te dire.",
+"base"
+],
+[
+"quelquefois",
+"z",
+"bazen",
+"Quelquefois, je prends le métro.",
+"base"
+],
+[
+"quelques",
+"s",
+"birkaç",
+"J'ai quelques questions.",
+"base"
+],
+[
+"la question",
+"i",
+"soru",
+"J'ai une question.",
+"base"
+],
+[
+"qui",
+"zm",
+"kim / ki",
+"Qui est ce garçon ?",
+"base"
+],
+[
+"quinze",
+"sy",
+"on beş",
+"Il reste quinze minutes.",
+"base"
+],
+[
+"quoi",
+"zm",
+"ne (vurgulu)",
+"Tu parles de quoi ?",
+"base"
+],
+[
+"quoique (+ subj.)",
+"b",
+"-e rağmen (yazı dili)",
+"Quoiqu'il pleuve, nous sortons.",
+"avance"
+],
+[
+"raconter",
+"v",
+"anlatmak",
+"Il raconte une histoire.",
+"base"
+],
+[
+"raide",
+"s",
+"düz (saç) / sert",
+"Il a les cheveux raides.",
+"base"
+],
+[
+"le raisin",
+"i",
+"üzüm",
+"Elle mange du raisin.",
+"base"
+],
+[
+"la raison",
+"i",
+"neden / haklılık",
+"Tu as raison.",
+"liste"
+],
+[
+"la randonnée",
+"i",
+"doğa yürüyüşü",
+"Nous faisons de la randonnée en montagne.",
+"liste"
+],
+[
+"ranger",
+"v",
+"toplamak / düzenlemek",
+"Je range mes affaires.",
+"base"
+],
+[
+"rapide",
+"s",
+"hızlı",
+"Le TGV est très rapide.",
+"avance"
+],
+[
+"se rappeler / se souvenir de",
+"vp",
+"hatırlamak",
+"Je me souviens de mon enfance.",
+"avance"
+],
+[
+"rarement",
+"z",
+"nadiren",
+"Je mange rarement de la viande.",
+"base"
+],
+[
+"ravi(e)",
+"s",
+"çok memnun",
+"Je suis ravi de te voir.",
+"avance"
+],
+[
+"réaliser",
+"v",
+"gerçekleştirmek / fark etmek",
+"Il réalise son rêve.",
+"avance"
+],
+[
+"récemment",
+"z",
+"yakın zamanda",
+"J'ai récemment déménagé.",
+"avance"
+],
+[
+"récent(e) / ancien(ne)",
+"s",
+"yeni / eski, önceki",
+"C'est un bâtiment ancien.",
+"avance"
+],
+[
+"recevoir",
+"v",
+"almak (gelen) / ağırlamak",
+"Je reçois une lettre.",
+"base"
+],
+[
+"le réchauffement climatique",
+"i",
+"küresel ısınma",
+"Le réchauffement climatique inquiète les scientifiques.",
+"avance"
+],
+[
+"la recherche",
+"i",
+"araştırma",
+"Elle travaille dans la recherche.",
+"avance"
+],
+[
+"recommander",
+"v",
+"tavsiye etmek",
+"Je recommande ce restaurant.",
+"avance"
+],
+[
+"le recyclage",
+"i",
+"geri dönüşüm",
+"Le recyclage protège l'environnement.",
+"avance"
+],
+[
+"rédiger",
+"v",
+"kaleme almak / yazmak",
+"Je rédige un rapport.",
+"avance"
+],
+[
+"réfléchir",
+"v",
+"düşünmek / üzerinde durmak",
+"Je dois réfléchir avant de répondre.",
+"avance"
+],
+[
+"le réfrigérateur",
+"i",
+"buzdolabı",
+"Le lait est dans le réfrigérateur.",
+"liste"
+],
+[
+"regarder",
+"v",
+"bakmak / izlemek",
+"Je regarde un film.",
+"base"
+],
+[
+"regarder la télé",
+"v",
+"televizyon izlemek",
+"Je regarde la télé le soir.",
+"liste"
+],
+[
+"la région",
+"i",
+"bölge",
+"Cette région est très belle.",
+"liste"
+],
+[
+"la règle",
+"i",
+"cetvel / kural",
+"J'utilise une règle.",
+"base"
+],
+[
+"regretter",
+"v",
+"pişman olmak / üzülmek",
+"Je regrette de ne pas être venu.",
+"avance"
+],
+[
+"rembourser",
+"v",
+"geri ödemek",
+"Il rembourse sa dette.",
+"avance"
+],
+[
+"remercier",
+"v",
+"teşekkür etmek",
+"Je vous remercie de votre aide.",
+"avance"
+],
+[
+"remplacer",
+"v",
+"yerine koymak / değiştirmek",
+"Il remplace son collègue malade.",
+"avance"
+],
+[
+"remplir",
+"v",
+"doldurmak",
+"Remplissez ce formulaire.",
+"avance"
+],
+[
+"rencontrer",
+"v",
+"tanışmak / karşılaşmak",
+"Je rencontre mes amis au café.",
+"base"
+],
+[
+"le rendez-vous",
+"i",
+"randevu / buluşma",
+"J'ai rendez-vous chez le dentiste.",
+"base"
+],
+[
+"se rendre compte de",
+"vp",
+"fark etmek",
+"Je me rends compte de mon erreur.",
+"avance"
+],
+[
+"rendre visite à",
+"kalıp",
+"ziyaret etmek",
+"Je rends visite à ma grand-mère.",
+"avance"
+],
+[
+"rentrer",
+"v",
+"eve dönmek",
+"Je rentre à six heures.",
+"base"
+],
+[
+"réparer",
+"v",
+"tamir etmek",
+"Il répare ma voiture.",
+"avance"
+],
+[
+"le repas",
+"i",
+"yemek / öğün",
+"Le repas est prêt.",
+"base"
+],
+[
+"répéter",
+"v",
+"tekrar etmek",
+"Répétez, s'il vous plaît.",
+"base"
+],
+[
+"répondre",
+"v",
+"cevap vermek",
+"Réponds à ma question.",
+"liste"
+],
+[
+"la réponse",
+"i",
+"cevap",
+"La réponse est correcte.",
+"base"
+],
+[
+"se reposer",
+"vp",
+"dinlenmek",
+"Je me repose le dimanche.",
+"base"
+],
+[
+"reprocher",
+"v",
+"sitem etmek / suçlamak",
+"Il me reproche mon retard.",
+"avance"
+],
+[
+"le respect",
+"i",
+"saygı",
+"Le respect est fondamental.",
+"avance"
+],
+[
+"respecter",
+"v",
+"saygı duymak / uymak",
+"Il faut respecter les règles.",
+"avance"
+],
+[
+"responsable",
+"s",
+"sorumlu",
+"Elle est responsable du projet.",
+"avance"
+],
+[
+"la ressource",
+"i",
+"kaynak",
+"L'eau est une ressource précieuse.",
+"avance"
+],
+[
+"le restaurant",
+"i",
+"restoran",
+"Nous dînons au restaurant.",
+"base"
+],
+[
+"rester",
+"v",
+"kalmak",
+"Je reste à la maison ce week-end.",
+"base"
+],
+[
+"le résultat",
+"i",
+"sonuç",
+"Les résultats sont excellents.",
+"avance"
+],
+[
+"résumer",
+"v",
+"özetlemek",
+"Peux-tu résumer ce texte ?",
+"avance"
+],
+[
+"le retard",
+"i",
+"gecikme",
+"Le train a du retard.",
+"base"
+],
+[
+"retirer",
+"v",
+"geri çekmek / para çekmek",
+"Je retire de l'argent au distributeur.",
+"avance"
+],
+[
+"le retraité / la retraitée",
+"i",
+"emekli",
+"Mes grands-parents sont retraités.",
+"base"
+],
+[
+"réussir",
+"v",
+"başarmak",
+"Elle réussit son examen.",
+"base"
+],
+[
+"se réveiller",
+"vp",
+"uyanmak",
+"Je me réveille tôt le matin.",
+"liste"
+],
+[
+"le revenu",
+"i",
+"gelir",
+"Le revenu moyen est en hausse.",
+"avance"
+],
+[
+"rêver",
+"v",
+"rüya görmek / hayal etmek",
+"Je rêve de voyager.",
+"base"
+],
+[
+"le rez-de-chaussée",
+"i",
+"zemin kat",
+"Le salon est au rez-de-chaussée.",
+"base"
+],
+[
+"le rhume",
+"i",
+"nezle",
+"J'ai un rhume.",
+"base"
+],
+[
+"riche / pauvre",
+"s",
+"zengin / fakir",
+"Ce n'est pas un pays pauvre.",
+"base"
+],
+[
+"le rideau",
+"i",
+"perde",
+"Ferme les rideaux.",
+"base"
+],
+[
+"rien / personne",
+"zm",
+"hiçbir şey / kimse",
+"Il n'y a personne.",
+"base"
+],
+[
+"rire",
+"v",
+"gülmek",
+"Nous rions beaucoup ensemble.",
+"base"
+],
+[
+"le risque",
+"i",
+"risk",
+"Il y a un risque de pluie.",
+"avance"
+],
+[
+"risquer de",
+"v",
+"-me riski taşımak",
+"Tu risques de tomber.",
+"avance"
+],
+[
+"la rivière",
+"i",
+"nehir / çay",
+"Il y a un pont sur la rivière.",
+"liste"
+],
+[
+"le riz",
+"i",
+"pirinç / pilav",
+"Je mange du riz avec du poulet.",
+"liste"
+],
+[
+"la robe",
+"i",
+"elbise",
+"Elle porte une belle robe.",
+"liste"
+],
+[
+"le roller",
+"i",
+"paten",
+"Je fais du roller au parc.",
+"liste"
+],
+[
+"le rond-point",
+"i",
+"dönel kavşak",
+"Prenez la deuxième sortie au rond-point.",
+"base"
+],
+[
+"rose",
+"s",
+"pembe",
+"Elle porte une robe rose.",
+"base"
+],
+[
+"rôti(e)",
+"s",
+"fırında kızarmış / roti",
+"J'aime le poulet rôti.",
+"liste"
+],
+[
+"rouge",
+"s",
+"kırmızı",
+"La voiture est rouge.",
+"liste"
+],
+[
+"roux / rousse",
+"s",
+"kızıl",
+"Elle a les cheveux roux.",
+"liste"
+],
+[
+"la rue",
+"i",
+"sokak / cadde",
+"J'habite dans cette rue.",
+"liste"
+],
+[
+"russe",
+"s",
+"Rus",
+"Elle parle russe.",
+"base"
+],
+[
+"la Russie",
+"i",
+"Rusya",
+"Moscou est la capitale de la Russie.",
+"base"
+],
+[
+"s'il vous plaît / s'il te plaît",
+"kalıp",
+"lütfen",
+"Un café, s'il vous plaît.",
+"base"
+],
+[
+"le sac",
+"i",
+"çanta",
+"Mon livre est dans le sac.",
+"liste"
+],
+[
+"la saison",
+"i",
+"mevsim",
+"Ma saison préférée est l'été.",
+"base"
+],
+[
+"la salade",
+"i",
+"salata",
+"Je mange une salade fraîche.",
+"liste"
+],
+[
+"le salaire",
+"i",
+"maaş",
+"Le salaire est versé à la fin du mois.",
+"base"
+],
+[
+"salé(e)",
+"s",
+"tuzlu",
+"La soupe est salée.",
+"base"
+],
+[
+"la salle à manger",
+"i",
+"yemek odası",
+"La table est dans la salle à manger.",
+"base"
+],
+[
+"la salle de bains",
+"i",
+"banyo",
+"La salle de bains est propre.",
+"liste"
+],
+[
+"le salon",
+"i",
+"oturma odası",
+"Nous regardons la télé dans le salon.",
+"base"
+],
+[
+"salut",
+"kalıp",
+"selam / hoşça kal (samimi)",
+"Salut, ça va ?",
+"base"
+],
+[
+"le Salvador",
+"i",
+"El Salvador",
+"San Salvador est la capitale du Salvador.",
+"liste"
+],
+[
+"samedi",
+"i",
+"cumartesi",
+"Samedi, je dors tard.",
+"base"
+],
+[
+"le sandwich",
+"i",
+"sandviç",
+"Je mange un sandwich à midi.",
+"base"
+],
+[
+"sans",
+"b",
+"-siz / -sız",
+"Je bois du café sans sucre.",
+"liste"
+],
+[
+"sans doute",
+"z",
+"muhtemelen / kuşkusuz",
+"Il viendra sans doute demain.",
+"avance"
+],
+[
+"la santé",
+"i",
+"sağlık",
+"La santé est importante.",
+"base"
+],
+[
+"satisfait(e)",
+"s",
+"tatmin olmuş",
+"Je suis satisfait de mon travail.",
+"avance"
+],
+[
+"la saucisse",
+"i",
+"sosis",
+"Je mange des saucisses.",
+"liste"
+],
+[
+"savoir",
+"v",
+"bilmek",
+"Je sais parler français.",
+"liste"
+],
+[
+"la science",
+"i",
+"bilim",
+"La science progresse chaque jour.",
+"avance"
+],
+[
+"un scientifique / une scientifique",
+"i",
+"bilim insanı",
+"C'est une scientifique brillante.",
+"liste"
+],
+[
+"la seconde",
+"i",
+"saniye",
+"Une minute a soixante secondes.",
+"base"
+],
+[
+"la secrétaire",
+"i",
+"sekreter",
+"La secrétaire répond au téléphone.",
+"base"
+],
+[
+"la sécurité",
+"i",
+"güvenlik",
+"La sécurité est la priorité.",
+"avance"
+],
+[
+"seize",
+"sy",
+"on altı",
+"J'ai seize euros.",
+"base"
+],
+[
+"le sel",
+"i",
+"tuz",
+"J'ajoute du sel dans la soupe.",
+"liste"
+],
+[
+"selon / d'après",
+"b",
+"-e göre",
+"Selon le professeur, l'examen sera facile.",
+"avance"
+],
+[
+"la semaine",
+"i",
+"hafta",
+"Il y a sept jours dans une semaine.",
+"liste"
+],
+[
+"la semaine prochaine",
+"kalıp",
+"gelecek hafta",
+"La semaine prochaine, j'ai un examen.",
+"base"
+],
+[
+"semblable / pareil(le)",
+"s",
+"benzer / aynı",
+"Nos situations sont semblables.",
+"avance"
+],
+[
+"le Sénégal",
+"i",
+"Senegal",
+"Dakar est la capitale du Sénégal.",
+"liste"
+],
+[
+"sensible",
+"s",
+"duygusal / hassas",
+"Elle est très sensible.",
+"avance"
+],
+[
+"le sentiment / l'émotion",
+"i",
+"duygu / heyecan",
+"Il ressent une grande émotion.",
+"avance"
+],
+[
+"sentir",
+"v",
+"koklamak / hissetmek",
+"Ça sent bon !",
+"base"
+],
+[
+"sept",
+"sy",
+"yedi",
+"Il y a sept jours dans la semaine.",
+"base"
+],
+[
+"septembre",
+"i",
+"eylül",
+"Les cours commencent en septembre.",
+"base"
+],
+[
+"la série",
+"i",
+"dizi",
+"J'aime cette série.",
+"base"
+],
+[
+"sérieux / sérieuse",
+"s",
+"ciddi",
+"Il est un étudiant sérieux.",
+"liste"
+],
+[
+"le serveur / la serveuse",
+"i",
+"garson",
+"Le serveur apporte le menu.",
+"base"
+],
+[
+"la serviette",
+"i",
+"havlu / peçete",
+"J'utilise une serviette.",
+"liste"
+],
+[
+"seul(e)",
+"s",
+"yalnız / tek",
+"Je vis seul.",
+"base"
+],
+[
+"seulement",
+"z",
+"sadece",
+"J'ai seulement dix euros.",
+"base"
+],
+[
+"le short",
+"i",
+"şort",
+"En été, je mets un short.",
+"base"
+],
+[
+"si",
+"z",
+"(olumsuz soruya) evet / eğer",
+"Tu ne viens pas ? — Si, je viens !",
+"base"
+],
+[
+"signer",
+"v",
+"imzalamak",
+"Signez ici, s'il vous plaît.",
+"avance"
+],
+[
+"sinon",
+"b",
+"yoksa / aksi halde",
+"Dépêche-toi, sinon tu seras en retard.",
+"avance"
+],
+[
+"le site web",
+"i",
+"web sitesi",
+"Je visite ce site web.",
+"base"
+],
+[
+"six",
+"sy",
+"altı",
+"Il est six heures.",
+"base"
+],
+[
+"le ski",
+"i",
+"kayak",
+"Nous faisons du ski en hiver.",
+"liste"
+],
+[
+"social(e)",
+"s",
+"toplumsal / sosyal",
+"Les problèmes sociaux augmentent.",
+"avance"
+],
+[
+"la société",
+"i",
+"toplum / şirket",
+"La société change rapidement.",
+"avance"
+],
+[
+"la sœur",
+"i",
+"kız kardeş",
+"Ma sœur aime lire des livres.",
+"liste"
+],
+[
+"le soir",
+"i",
+"akşam",
+"Je rentre chez moi le soir.",
+"liste"
+],
+[
+"la soirée",
+"i",
+"akşam (süre) / parti",
+"Nous passons la soirée ensemble.",
+"base"
+],
+[
+"soixante",
+"sy",
+"altmış",
+"Une heure a soixante minutes.",
+"base"
+],
+[
+"soixante-dix",
+"sy",
+"yetmiş",
+"Ma grand-mère a soixante-dix ans.",
+"base"
+],
+[
+"le sol",
+"i",
+"zemin / yer",
+"Le sol est propre.",
+"base"
+],
+[
+"le soldat",
+"i",
+"asker",
+"Le soldat porte un uniforme.",
+"base"
+],
+[
+"le soleil",
+"i",
+"güneş",
+"Le soleil brille.",
+"base"
+],
+[
+"la solution",
+"i",
+"çözüm",
+"Nous cherchons une solution.",
+"avance"
+],
+[
+"son / sa / ses",
+"s",
+"onun",
+"Sa mère est médecin.",
+"base"
+],
+[
+"la sortie",
+"i",
+"çıkış",
+"La sortie est à droite.",
+"base"
+],
+[
+"sortir",
+"v",
+"dışarı çıkmak",
+"Nous sortons ce soir.",
+"base"
+],
+[
+"soudain / tout à coup",
+"z",
+"birden / aniden",
+"Soudain, la lumière s'est éteinte.",
+"avance"
+],
+[
+"soulagé(e)",
+"s",
+"rahatlamış",
+"Je suis soulagé !",
+"avance"
+],
+[
+"souligner",
+"v",
+"vurgulamak / altını çizmek",
+"Le professeur souligne l'importance du travail.",
+"avance"
+],
+[
+"la soupe",
+"i",
+"çorba",
+"Je bois une soupe chaude.",
+"liste"
+],
+[
+"sous",
+"b",
+"altında",
+"Le chat est sous la table.",
+"liste"
+],
+[
+"souvent",
+"z",
+"sık sık",
+"Je vais souvent à la bibliothèque.",
+"liste"
+],
+[
+"le sport",
+"i",
+"spor",
+"Je fais du sport trois fois par semaine.",
+"base"
+],
+[
+"le stade",
+"i",
+"stadyum",
+"Nous jouons au football au stade.",
+"liste"
+],
+[
+"la station",
+"i",
+"durak / istasyon",
+"La station de métro est près d'ici.",
+"base"
+],
+[
+"le stress",
+"i",
+"stres",
+"Le stress me fatigue.",
+"avance"
+],
+[
+"le stylo",
+"i",
+"tükenmez kalem",
+"J'écris avec un stylo.",
+"liste"
+],
+[
+"le sucre",
+"i",
+"şeker",
+"Je prends mon café sans sucre.",
+"base"
+],
+[
+"sucré(e)",
+"s",
+"tatlı / şekerli",
+"Le thé est trop sucré.",
+"base"
+],
+[
+"le sud",
+"i",
+"güney",
+"Antalya est dans le sud de la Turquie.",
+"base"
+],
+[
+"la Suède",
+"i",
+"İsveç",
+"Stockholm est en Suède.",
+"base"
+],
+[
+"suggérer",
+"v",
+"ima etmek / önermek",
+"Il suggère de prendre le train.",
+"avance"
+],
+[
+"la Suisse",
+"i",
+"İsviçre",
+"Berne est la capitale de la Suisse.",
+"base"
+],
+[
+"suisse",
+"s",
+"İsviçreli",
+"Le chocolat suisse est excellent.",
+"base"
+],
+[
+"suivre",
+"v",
+"takip etmek / izlemek",
+"Suivez cette rue.",
+"liste"
+],
+[
+"le sujet",
+"i",
+"konu / özne",
+"Quel est le sujet de l'exposé ?",
+"avance"
+],
+[
+"le supermarché",
+"i",
+"süpermarket",
+"Je fais mes courses au supermarché.",
+"liste"
+],
+[
+"supposer",
+"v",
+"varsaymak",
+"Je suppose qu'il est en retard.",
+"avance"
+],
+[
+"sur",
+"b",
+"üstünde",
+"Le livre est sur la table.",
+"liste"
+],
+[
+"sur place",
+"z",
+"yerinde / olay yerinde",
+"Nous mangeons sur place.",
+"avance"
+],
+[
+"sûr(e)",
+"s",
+"emin / güvenli",
+"Je suis sûr de moi.",
+"avance"
+],
+[
+"surpris(e)",
+"s",
+"şaşırmış",
+"Je suis surpris par la nouvelle.",
+"base"
+],
+[
+"surtout",
+"z",
+"özellikle / en çok",
+"J'aime surtout les films policiers.",
+"avance"
+],
+[
+"sympathique / sympa",
+"s",
+"sevimli / cana yakın",
+"Mon voisin est très sympa.",
+"base"
+],
+[
+"le t-shirt",
+"i",
+"tişört",
+"Je porte un t-shirt blanc.",
+"base"
+],
+[
+"la table",
+"i",
+"masa",
+"Le livre est sur la table.",
+"liste"
+],
+[
+"le tableau",
+"i",
+"tahta / tablo",
+"Le professeur écrit au tableau.",
+"base"
+],
+[
+"la tablette de",
+"i",
+"bir tablet (çikolata vb.)",
+"J'achète une tablette de chocolat.",
+"liste"
+],
+[
+"des taches de rousseur",
+"i",
+"çiller",
+"Elle a des taches de rousseur sur le visage.",
+"liste"
+],
+[
+"tandis que",
+"b",
+"oysa / iken (karşıtlık)",
+"Elle lit tandis que son frère joue.",
+"avance"
+],
+[
+"tant pis / tant mieux",
+"kalıp",
+"neyse ki olmadı / ne âlâ",
+"Tant pis, on essaiera demain.",
+"avance"
+],
+[
+"la tante",
+"i",
+"teyze / hala",
+"Ma tante habite à Istanbul.",
+"liste"
+],
+[
+"le tapis",
+"i",
+"halı",
+"Le chat dort sur le tapis.",
+"base"
+],
+[
+"tard",
+"z",
+"geç",
+"Il rentre tard.",
+"base"
+],
+[
+"la tasse",
+"i",
+"fincan",
+"Je bois du thé dans une tasse.",
+"base"
+],
+[
+"une tasse de",
+"i",
+"bir fincan ...",
+"Je prends une tasse de thé.",
+"base"
+],
+[
+"le taxi",
+"i",
+"taksi",
+"Je prends un taxi pour l'aéroport.",
+"base"
+],
+[
+"la technologie",
+"i",
+"teknoloji",
+"La technologie évolue vite.",
+"avance"
+],
+[
+"la télé",
+"i",
+"televizyon",
+"Je regarde la télé le soir.",
+"liste"
+],
+[
+"le téléphone",
+"i",
+"telefon",
+"Mon téléphone sonne.",
+"base"
+],
+[
+"téléphoner",
+"v",
+"telefon etmek",
+"Je téléphone à ma grand-mère.",
+"base"
+],
+[
+"la température",
+"i",
+"sıcaklık",
+"La température est de vingt degrés.",
+"base"
+],
+[
+"le temps",
+"i",
+"zaman / hava",
+"Quel temps fait-il ?",
+"liste"
+],
+[
+"le tennis",
+"i",
+"tenis",
+"Je joue au tennis le samedi.",
+"liste"
+],
+[
+"terrible",
+"s",
+"korkunç / müthiş",
+"Il y a eu un terrible accident.",
+"avance"
+],
+[
+"la tête",
+"i",
+"baş",
+"J'ai mal à la tête.",
+"base"
+],
+[
+"têtu(e)",
+"s",
+"inatçı",
+"Mon frère est têtu.",
+"avance"
+],
+[
+"le texte",
+"i",
+"metin",
+"Lisez ce texte.",
+"base"
+],
+[
+"le thé",
+"i",
+"çay",
+"Je bois du thé chaud.",
+"liste"
+],
+[
+"le théâtre",
+"i",
+"tiyatro",
+"Nous allons au théâtre ce soir.",
+"liste"
+],
+[
+"timide",
+"s",
+"utangaç",
+"Il est un peu timide.",
+"liste"
+],
+[
+"le tir à l'arc",
+"i",
+"okçuluk",
+"Il fait du tir à l'arc.",
+"liste"
+],
+[
+"les toilettes",
+"i",
+"tuvalet",
+"Où sont les toilettes ?",
+"base"
+],
+[
+"le toit",
+"i",
+"çatı",
+"Il y a un oiseau sur le toit.",
+"base"
+],
+[
+"la tomate",
+"i",
+"domates",
+"Je coupe une tomate.",
+"base"
+],
+[
+"tomber",
+"v",
+"düşmek",
+"La neige tombe.",
+"base"
+],
+[
+"tomber amoureux / amoureuse",
+"kalıp",
+"âşık olmak",
+"Il est tombé amoureux d'une Française.",
+"avance"
+],
+[
+"ton / ta / tes",
+"s",
+"senin",
+"Où est ton sac ?",
+"base"
+],
+[
+"tôt",
+"z",
+"erken",
+"Je me lève tôt.",
+"base"
+],
+[
+"toujours",
+"z",
+"her zaman",
+"Je suis toujours en avance.",
+"liste"
+],
+[
+"le tourisme",
+"i",
+"turizm",
+"Le tourisme est essentiel pour cette région.",
+"avance"
+],
+[
+"tourner",
+"v",
+"dönmek",
+"Tournez à droite.",
+"liste"
+],
+[
+"tous les jours",
+"kalıp",
+"her gün",
+"Je révise tous les jours.",
+"base"
+],
+[
+"tout / tous / toute / toutes",
+"s",
+"bütün / hepsi",
+"Tous les étudiants sont là.",
+"base"
+],
+[
+"tout de suite",
+"z",
+"hemen",
+"Je viens tout de suite.",
+"base"
+],
+[
+"tout droit",
+"z",
+"dosdoğru",
+"Continuez tout droit.",
+"liste"
+],
+[
+"tout le monde",
+"zm",
+"herkes",
+"Tout le monde est là.",
+"liste"
+],
+[
+"toutefois",
+"b",
+"ancak / yine de",
+"J'accepte, toutefois j'ai une condition.",
+"avance"
+],
+[
+"la toux",
+"i",
+"öksürük",
+"J'ai une toux depuis hier.",
+"base"
+],
+[
+"la tradition",
+"i",
+"gelenek",
+"C'est une tradition familiale.",
+"avance"
+],
+[
+"traditionnel(le)",
+"s",
+"geleneksel",
+"Nous mangeons un plat traditionnel.",
+"avance"
+],
+[
+"le traducteur / la traductrice",
+"i",
+"çevirmen",
+"La traductrice parle cinq langues.",
+"base"
+],
+[
+"le train",
+"i",
+"tren",
+"Le train part à huit heures.",
+"base"
+],
+[
+"le tramway",
+"i",
+"tramvay",
+"Le tramway passe devant l'hôtel.",
+"base"
+],
+[
+"une tranche de",
+"i",
+"bir dilim ...",
+"Je mange une tranche de jambon.",
+"base"
+],
+[
+"le travail",
+"i",
+"iş / çalışma",
+"Mon travail commence à neuf heures.",
+"base"
+],
+[
+"travailler",
+"v",
+"çalışmak",
+"Je travaille le samedi.",
+"base"
+],
+[
+"travailleur / travailleuse",
+"s",
+"çalışkan",
+"C'est une étudiante travailleuse.",
+"base"
+],
+[
+"traverser",
+"v",
+"karşıya geçmek",
+"Traversez la rue.",
+"liste"
+],
+[
+"treize",
+"sy",
+"on üç",
+"Ma sœur a treize ans.",
+"base"
+],
+[
+"trente",
+"sy",
+"otuz",
+"Le mois a trente jours.",
+"base"
+],
+[
+"très",
+"z",
+"çok",
+"Je suis très content.",
+"base"
+],
+[
+"triste",
+"s",
+"üzgün",
+"Il est triste aujourd'hui.",
+"liste"
+],
+[
+"trois",
+"sy",
+"üç",
+"Il y a trois chaises.",
+"base"
+],
+[
+"se tromper",
+"vp",
+"yanılmak",
+"Je me suis trompé de route.",
+"avance"
+],
+[
+"trop",
+"z",
+"fazla / çok fazla",
+"Il y a trop de bruit.",
+"base"
+],
+[
+"le trottoir",
+"i",
+"kaldırım",
+"Marche sur le trottoir.",
+"base"
+],
+[
+"la trousse",
+"i",
+"kalemlik",
+"Mon stylo est dans ma trousse.",
+"base"
+],
+[
+"trouver",
+"v",
+"bulmak / -dığını düşünmek",
+"Je trouve mes clés.",
+"base"
+],
+[
+"tu",
+"zm",
+"sen",
+"Tu habites où ?",
+"base"
+],
+[
+"la Tunisie",
+"i",
+"Tunus",
+"Nous allons en Tunisie cet été.",
+"base"
+],
+[
+"turc / turque",
+"s",
+"Türk",
+"Je suis turc. Elle est turque.",
+"base"
+],
+[
+"la Turquie",
+"i",
+"Türkiye",
+"J'habite en Turquie.",
+"base"
+],
+[
+"un / une",
+"sy",
+"bir",
+"J'ai un frère.",
+"base"
+],
+[
+"un / une / des",
+"tan",
+"belirsiz tanımlık (bir)",
+"J'ai un frère et des sœurs.",
+"base"
+],
+[
+"l'université",
+"i",
+"üniversite",
+"J'étudie à l'université.",
+"liste"
+],
+[
+"utile / inutile",
+"s",
+"faydalı / gereksiz",
+"Cette application est très utile.",
+"avance"
+],
+[
+"utiliser",
+"v",
+"kullanmak",
+"J'utilise mon téléphone.",
+"base"
+],
+[
+"les vacances",
+"i",
+"tatil",
+"Nous partons en vacances en été.",
+"base"
+],
+[
+"la vache",
+"i",
+"inek",
+"La vache mange de l'herbe.",
+"base"
+],
+[
+"la valise",
+"i",
+"valiz",
+"Ma valise est lourde.",
+"base"
+],
+[
+"la veille",
+"i",
+"bir önceki gün / arife",
+"La veille de l'examen, je révise.",
+"base"
+],
+[
+"le vélo",
+"i",
+"bisiklet",
+"Je vais au parc à vélo.",
+"base"
+],
+[
+"un vendeur / une vendeuse",
+"i",
+"satıcı",
+"Le vendeur travaille dans un magasin.",
+"liste"
+],
+[
+"vendre",
+"v",
+"satmak",
+"Il vend des livres.",
+"base"
+],
+[
+"vendredi",
+"i",
+"cuma",
+"Vendredi soir, je sors avec mes amis.",
+"base"
+],
+[
+"le Venezuela",
+"i",
+"Venezuela",
+"Caracas est au Venezuela.",
+"liste"
+],
+[
+"venir",
+"v",
+"gelmek",
+"Tu viens avec nous ?",
+"base"
+],
+[
+"venir de (+ inf.)",
+"kalıp",
+"az önce ... -mek",
+"Je viens de manger.",
+"avance"
+],
+[
+"le vent",
+"i",
+"rüzgâr",
+"Il y a beaucoup de vent.",
+"base"
+],
+[
+"la vente",
+"i",
+"satış",
+"La vente commence demain.",
+"avance"
+],
+[
+"le ventre",
+"i",
+"karın",
+"J'ai mal au ventre.",
+"base"
+],
+[
+"le verre",
+"i",
+"bardak / cam",
+"Je remplis mon verre d'eau.",
+"base"
+],
+[
+"un verre de",
+"i",
+"bir bardak ...",
+"Je bois un verre d'eau.",
+"base"
+],
+[
+"vers",
+"b",
+"-e doğru / -e yakın",
+"Je rentre vers six heures.",
+"base"
+],
+[
+"vert(e)",
+"s",
+"yeşil",
+"La pomme est verte.",
+"liste"
+],
+[
+"la veste",
+"i",
+"ceket",
+"Je mets ma veste.",
+"base"
+],
+[
+"un vétérinaire",
+"i",
+"veteriner",
+"Le vétérinaire soigne les animaux.",
+"liste"
+],
+[
+"la viande",
+"i",
+"et",
+"Je mange de la viande.",
+"liste"
+],
+[
+"la vie",
+"i",
+"hayat",
+"La vie est belle.",
+"liste"
+],
+[
+"le vieil homme",
+"i",
+"yaşlı adam",
+"Le vieil homme lit le journal.",
+"liste"
+],
+[
+"vieux / vieille",
+"s",
+"yaşlı / eski",
+"Mon grand-père est vieux.",
+"base"
+],
+[
+"le village",
+"i",
+"köy",
+"J'habite dans un petit village.",
+"liste"
+],
+[
+"la ville",
+"i",
+"şehir",
+"Istanbul est une grande ville.",
+"liste"
+],
+[
+"la ville natale",
+"i",
+"memleket / doğduğu şehir",
+"Ma ville natale est İzmir.",
+"base"
+],
+[
+"le vin",
+"i",
+"şarap",
+"Mon père aime le vin rouge.",
+"base"
+],
+[
+"vingt",
+"sy",
+"yirmi",
+"Il y a vingt étudiants dans la classe.",
+"base"
+],
+[
+"violet(te)",
+"s",
+"mor",
+"La fleur est violette.",
+"base"
+],
+[
+"le visage",
+"i",
+"yüz",
+"Elle a un joli visage.",
+"base"
+],
+[
+"visiter",
+"v",
+"gezmek (yer)",
+"Nous visitons le musée.",
+"base"
+],
+[
+"vite",
+"z",
+"çabuk / hızlı",
+"Il marche vite.",
+"base"
+],
+[
+"vivre",
+"v",
+"yaşamak",
+"Je vis à Istanbul.",
+"liste"
+],
+[
+"voir",
+"v",
+"görmek",
+"Je vois un oiseau.",
+"liste"
+],
+[
+"le voisin / la voisine",
+"i",
+"komşu",
+"Ma voisine est très sympa.",
+"base"
+],
+[
+"la voiture",
+"i",
+"araba",
+"Mon père a une voiture rouge.",
+"base"
+],
+[
+"le volley",
+"i",
+"voleybol",
+"Nous jouons au volley.",
+"liste"
+],
+[
+"le volleyball",
+"i",
+"voleybol",
+"Je fais du volleyball.",
+"liste"
+],
+[
+"votre / vos",
+"s",
+"sizin",
+"Voici votre clé.",
+"base"
+],
+[
+"vouloir",
+"v",
+"istemek",
+"Je veux un café.",
+"liste"
+],
+[
+"vous",
+"zm",
+"siz / sen (resmî)",
+"Vous parlez français ?",
+"base"
+],
+[
+"le voyage",
+"i",
+"seyahat",
+"Bon voyage !",
+"base"
+],
+[
+"voyager",
+"v",
+"seyahat etmek",
+"J'aime voyager en train.",
+"base"
+],
+[
+"le week-end",
+"i",
+"hafta sonu",
+"Le week-end, je dors tard.",
+"base"
+],
+[
+"le yaourt",
+"i",
+"yoğurt",
+"Je mange un yaourt au petit-déjeuner.",
+"base"
+],
+[
+"le yoga",
+"i",
+"yoga",
+"Je fais du yoga le matin.",
+"liste"
+],
+[
+"zéro",
+"sy",
+"sıfır",
+"Il fait zéro degré.",
+"base"
+]
+]

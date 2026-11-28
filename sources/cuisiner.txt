@@ -1,0 +1,146 @@
+Aksan Tablosu: à â è é ê ë î ï ô ö ù û ü ç œ
+
+*VOCAB 1* 
+
+_Les Aliments_ 
+
+le pain = ekmek
+le fromage = peynir 
+le beurre = tereyağı/ezme
+le poulet = tavuk
+le poisson = balık
+le riz = pirinç 
+l'ail = sarımsak (M) 
+la viande = et
+la soupe = çorba
+la confiture = reçel 
+l'huile = yağ (F) 
+Les pâtes : makarna 
+Les céréales = mısır gevreği 
+
+_Les Boissons_ 
+
+le café = kahve
+le thé = çay
+le lait = süt
+le jus de fruits = meyve suyu 
+le chocolat = çikolata
+l'eau = su (F)
+la limonade = limonata 
+la glace = dondurma
+
+_Les Légumes_ 
+
+une tomate = domates
+une pomme de terre = patates 
+une carotte = havuç
+une salade = salata/marul 
+une courgette = kabak
+une aubergine = patlıcan 
+un poivron = biber
+un champignon = mantar 
+un chou = lahana
+un oignon = soğan
+
+_Les Fruits_
+
+une pomme = elma
+une banane = muz
+une fraise = çilek
+une orange = portakal
+une pistache = antep fıstığı
+une cacahuète = yer fıstığı
+une noix = ceviz 
+une noisette = fındık
+une amande = badem
+un citron = limon
+un raisin = üzüm 
+
+_Les Modes de Cuisson_ 
+
+frit(e) / frit(e)s = kızarmış
+-> du poulet frit
+-> des aubergines frites
+
+au four = fırında
+->des pommes de terre au four
+
+grillé(e) = ızgara
+-> du poisson grillé
+-> de la viande grillée
+
+à la poêle = tavada/sote
+-> des champignons à la poêle
+
+rôti(e) = fırınlanmış/rosto
+-> du boeuf rôti
+-> de la viande rôtie
+
+frais/fraiche = taze
+-> des légumes frais
+-> des tomates fraiches
+
+congelé(e) = dondurulmuş
+
+
+_Les Ustensiles_ 
+
+une casserole = tencere
+une marmite = derin tencere 
+une poêle = tava
+une planche à découper = kesme tahtası
+une assiette = tabak 
+une fourchette = çatal
+une cuillère = kaşık
+une serviette = peçete 
+un four = fırın
+un couteau de chef = şef bıçağı
+un verre = bardak
+
+le sel = tuz
+le poivre = karabiber
+le persil = maydanoz 
+le manthe = nane
+le basilic = fesleğen 
+
+_Emballages_
+
+une bouteille de = şişe
+une tablette de = tablet
+une part = parça 
+un pot de = kap
+un paquet = paket
+
+
+_Les Verbes Cuissons_
+
+éplucher = soymak
+couper = kesmek
+hacher = doğramak/kıymak
+râper = rendelemek
+mélanger = karıştırmak
+verser = dökmek
+ajouter = eklemek
+chauffer = ısıtmak
+préchauffer = (fırını) önceden ısıtmak
+faire bouillir = kaynatmak
+faire cuire = pişirmek
+faire frire = kızartmak
+faire griller = ızgara yapmak
+faire fondre = eritmek
+mijoter = ağır ateşte pişirmek
+assaisonner = tatlandırmak/baharatlamak
+saler = tuzlamak
+poivrer = karabiber eklemek
+goûter = tatmak
+servir = servis yapmak
+égoutter = süzmek
+remuer = karıştırmak/çevirmek
+battre = çırpmak (yumurta için)
+laisser reposer = dinlendirmek
+
+
+
+NOT: Bir ölçü biriminden sonra (bardak, kaşık vb.) gelen kelimenin önüne artikel gelmez. sadece de/d' gelir. Ör/ un verre de lentilles ya da une cuillère d'huile. 
+
+

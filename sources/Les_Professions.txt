@@ -1,0 +1,46 @@
+*Les Professions* 
+
+--------Santé-------------------------------
+un médecin - une médecin = Doktor
+un infirmier - une infirmiére = Hemşire
+un dentiste - une dentiste = Diş Hekimi
+un pharmacien - une pharmacienne = Eczacı
+un vétérinaire - une vétérinaire = Veteriner
+
+----------Éducation & Science-------------
+un professeur - une professeure = Profesör
+un enseignant - une enseignante = Öğretmen
+un ingénieur - une ingénieure = Mühendis 
+un chercheur - une chercheuse = Araştırmacı 
+un scientifique - une scientifique = bilim insanı 
+
+---------Droit & Sécurité--------------
+un avocat - une avocate = Avukat
+un juge - une juge = Hakim
+un policier - une policière = Polis
+une pompier - une pompière = İtfaiyeci
+un facteur - un factrice = Postacı 
+
+---------Art & Médias-----------------
+un journaliste - une journaliste = Gazeteci
+un architecte = une architecte = Mimar 
+un écrivain - une écrivaine = Yazar
+un acteur - une actrise = Oyuncu
+un chanteur - une chanteuse Şarkıcı
+un artiste - une artiste = Sanatçı 
+un photographe - une photographe = fotoğrafçı 
+
+---------Gastronomie & Alimentation-----------
+un cuisinier - un cuisiniére = Aşçı
+un boulanger - une boulangère = Fırın
+un pâtissier - une pâtissière = Pastacı
+un boucher = une bouchère = kasap
+
+---------Commerce & Services-------
+un coiffeur - une coiffeuse = kuaför/berber
+un pilote - une pilote = pilot
+un agriculture - une agriculture
+un vendeur - une vendeuse = Satıcı/Tezgahtar 
+un commerçant - une commerçante = Esnaf/Tüccar 
+un directeur - une directrice = Müdür/Yönetici
+

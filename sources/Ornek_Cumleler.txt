@@ -1,0 +1,820 @@
+[001] être (olmak)
+      [İ] L'être humain a besoin de dormir. » İnsanoğlunun uyumaya ihtiyacı vardır.
+      [E] Le sport est bon pour le bien-être. » Spor, esenlik/refah için iyidir.
+
+[002] avoir (sahip olmak)
+      [İ] J'ai un avoir de vingt euros dans ce magasin. » Bu mağazada yirmi euroluk alacağım (hediye çekim) var.
+
+[003] faire (yapmak)
+      [İ] C'est un fait bien connu. » Bu iyi bilinen bir gerçektir.
+      [İ] La fabrication de cette voiture prend deux jours. » Bu arabanın üretimi iki gün sürüyor.
+      [S] Ce projet est tout à fait faisable. » Bu proje tamamen yapılabilir.
+      [S] Ce gâteau au chocolat est parfait ! » Bu çikolatalı pasta mükemmel!
+      [E] Je dois refaire mes devoirs. » Ödevlerimi yeniden yapmalıyım.
+      [E] Il faut défaire les valises après le voyage. » Yolculuktan sonra bavulları boşaltmak/sökmek gerekir.
+
+[004] dire (söylemek)
+      [İ] "Après la pluie, le beau temps" est un dicton célèbre. » "Yağmurdan sonra güzel hava" ünlü bir atasözüdür.
+      [İ] Il a une très bonne diction au théâtre. » Tiyatroda çok iyi bir diksiyonu var.
+      [E] Il est interdit de fumer ici. » Burada sigara içmek yasaktır.
+      [E] Personne ne peut prédire l'avenir. » Kimse geleceği tahmin edemez.
+
+[005] aller (gitmek)
+      [İ] Le billet d'aller coûte trente euros. » Gidiş bileti otuz euro tutuyor.
+      [İ] Nous marchons dans une belle allée d'arbres. » Güzel bir ağaçlı yolda yürüyoruz.
+      [E] Je voudrais un aller-retour pour Lyon. » Lyon için bir gidiş-dönüş bileti istiyorum.
+
+[006] voir (görmek)
+      [İ] Nous avons une vue magnifique sur la mer. » Muhteşem bir deniz manzaramız var.
+      [İ] Le directeur a une vision claire du projet. » Müdürün projeye dair net bir vizyonu var.
+      [S] La tour Eiffel est visible de loin. » Eyfel Kulesi uzaktan görünür.
+      [S] Le vent est invisible mais on le sent. » Rüzgar görünmezdir ama onu hissederiz.
+      [E] À bientôt, j'espère te revoir vite ! » Yakında görüşürüz, seni çabuk tekrar görmeyi umuyorum!
+      [E] Il faut prévoir un parapluie pour demain. » Yarın için bir şemsiye öngörmek/yanına almak gerek.
+
+[007] savoir (bilmek)
+      [İ] Il partage son savoir avec ses élèves. » Bilgisini öğrencileriyle paylaşıyor.
+      [İ] La science explique beaucoup de phénomènes. » Bilim birçok olayı açıklar.
+      [S] C'est un homme très savant. » Çok bilgin bir adamdır.
+      [E] Cet artisan a un grand savoir-faire. » Bu zanaatkarın büyük bir ustalığı var.
+      [E] Le savoir-vivre est important en société. » Görgü kuralları toplum içinde önemlidir.
+
+[008] pouvoir (-ebilmek)
+      [İ] Le roi a beaucoup de pouvoir. » Kralın çok gücü/iktidarı var.
+      [İ] Il n'y a aucune possibilité de changer le billet. » Bileti değiştirme olasılığı hiç yok.
+      [S] C'est possible d'arriver avant midi. » Öğleden önce varmak mümkün.
+      [S] Ce moteur est très puissant. » Bu motor çok güçlüdür.
+      [E] La puissance de cette machine est incroyable. » Bu makinenin gücü inanılmaz.
+
+[009] vouloir (istemek)
+      [İ] Avec de la volonté, on peut réussir. » İradeyle başarılabilir.
+      [S] C'est un travail volontaire, personne ne t'oblige. » Bu gönüllü bir iş, kimse seni zorlamıyor.
+      [S] Excuse-moi, mon geste était involontaire. » Kusura bakma, hareketim istemsizdi.
+      [E] Elle travaille comme volontaire dans une association. » Bir dernekte gönüllü olarak çalışıyor.
+
+[010] devoir (zorunda olmak)
+      [İ] C'est mon devoir de t'aider. » Sana yardım etmek benim görevim.
+      [E] Les enfants font leurs devoirs après l'école. » Çocuklar okuldan sonra ödevlerini yapıyorlar.
+
+[011] prendre (almak)
+      [İ] La prise électrique est derrière le lit. » Elektrik prizi yatağın arkasında.
+      [S] Je suis très surpris par cette nouvelle. » Bu habere çok şaşırdım.
+      [E] Je ne comprends pas cette question. » Bu soruyu anlamıyorum.
+      [E] L'apprentissage du français demande du temps. » Fransızca öğrenimi zaman ister.
+
+[012] venir (gelmek)
+      [İ] Nous préparons la venue de nos grands-parents. » Büyükannem ve büyükbabamın gelişine hazırlanıyoruz.
+      [İ] Il pense souvent à son avenir professionnel. » Mesleki geleceğini sık sık düşünüyor.
+      [E] Mon frère veut devenir médecin. » Kardeşim doktor olmak istiyor.
+      [E] J'ai de très bons souvenirs de mon enfance. » Çocukluğuma dair çok güzel anılarım var.
+
+[013] partir (ayrılmak, yola çıkmak)
+      [İ] Le départ du train est prévu à huit heures. » Trenin kalkışı saat sekizde planlanıyor.
+      [İ] J'ai lu la première partie du livre. » Kitabın birinci bölümünü okudum.
+      [S] Le succès de cette idée est partiel. » Bu fikrin başarısı kısmidir.
+      [E] Nous aimons partager un bon repas ensemble. » Birlikte güzel bir yemeği paylaşmayı severiz.
+
+[014] arriver (varmak, ulaşmak)
+      [İ] L'arrivée des invités est à dix-neuf heures. » Misafirlerin varışı saat on dokuzda.
+
+[015] donner (vermek)
+      [İ] Elle a un vrai don pour la musique. » Müzik konusunda gerçek bir yeteneği var.
+      [İ] Nous devons analyser ces données. » Bu verileri analiz etmeliyiz.
+      [E] Il est difficile de pardonner ce mensonge. » Bu yalanı affetmek zor.
+      [E] Il ne faut jamais abandonner ses rêves. » Hayallerini asla terk etmemek/bırakmamak gerekir.
+
+[016] parler (konuşmak)
+      [İ] Il tient toujours sa parole. » Sözünü her zaman tutar.
+      [S] Mon petit frère est très bavard en classe. » Küçük kardeşim sınıfta çok gevezedir.
+      [E] Monte le son du haut-parleur, s'il te plaît. » Lütfen hoparlörün sesini aç.
+
+[017] aimer (sevmek)
+      [İ] L'amour est plus fort que tout. » Aşk her şeyden daha güçlüdür.
+      [İ] Leur amitié dure depuis dix ans. » Dostlukları on yıldır sürüyor.
+      [S] Paul est fou amoureux de Claire. » Paul, Claire'e delicesine aşık.
+      [S] La vendeuse est très aimable avec les clients. » Satıcı müşterilere karşı çok nazik.
+      [E] Les deux amants se retrouvent au café. » İki sevgili kafede buluşuyor.
+
+[018] croire (inanmak)
+      [İ] Chacun doit respecter les croyances des autres. » Herkes başkalarının inançlarına saygı duymalıdır.
+      [S] Son explication semble croyable. » Açıklaması inanılır görünüyor.
+      [S] Cette histoire est vraiment incroyable ! » Bu hikaye gerçekten inanılmaz!
+      [E] C'est une personne très croyante. » Çok inançlı bir insandır.
+
+[019] connaître (tanımak, bilmek)
+      [İ] C'est une simple connaissance, pas un ami proche. » O sadece bir tanıdık, yakın bir arkadaş değil.
+      [S] Ce chanteur est très connu en France. » Bu şarkıcı Fransa'da çok tanınmıştır.
+      [S] Ce nom m'est totalement inconnu. » Bu isim bana tamamen bilinmiyor/yabancı.
+      [E] Je n'ai pas reconnu sa voix au téléphone. » Telefonda sesini tanımadım.
+
+[020] vivre (yaşamak)
+      [İ] La vie à la campagne est très calme. » Kırsalda hayat çok sakindir.
+      [S] Les plantes sont des êtres vivants. » Bitkiler canlı varlıklardır.
+      [S] L'eau est vitale pour notre santé. » Su sağlığımız için hayatidir.
+      [E] On ne peut pas survivre sans eau. » Susuz hayatta kalınamaz.
+
+[021] écrire (yazmak)
+      [İ] J'aime beaucoup son style d'écriture. » Yazı stilini çok seviyorum.
+      [İ] Victor Hugo est un écrivain célèbre. » Victor Hugo ünlü bir yazardır.
+      [S] L'examen écrit commence demain matin. » Yazılı sınav yarın sabah başlıyor.
+      [E] Peux-tu décrire la personne que tu as vue ? » Gördüğün kişiyi tasvir edebilir misin?
+      [E] L'inscription à l'université est ouverte. » Üniversiteye kayıtlar açık.
+
+[022] lire (okumak)
+      [İ] La lecture est mon passe-temps préféré. » Okumak en sevdiğim boş zaman aktivitesidir.
+      [İ] Ce journal a beaucoup de lecteurs fidèles. » Bu gazetenin çok sayıda sadık okuyucusu var.
+      [S] Ton écriture n'est pas très lisible. » Yazın pek okunaklı değil.
+      [S] La signature sur ce chèque est illisible. » Bu çekin üzerindeki imza okunaksız.
+      [E] Je dois relire ce texte pour bien comprendre. » İyi anlamak için bu metni tekrar okumalıyım.
+
+[023] attendre (beklemek)
+      [İ] L'attente à l'aéroport était très longue. » Havaalanındaki bekleyiş çok uzundu.
+      [S] Nous avons reçu une visite inattendue. » Beklenmedik bir ziyaretçi ağırladık.
+      [E] Je ne m'attendais pas à ce cadeau. » Bu hediyeyi beklemiyordum.
+
+[024] entendre (duymak)
+      [İ] Il y a une bonne entente dans notre équipe. » Ekibimizde güzel bir uyum var.
+      [E] Je m'entends très bien avec mes collègues. » İş arkadaşlarımla çok iyi anlaşıyorum.
+      [E] Excuse-moi, c'est un simple malentendu. » Kusura bakma, bu basit bir yanlış anlaşılma.
+
+[025] changer (değiştirmek)
+      [İ] Le changement de saison apporte souvent la pluie. » Mevsim değişikliği sık sık yağmur getirir.
+      [S] En avril, le temps est très changeant. » Nisan ayında hava çok değişkendir.
+      [E] Nous avons échangé nos numéros de téléphone. » Telefon numaralarımızı değiştik/paylaştık.
+
+[026] penser (düşünmek)
+      [İ] Il partage souvent ses pensées avec nous. » Düşüncelerini bizimle sık sık paylaşır.
+      [S] Tu as l'air pensif aujourd'hui, ça va ? » Bugün düşünceli görünüyorsun, iyi misin?
+      [E] Descartes est un grand penseur français. » Descartes büyük bir Fransız düşünürdür.
+
+[027] trouver (bulmak)
+      [İ] Ce vieux livre est une belle trouvaille. » Bu eski kitap güzel bir kelepir/buluş.
+      [S] Mes clés sont introuvables ce matin. » Bu sabah anahtarlarım hiçbir yerde bulunamıyor.
+      [E] On se retrouve devant le cinéma à vingt heures. » Saat sekizde sinemanın önünde buluşuyoruz.
+
+[028] passer (geçmek, geçirmek)
+      [İ] Ce passage étroit mène à la plage. » Bu dar geçit plaja çıkar.
+      [İ] Il ne faut pas vivre dans le passé. » Geçmişte yaşamamak gerekir.
+      [S] Ne t'inquiète pas, cette douleur est passagère. » Endişelenme, bu ağrı geçicidir.
+      [E] Il est dangereux de dépasser dans un virage. » Virajda sollama yapmak tehlikelidir.
+
+[029] rester (kalmak)
+      [İ] Je vais faire le reste du travail demain. » İşin geri kalanını yarın yapacağım.
+      [S] Les places restantes sont au premier rang. » Kalan yerler ön sırada.
+      [E] Nous mangeons les restes du dîner d'hier. » Dünkü akşam yemeğinin artıklarını yiyoruz.
+
+[030] mettre (koymak)
+      [İ] La mise en place du projet prend une semaine. » Projenin kurulumu/yerleştirilmesi bir hafta sürüyor.
+      [E] Mes parents me permettent de sortir ce soir. » Ailem bu akşam dışarı çıkmama izin veriyor.
+      [E] Il a toujours tenu ses promesses. » Sözlerini her zaman tuttu.
+
+[031] tenir (tutmak)
+      [İ] Une tenue correcte est exigée pour la soirée. » Akşam daveti için düzgün bir kıyafet isteniyor.
+      [E] Elle a obtenu son diplôme avec succès. » Diplomasını başarıyla elde etti.
+      [E] J'ai du mal à retenir tous ces numéros. » Tüm bu numaraları aklımda tutmakta zorlanıyorum.
+
+[032] porter (taşımak, giymek)
+      [İ] Les bateaux arrivent au port tôt le matin. » Tekneler sabah erken saatte limana varıyor.
+      [S] J'ai oublié mon téléphone portable à la maison. » Cep telefonumu evde unuttum.
+      [E] Peux-tu m'apporter un verre d'eau ? » Bana bir bardak su getirebilir misin?
+      [E] Tu veux manger sur place ou à emporter ? » Burada mı yemek istersin yoksa paket mi (götürmek)?
+
+[033] demander (istemek, sormak)
+      [İ] Nous avons envoyé une demande d'information. » Bir bilgi talebi gönderdik.
+      [E] Le demandeur d'emploi passe un entretien. » İş arayan (talep eden) kişi bir mülakata giriyor.
+
+[034] répondre (cevap vermek)
+      [İ] J'attends toujours sa réponse à mon message. » Mesajıma cevabını hala bekliyorum.
+      [S] Chaque conducteur est responsable de sa voiture. » Her sürücü arabasından sorumludur.
+      [E] C'est une grande responsabilité de diriger une équipe. » Bir ekibi yönetmek büyük bir sorumluluktur.
+
+[035] ouvrir (açmak)
+      [İ] L'ouverture du nouveau musée est demain. » Yeni müzenin açılışı yarın.
+      [S] La pharmacie est ouverte jusqu'à vingt heures. » Eczane saat sekize kadar açıktır.
+      [E] La découverte de l'Amérique date de 1492. » Amerika'nın keşfi 1492 yılına dayanır.
+
+[036] fermer (kapatmak)
+      [İ] La fermeture des portes a lieu à minuit. » Kapıların kapanışı gece yarısı gerçekleşir.
+      [S] Le magasin est fermé le dimanche. » Mağaza pazar günleri kapalıdır.
+      [E] Il a enfermé les documents dans le tiroir. » Belgeleri çekmeceye kilitledi.
+
+[037] entrer (girmek)
+      [İ] L'entrée du musée est gratuite pour les étudiants. » Müze girişi öğrenciler için ücretsizdir.
+      [E] La rentrée scolaire est en septembre. » Okulların açılışı eylül ayındadır.
+
+[038] sortir (çıkmak)
+      [İ] La sortie de secours est au fond du couloir. » Acil çıkışı koridorun sonundadır.
+      [E] Ce détail ressort bien sur la photo. » Bu détail fotoğrafta iyi öne çıkıyor.
+
+[039] monter (çıkmak, binmek)
+      [İ] La montée vers le château est un peu difficile. » Kaleye çıkan yokuş biraz zorlu.
+      [S] Le soleil montant éclaire la vallée. » Yükselen güneş vadiyi aydınlatıyor.
+      [E] Il faut démonter le meuble pour le transporter. » Taşımak için mobilyayı sökmek gerekiyor.
+      [E] Nous devons remonter les escaliers à pied. » Merdivenleri yürüyerek tekrar çıkmalıyız.
+
+[040] descendre (inmek)
+      [İ] La descente en ski est très rapide. » Kayakla iniş çok hızlıdır.
+      [E] Les descendants de cette famille habitent ici. » Bu ailenin soyundan gelenler burada yaşıyor.
+
+[041] tomber (düşmek)
+      [İ] Nous avons déposé des fleurs sur la tombe. » Mezarın üzerine çiçek bıraktık.
+      [E] Le petit garçon est retombé de son vélo. » Küçük çocuk bisikletinden tekrar düştü.
+      [E] Nous rentrons toujours à la tombée de la nuit. » Gece çökerken her zaman eve döneriz.
+
+[042] marcher (yürümek, çalışmak)
+      [İ] J'aime faire une longue marche le matin. » Sabahları uzun bir yürüyüş yapmayı severim.
+      [E] Ce sentier est idéal pour les bons marcheurs. » Bu patika iyi yürüyüşçüler için idealdir.
+
+[043] courir (koşmak)
+      [İ] Il a gagné la course de dix kilomètres. » On kilometrelik koşuyu/yarışı kazandı.
+      [E] Les coureurs se préparent avant le départ. » Koşucular başlangıçtan önce hazırlanıyor.
+      [E] Nous avons parcouru toute la ville à pied. » Tüm şehri yürüyerek katettik.
+
+[044] manger (yemek)
+      [İ] Le repas du soir est prêt à vingt heures. » Akşam yemeği saat sekizde hazır.
+      [S] Ce plat est trop salé, il n'est pas mangeable. » Bu yemek çok tuzlu, yenilebilir değil.
+      [E] Cette piqûre de moustique me démange beaucoup. » Bu sivrisinek ısırığı çok kaşınıyor.
+
+[045] boire (içmek)
+      [İ] Quelle boisson veux-tu commander ? » Hangi içeceği sipariş etmek istersin?
+      [S] L'eau du robinet est tout à fait buvable ici. » Burada musluk suyu tamamen içilebilir.
+      [E] Nous avons laissé un bon pourboire au serveur. » Garsona iyi bir bahşiş bıraktık.
+
+[046] dormir (uyumak)
+      [İ] J'ai besoin de huit heures de sommeil par nuit. » Gecede sekiz saat uykuya ihtiyacım var.
+      [S] Le bébé est déjà endormi dans son lit. » Bebek yatağında çoktan uyumuş.
+      [E] Je m'endors souvent devant la télévision. » Sık sık televizyonun karşısında uyuyakalırım.
+      [E] Les étudiants dorment dans un grand dortoir. » Öğrenciler büyük bir yatakhanede uyuyor.
+
+[047] acheter (satın almak)
+      [İ] J'ai fait tous mes achats de Noël hier. » Tüm Noel alışverişimi dün yaptım.
+      [E] L'acheteur a signé le contrat ce matin. » Alıcı sözleşmeyi bu sabah imzaladı.
+      [E] Il veut racheter l'ancienne maison de sa famille. » Ailesinin eski evini geri satın almak istiyor.
+
+[048] vendre (satmak)
+      [İ] La vente de cette maison a été très rapide. » Bu evin satışı çok hızlı oldu.
+      [S] Ce téléphone est cassé, il est invendable. » Bu telefon kırık, satılamaz.
+      [E] La vendeuse nous a donné de bons conseils. » Satıcı bize iyi tavsiyeler verdi.
+
+[049] payer (ödemek)
+      [İ] Le paiement par carte bancaire est accepté. » Banka kartıyla ödeme kabul ediliyor.
+      [İ] Il reçoit sa paye à la fin de chaque mois. » Maaşını her ayın sonunda alır.
+      [S] Le parking devant la gare est payant. » Garın önündeki otopark ücretlidir.
+      [E] Il a reçu une lettre pour une facture impayée. » Ödenmemiş bir fatura için mektup aldı.
+
+[050] coûter (mal olmak)
+      [İ] Le coût de la vie augmente chaque année. » Yaşam maliyeti her yıl artıyor.
+      [S] Réparer cette vieille voiture est trop coûteux. » Bu eski arabayı tamir etmek çok masraflı.
+
+[051] gagner (kazanmak)
+      [İ] Le gain de temps est énorme avec le train. » Trenle zaman kazancı çok büyük.
+      [S] L'équipe gagnante a reçu une coupe. » Kazanan takım bir kupa aldı.
+
+[052] perdre (kaybetmek)
+      [İ] La perte de son passeport lui pose un problème. » Pasaportunu kaybetmesi onun için bir sorun yaratıyor.
+      [S] Je suis un peu perdu dans ce nouveau quartier. » Bu yeni mahallede biraz kaybolmuş/şaşkın durumdayım.
+      [E] Dans ce jeu, le perdant paye le café. » Bu oyunda kaybeden kahveyi öder.
+
+[053] commencer (başlamak)
+      [İ] Le commencement du film est un peu lent. » Filmin başlangıcı biraz yavaş.
+      [E] Il pleut, nous devons recommencer le match demain. » Yağmur yağıyor, maça yarın yeniden başlamalıyız.
+
+[054] finir (bitirmek)
+      [İ] La fin de cette histoire est très triste. » Bu hikayenin sonu çok hüzünlü.
+      [S] Mon travail est enfin fini pour aujourd'hui. » Bugünlük işim nihayet bitti.
+      [S] L'univers semble infini quand on regarde les étoiles. » Yıldızlara bakınca evren sonsuz görünüyor.
+      [E] Peux-tu me donner la définition de ce mot ? » Bana bu kelimenin tanımını verebilir misin?
+
+[055] continuer (devam etmek)
+      [İ] La continuation des travaux est prévue en mai. » Çalışmaların devamı mayıs ayında planlanıyor.
+      [İ] Je veux connaître la suite de ce roman. » Bu romanın devamını bilmek istiyorum.
+      [S] Ce bruit continu m'empêche de dormir. » Bu sürekli gürültü uyumama engel oluyor.
+      [E] Il se plaint continuellement de son travail. » İşinden sürekli olarak şikayet ediyor.
+
+[056] arrêter (durdurmak)
+      [İ] Le bus s'arrête juste devant l'arrêt principal. » Otobüs tam ana durağın önünde duruyor.
+      [E] Le train s'est arrêté en pleine campagne. » Tren kırsalın ortasında durdu.
+      [E] Mon voisin écoute de la musique sans arrêt. » Komşum durmadan müzik dinliyor.
+
+[057] choisir (seçmek)
+      [İ] Tu as fait un excellent choix pour tes études. » Eğitimlerin için mükemmel bir seçim yaptın.
+      [S] Les mots choisis dans ce poème sont très beaux. » Bu şiirde seçilmiş kelimeler çok güzel.
+
+[058] décider (karar vermek)
+      [İ] C'est une décision difficile à prendre. » Alması zor bir karar.
+      [S] Elle est très décidée à réussir son examen. » Sınavını başarmaya çok kararlı.
+      [S] Je suis encore indécis sur la couleur du mur. » Duvarın rengi konusunda hala kararsızım.
+      [E] Ce but a été décisif pour la victoire. » Bu gol galibiyet için belirleyici oldu.
+
+[059] expliquer (açıklamak)
+      [İ] Merci pour ton explication claire et précise. » Net ve açık açıklaman için teşekkürler.
+      [S] Sa disparition reste totalement inexplicable. » Ortadan kaybolması tamamen açıklanamaz kalıyor.
+
+[060] comprendre (anlamak)
+      [İ] La compréhension orale est importante en langue. » Dilde dinlediğini anlama önemlidir.
+      [S] Ce texte est facile et très compréhensible. » Bu metin kolay ve çok anlaşılır.
+      [S] Mon professeur est toujours très compréhensif. » Öğretmenim her zaman çok anlayışlıdır.
+      [E] Il y a une totale incompréhension entre eux. » Aralarında tam bir anlayışsızlık var.
+
+[061] apprendre (öğrenmek)
+      [İ] L'apprentissage d'une langue demande de la patience. » Bir dilin öğrenimi sabır ister.
+      [E] L'apprenti travaille avec le boulanger chaque matin. » Çırak her sabah fırıncıyla birlikte çalışıyor.
+
+[062] oublier (unutmak)
+      [İ] C'est un simple oubli de ma part, pardon. » Benim tarafımdan yapılmış basit bir unutkanlık/ihmal, pardon.
+      [S] Notre voyage en Italie était inoubliable. » İtalya seyahatimiz unutulmazdı.
+      [E] Mon grand-père devient un peu oublieux avec l'âge. » Dedem yaşla birlikte biraz unutkan oluyor.
+
+[063] se souvenir (hatırlamak)
+      [İ] J'ai gardé un beau souvenir de notre rencontre. » Tanışmamızdan güzel bir anı sakladım.
+      [E] Nous avons acheté des souvenirs pour la famille. » Aile için hediyelik eşyalar satın aldık.
+
+[064] chercher (aramak)
+      [İ] La recherche scientifique avance très vite. » Bilimsel araştırma çok hızlı ilerliyor.
+      [S] C'est un appartement très recherché dans ce quartier. » Bu mahallede çok rağbet gören bir daire.
+      [E] Cette chercheuse travaille dans un laboratoire. » Bu araştırmacı bir laboratuvarda çalışıyor.
+
+[065] essayer (denemek)
+      [İ] Le premier essai n'a pas fonctionné. » İlk deneme işe yaramadı.
+      [E] La salle d'essayage est au fond du magasin. » Deneme kabini mağazanın sonundadır.
+
+[066] utiliser (kullanmak)
+      [İ] L'utilisation de ce logiciel est très simple. » Bu yazılımın kullanımı çok basittir.
+      [S] Ce dictionnaire est très utile pour les étudiants. » Bu sözlük öğrenciler için çok faydalıdır.
+      [S] Il est inutile d'insister, il a déjà décidé. » Israr etmek faydasız, kararını çoktan verdi.
+      [E] Chaque utilisateur doit créer un mot de passe. » Her kullanıcı bir şifre oluşturmalıdır.
+
+[067] aider (yardım etmek)
+      [İ] Merci beaucoup pour ton aide précieuse. » Değerli yardımın için çok teşekkür ederim.
+      [E] L'aide-soignante s'occupe des patients à l'hôpital. » Hasta bakıcı hastanede hastalarla ilgileniyor.
+
+[068] travailler (çalışmak)
+      [İ] Il cherche un travail dans le secteur informatique. » Bilişim sektöründe bir iş arıyor.
+      [S] C'est un élève sérieux et très travailleur. » Ciddi ve çok çalışkan bir öğrencidir.
+      [E] Les travailleurs de l'usine font grève aujourd'hui. » Fabrika işçileri bugün grev yapıyor.
+
+[069] jouer (oynamak, çalmak)
+      [İ] Les enfants adorent ce nouveau jeu de société. » Çocuklar bu yeni kutu oyununa bayılıyor.
+      [İ] Il a rangé tous ses jouets dans le coffre. » Tüm oyuncaklarını sandığa topladı.
+      [E] Ce joueur de tennis a gagné le tournoi. » Bu tenis oyuncusu turnuvayı kazandı.
+
+[070] chanter (şarkı söylemek)
+      [İ] Elle prend des cours de chant depuis deux ans. » İki yıldır şan dersleri alıyor.
+      [İ] J'écoute souvent cette belle chanson française. » Bu güzel Fransızca şarkıyı sık sık dinlerim.
+      [E] Ce chanteur a une voix magnifique. » Bu şarkıcının muhteşem bir sesi var.
+
+[071] regarder (bakmak, izlemek)
+      [İ] Il a un regard très doux et sincère. » Çok yumuşak ve samimi bir bakışı var.
+      [E] Les téléspectateurs aiment beaucoup cette émission. » İzleyiciler bu programı çok seviyor.
+
+[072] écouter (dinlemek)
+      [İ] L'écoute est la base d'une bonne communication. » Dinleme, iyi bir iletişimin temelidir.
+      [S] Les élèves sont très attentifs pendant le cours. » Öğrenciler ders sırasında çok dikkatliler.
+      [E] Notre professeur est toujours à l'écoute des étudiants. » Öğretmenimiz öğrencileri dinlemeye her zaman açıktır.
+
+[073] sentir (hissetmek, koklamak)
+      [İ] La joie est un sentiment très agréable. » Sevinç çok hoş bir duygudur.
+      [İ] Ce mot a plusieurs sens en français. » Bu kelimenin Fransızcada birkaç anlamı var.
+      [S] Elle est très sensible à la musique classique. » Klasik müziğe karşı çok hassastır.
+      [S] C'est une danse très sensuelle. » Çok duyusal bir danstır.
+      [E] J'ai une étrange sensation de froid. » Garip bir üşüme hissim var.
+
+[074] rire (gülmek)
+      [İ] Son rire est très communicatif. » Gülüşü çok bulaşıcıdır.
+      [S] Ce chapeau est vraiment ridicule ! » Bu şapka gerçekten gülünç!
+      [E] Elle m'a accueilli avec un grand sourire. » Beni büyük bir gülümsemeyle karşıladı.
+
+[075] pleurer (ağlamak)
+      [İ] On entendait les pleurs du bébé dans la chambre. » Odada bebeğin ağlaması duyuluyordu.
+      [E] Arrête de pleurnicher pour un petit problème ! » Küçük bir sorun için mızmızlanmayı bırak!
+
+[076] craindre (korkmak, çekinmek)
+      [İ] Il a la crainte de rater son examen. » Sınavını kaçırma korkusu/endişesi var.
+      [S] Le chat est encore craintif dans sa nouvelle maison. » Kedi yeni evinde hala ürkek.
+      [E] Tu peux parler sans crainte devant nous. » Önümüzde korkusuzca konuşabilirsin.
+
+[077] espérer (ummak)
+      [İ] Il ne faut jamais perdre espoir. » Umudu asla kaybetmemek gerekir.
+      [İ] L'espérance de vie a beaucoup augmenté. » Yaşam beklentisi/ömrü çok arttı.
+      [S] Il est désespéré depuis qu'il a perdu son travail. » İşini kaybettiğinden beri umutsuz.
+      [E] Le désespoir ne résout aucun problème. » Umutsuzluk hiçbir sorunu çözmez.
+
+[078] souhaiter (dilemek)
+      [İ] Mon plus grand souhait est de voyager dans le monde. » En büyük dileğim dünyayı gezmek.
+      [S] Il est souhaitable de réserver vos billets à l'avance. » Biletlerinizi önceden ayırtmanız arzu edilir/uygundur.
+
+[079] accepter (kabul etmek)
+      [İ] Nous attendons l'acceptation de notre dossier. » Dosyamızın kabulünü bekliyoruz.
+      [S] Ce prix est tout à fait acceptable. » Bu fiyat tamamen kabul edilebilir.
+      [S] Son comportement en classe est inacceptable. » Sınıftaki davranışı kabul edilemez.
+
+[080] refuser (reddetmek)
+      [İ] Le refus de sa demande l'a beaucoup déçu. » Talebinin reddedilmesi onu çok hayal kırıklığına uğrattı.
+
+[081] envoyer (göndermek)
+      [İ] L'envoi de ce colis prend trois jours. » Bu kolinin gönderimi üç gün sürüyor.
+      [E] Le directeur a décidé de renvoyer cet employé. » Müdür bu çalışanı kovmaya (geri göndermeye) karar verdi.
+
+[082] recevoir (almak, teslim almak)
+      [İ] La réception de l'hôtel est ouverte toute la nuit. » Otelin resepsiyonu bütün gece açıktır.
+      [İ] Gardez bien votre reçu après le paiement. » Ödemeden sonra makbuzunuzu iyi saklayın.
+      [S] Les enfants sont très réceptifs aux nouvelles langues. » Çocukların yeni dillere algısı çok açıktır.
+      [E] J'ai trouvé une excellente recette de gâteau au chocolat. » Harika bir çikolatalı kek tarifi buldum.
+
+[083] garder (saklamak, korumak)
+      [İ] Le soldat monte la garde devant le palais. » Asker sarayın önünde nöbet tutuyor.
+      [E] Le gardien de but a arrêté le ballon. » Kaleci topu kurtardı.
+
+[084] laisser (bırakmak)
+      [İ] Il y a trop de laisser-aller dans cette équipe. » Bu takımda çok fazla boşvermişlik var.
+      [E] Il ne faut pas délaisser ses amis quand on travaille beaucoup. » Çok çalışırken arkadaşlarını ihmal etmemek gerekir.
+
+[085] préparer (hazırlamak)
+      [İ] La préparation de l'examen demande beaucoup de temps. » Sınav hazırlığı çok zaman ister.
+      [S] Je suis bien préparé pour la réunion de demain. » Yarınki toplantı için iyice hazırlıklıyım.
+      [E] Les préparatifs du mariage avancent bien. » Düğün hazırlıkları iyi ilerliyor.
+
+[086] nettoyer (temizlemek)
+      [İ] Le nettoyage de la maison prend tout le samedi. » Evin temizliği tüm cumartesi gününü alıyor.
+      [S] Son écriture est très nette et facile à lire. » Yazısı çok net ve okuması kolay.
+      [E] Le nettoyeur de vitres travaille au dixième étage. » Cam temizleyicisi onuncu katta çalışıyor.
+
+[087] casser (kırmak)
+      [İ] Cette vieille voiture va finir à la casse. » Bu eski araba sonunda hurdaya gidecek.
+      [S] Mon téléphone est cassé, je dois le réparer. » Telefonum kırık, onu tamir etmeliyim.
+      [S] Attention, ce verre est très cassant ! » Dikkat et, bu bardak çok kırılgan!
+      [E] Trouver un appartement à Paris est un vrai casse-tête. » Paris'te daire bulmak tam bir baş belası / bulmaca.
+
+[088] construire (inşa etmek)
+      [İ] La construction du nouveau pont va durer deux ans. » Yeni köprünün inşaatı iki yıl sürecek.
+      [S] Il a fait une critique très constructive sur mon travail. » İşim hakkında çok yapıcı bir eleştiri yaptı.
+      [E] L'incendie a causé la destruction de la forêt. » Yangın ormanın yıkımına/yok olmasına yol açtı.
+
+[089] produire (üretmek)
+      [İ] La production d'électricité augmente en hiver. » Elektrik üretimi kışın artıyor.
+      [İ] J'achète toujours des produits frais au marché. » Pazardan her zaman taze ürünler satın alırım.
+      [S] Notre réunion de ce matin a été très productive. » Bu sabahki toplantımız çok üretkendi.
+      [E] Il est interdit de reproduire ce document sans autorisation. » İzin olmadan bu belgeyi çoğaltmak yasaktır.
+
+[090] conduire (sürmek, yönetmek)
+      [İ] Sa conduite sur la route est toujours prudente. » Yoldaki sürüşü her zaman dikkatlidir.
+      [E] Le conducteur du bus est très aimable. » Otobüs sürücüsü çok nazik.
+
+[091] suivre (takip etmek)
+      [İ] J'attends avec impatience la suite de l'histoire. » Hikayenin devamını sabırsızlıkla bekliyorum.
+      [S] Nous irons à Lyon la semaine suivante. » Sonraki hafta Lyon'a gideceğiz.
+      [E] Le chien poursuit le chat dans le jardin. » Köpek bahçede kediyi kovalıyor.
+
+[092] servir (hizmet etmek, servis yapmak)
+      [İ] Le service dans ce restaurant est impeccable. » Bu restorandaki servis kusursuzdur.
+      [S] Mon voisin est très serviable, il m'aide souvent. » Komşum çok yardımseverdir, bana sık sık yardım eder.
+      [E] Le serveur nous apporte le menu. » Garson bize menüyü getiriyor.
+
+[093] offrir (hediye etmek, sunmak)
+      [İ] J'ai reçu une belle offre d'emploi à Paris. » Paris'te güzel bir iş teklifi aldım.
+      [S] Le dessert est offert par la maison ce soir. » Tatlı bu akşam müessesenin ikramıdır.
+
+[094] montrer (göstermek)
+      [İ] J'ai regardé l'heure sur ma nouvelle montre. » Yeni kol saatimden saate baktım.
+      [E] Le professeur fait une démonstration au tableau. » Öğretmen tahtada bir kanıtlama / gösterim yapıyor.
+
+[095] cacher (saklamak)
+      [İ] Les enfants ont trouvé une bonne cachette dans le jardin. » Çocuklar bahçede iyi bir saklanma yeri buldular.
+      [S] Il y a un message caché dans cette lettre. » Bu mektupta gizli bir mesaj var.
+      [E] Les enfants jouent à cache-cache dans le parc. » Çocuklar parkta saklambaç oynuyor.
+
+[096] protéger (korumak)
+      [İ] La protection de l'environnement est essentielle. » Çevrenin korunması çok önemlidir.
+      [S] Ce père est très protecteur avec ses enfants. » Bu baba çocuklarına karşı çok koruyucudur.
+
+[097] sauver (kurtarmak)
+      [İ] Les pompiers ont réussi le sauvetage du randonneur. » İtfaiyeciler doğa yürüyüşçüsünün kurtarılmasını başardı.
+      [S] Tout le monde est rentré sain et sauf après l'orage. » Fırtınadan sonra herkes sağ salim eve döndü.
+      [E] Le médecin a été le sauveur de ce patient. » Doktor bu hastanın kurtarıcısı oldu.
+
+[098] guérir (iyileşmek, iyileştirmek)
+      [İ] Sa guérison complète a pris trois semaines. » Tamamen iyileşmesi üç hafta sürdü.
+      [S] Le patient est maintenant guéri et peut rentrer chez lui. » Hasta artık iyileşti ve evine dönebilir.
+      [S] Cette maladie était autrefois inguérissable. » Bu hastalık eskiden iyileşmezdi.
+
+[099] grandir (büyümek)
+      [İ] J'admire la grandeur de ces montagnes. » Bu dağların büyüklüğüne/ihtişamına hayranım.
+      [S] Ils habitent dans une très grande maison. » Çok büyük bir evde yaşıyorlar.
+      [E] Nous voulons agrandir notre salon l'année prochaine. » Gelecek yıl salonumuzu büyütmek istiyoruz.
+
+[100] vieillir (yaşlanmak)
+      [İ] Il profite d'une vieillesse tranquille à la campagne. » Kırsalda sakin bir yaşlılığın tadını çıkarıyor.
+      [İ] Le vieillissement de la population est un sujet important. » Nüfusun yaşlanması önemli bir konudur.
+      [S] J'aime beaucoup ce vieux film français. » Bu eski Fransız filmini çok seviyorum.
+      [E] Le vieillard marche lentement dans le parc. » Yaşlı adam parkta yavaşça yürüyor.
+
+[101] ranger (toplamak, düzenlemek)
+      [İ] J'ai besoin d'une armoire pour le rangement de mes livres. » Kitaplarımın düzenlenmesi/depolanması için bir dolaba ihtiyacım var.
+      [S] Sa chambre est toujours propre et bien rangée. » Odası her zaman temiz ve düzenli.
+      [E] Désolé pour le dérangement, je cherche juste mon sac. » Rahatsızlık için üzgünüm, sadece çantamı arıyorum.
+
+[102] balayer (süpürmek)
+      [İ] Passe-moi le balai pour nettoyer la cuisine. » Mutfağı temizlemek için bana süpürgeyi uzat.
+      [İ] Le balayage de la terrasse est terminé. » Terasın süpürülmesi bitti.
+
+[103] aspirer (süpürgeyle çekmek / içine çekmek)
+      [İ] Je passe l'aspirateur dans le salon chaque dimanche. » Her pazar salonda elektrikli süpürgeyi çalıştırırım.
+      [İ] Sa plus grande aspiration est de devenir médecin. » En büyük arzusu doktor olmaktır.
+      [E] L'air frais de la forêt facilite la respiration. » Ormanın taze havası nefes almayı kolaylaştırır.
+
+[104] repasser (ütü yapmak / tekrar geçmek)
+      [İ] Je déteste faire le repassage le week-end. » Hafta sonu ütü yapmaktan nefret ederim.
+      [S] Ta chemise est bien repassée aujourd'hui. » Gömleğin bugün güzel ütülenmiş.
+      [S] Mon pantalon est tout froissé dans la valise. » Pantolonum bavulda tamamen buruşmuş.
+      [E] Attention, le fer à repasser est très chaud ! » Dikkat et, ütü çok sıcak!
+
+[105] sécher (kurutmak, kurumak)
+      [İ] Le séchage du linge au soleil est très rapide. » Çamaşırların güneşte kuruması çok hızlıdır.
+      [İ] La sécheresse de cet été a détruit les récoltes. » Bu yazki kuraklık mahsullere zarar verdi.
+      [S] Le linge est enfin sec, je peux le plier. » Çamaşırlar nihayet kuru, onları katlayabilirim.
+      [E] J'utilise un sèche-cheveux après la douche. » Duştan sonra saç kurutma makinesi kullanırım.
+      [E] Peux-tu essuyer la table avec ce torchon ? » Masayı bu bezle silip kurulayabilir misin?
+
+[106] plier (katlamak)
+      [İ] Il y a un faux pli sur mon pantalon neuf. » Yeni pantolonumda yanlış bir kat izi var.
+      [İ] Le pliage des serviettes demande un peu de technique. » Peçetelerin katlanması biraz teknik ister.
+      [S] Nous avons acheté une table pliable pour le balcon. » Balkon için katlanabilir bir masa satın aldık.
+      [E] Il déplie la carte routière sur la table. » Yol haritasını masanın üzerine açıyor/yayıyor.
+
+[107] arroser (sulamak)
+      [İ] L'arrosage des plantes se fait tôt le matin. » Bitkilerin sulanması sabah erken saatte yapılır.
+      [E] Remplis l'arrosoir avec de l'eau fraîche. » Sulama kabını taze suyla doldur.
+
+[108] réparer (tamir etmek)
+      [İ] La réparation de la voiture va coûter cher. » Arabanın tamiri pahalıya mal olacak.
+      [S] Heureusement, cette montre est encore réparable. » Neyse ki bu saat hala tamir edilebilir.
+      [S] L'écran est cassé, les dégâts sont irréparables. » Ekran kırık, hasar onarılamaz.
+      [E] Le réparateur arrive demain matin à neuf heures. » Tamirci yarın sabah saat dokuzda geliyor.
+
+[109] jeter (atmak, çöpe atmak)
+      [İ] Il y a un beau jet d'eau au milieu du parc. » Parkın ortasında güzel bir fıskiye var.
+      [S] J'évite d'acheter des gobelets en plastique jetables. » Tek kullanımlık plastik bardak almaktan kaçınıyorum.
+      [E] Le rejet de sa demande l'a rendu triste. » Talebinin reddedilmesi onu üzdü.
+
+[110] trier (ayırmak, sınıflandırmak)
+      [İ] Le tri sélectif est obligatoire dans notre immeuble. » Binamızda geri dönüşüm ayrıştırması zorunludur.
+
+[111] se réveiller (uyanmak)
+      [İ] Mon réveil sonne tous les matins à sept heures. » Çalar saatim her sabah saat yedide çalar.
+      [S] Il est minuit et les enfants sont encore éveillés ! » Gece yarısı oldu ve çocuklar hala uyanık!
+      [E] Peux-tu me réveiller à six heures demain ? » Yarın beni saat altıda uyandırabilir misin?
+
+[112] se lever (kalkmak)
+      [İ] Nous avons admiré le lever du soleil sur la plage. » Plajda gün doğumuna hayran kaldık.
+      [E] L'élevage des moutons est courant dans cette région. » Bu bölgede koyun yetiştiriciliği yaygındır.
+
+[113] se laver (yıkanmak)
+      [İ] Ce pull nécessite un lavage à la main. » Bu kazak elde yıkama gerektiriyor.
+      [S] Ce masque en tissu est lavable en machine. » Bu kumaş maske makinede yıkanabilir.
+      [E] Lave-toi les mains dans le lavabo. » Ellerini lavaboda yıka.
+      [E] Le lave-linge est en panne depuis hier. » Çamaşır makinesi dünden beri bozuk.
+
+[114] se doucher (duş almak)
+      [İ] Je prends toujours une douche froide en été. » Yazın her zaman soğuk bir duş alırım.
+      [E] Il n'y a plus de gel douche dans la salle de bain. » Banyoda hiç duş jeli kalmamış.
+
+[115] se brosser (fırçalamak)
+      [İ] Elle cherche sa brosse à cheveux dans son sac. » Çantasında saç fırçasını arıyor.
+      [E] Le brossage des dents doit durer deux minutes. » Diş fırçalama iki dakika sürmelidir.
+      [E] N'oublie pas ta brosse à dents pour le voyage. » Yolculuk için diş fırçanı unutma.
+
+[116] se peigner / se coiffer (taranmak / saçını yapmak)
+      [İ] Il passe un coup de peigne avant de sortir. » Dışarı çıkmadan önce saçına bir tarak vuruyor.
+      [İ] J'aime beaucoup ta nouvelle coiffure ! » Yeni saç modelini çok beğendim!
+      [S] Elle est toujours parfaitement coiffée. » Saçı her zaman kusursuz yapılıdır.
+      [S] Le vent m'a complètement décoiffé. » Rüzgar saçımı tamamen dağıttı.
+      [E] Je vais chez le coiffeur demain après-midi. » Yarın öğleden sonra kuaföre gidiyorum.
+
+[117] se raser (tıraş olmak)
+      [İ] Le rasage quotidien irrite parfois la peau. » Günlük tıraş bazen cildi tahriş eder.
+      [E] Il a acheté un nouveau rasoir électrique. » Yeni bir elektrikli tıraş makinesi aldı.
+
+[118] se maquiller (makyaj yapmak)
+      [İ] Elle porte un maquillage très léger pour travailler. » Çalışmak için çok hafif bir makyaj yapıyor.
+      [S] L'actrice est déjà maquillée pour le spectacle. » Oyuncu gösteri için çoktan makyajını yapmış.
+      [E] Elle se démaquille toujours avant d'aller dormir. » Uyumadan önce her zaman makyajını siler.
+
+[119] s'habiller (giyinmek)
+      [İ] Range tes habits propres dans l'armoire. » Temiz kıyafetlerini dolaba yerleştir.
+      [S] Tu es déjà habillé ? On peut partir alors. » Çoktan giyindin mi? O zaman çıkabiliriz.
+      [E] Il fait trop chaud, je vais me déshabiller un peu. » Hava çok sıcak, biraz üzerimi çıkaracağım.
+      [E] Ce magasin est spécialisé dans l'habillement sportif. » Bu mağaza spor giyim konusunda uzmanlaşmıştır.
+
+[120] se chausser (ayakkabı giymek)
+      [İ] Ces chaussures sont très confortables pour marcher. » Bu ayakkabılar yürümek için çok rahat.
+      [S] Les enfants sont chaussés et prêts à sortir. » Çocuklar ayakkabılarını giymiş ve çıkmaya hazır.
+      [E] Merci de vous déchausser à l'entrée de la maison. » Lütfen evin girişinde ayakkabılarınızı çıkarınız.
+      [E] En hiver, je porte toujours mes chaussons chauds. » Kışın her zaman sıcak tutan panduflarımı giyerim.
+
+[121] se dépêcher (acele etmek)
+      [İ] Le journaliste a envoyé une dépêche urgente depuis Paris. » Gazeteci Paris'ten acil bir telgraf/haber gönderdi.
+      [S] Je suis désolé, je ne peux pas discuter, je suis très pressé. » Üzgünüm, sohbet edemem, çok acelem var.
+      [E] La pluie nous empêche de sortir cet après-midi. » Yağmur bu öğleden sonra dışarı çıkmamıza engel oluyor.
+
+[122] se promener (gezmek, yürüyüş yapmak)
+      [İ] Nous faisons une agréable promenade au bord du lac. » Göl kenarında keyifli bir gezinti yapıyoruz.
+      [E] Les promeneurs profitent du beau soleil d'automne. » Gezinen insanlar güzel sonbahar güneşinin tadını çıkarıyor.
+
+[123] se reposer (dinlenmek)
+      [İ] Après cet examen difficile, j'ai besoin d'un bon repos. » Bu zor sınavdan sonra iyi bir dinlenmeye ihtiyacım var.
+      [S] Ce jardin calme et vert est vraiment reposant. » Bu sakin ve yeşil bahçe gerçekten dinlendirici.
+      [E] Il pose son sac lourd sur la table de la cuisine. » Ağır çantasını mutfak masasının üzerine koyuyor.
+
+[124] s'allonger (uzanmak)
+      [S] Le chat est confortablement allongé sur le canapé. » Kedi koltuğun üzerine rahatça uzanmış.
+      [E] On a décidé d'allonger la durée des vacances d'une semaine. » Tatil süresini bir hafta uzatmaya karar verdik.
+
+[125] s'asseoir (oturmak)
+      [İ] Prenez ce siège libre près de la fenêtre. » Pencerenin yanındaki bu boş koltuğu alın.
+      [S] Les étudiants sont déjà assis dans la salle de classe. » Öğrenciler sınıfta çoktan oturmuşlar.
+
+[126] se garer (park etmek)
+      [İ] Le train arrive à la gare centrale dans dix minutes. » Tren on dakika içinde merkez gara varıyor.
+      [E] Il range sa voiture dans le garage chaque soir. » Her akşam arabasını garaja koyuyor.
+
+[127] traverser (karşıdan karşıya geçmek)
+      [İ] La traversée en bateau dure environ deux heures. » Tekneyle geçiş yaklaşık iki saat sürüyor.
+      [E] Nous marchons à travers la forêt pour rejoindre le village. » Köye ulaşmak için ormanın içinden yürüyoruz.
+
+[128] ralentir (yavaşlamak)
+      [İ] Il y a un fort ralentissement sur l'autoroute ce matin. » Bu sabah otoyolda yoğun bir yavaşlama var.
+      [S] La connexion Internet est très lente aujourd'hui. » İnternet bağlantısı bugün çok yavaş.
+      [E] Attention, il y a un ralentisseur juste devant l'école. » Dikkat et, tam okulun önünde bir hız kesici kasis var.
+
+[129] accélérer (hızlanmak)
+      [İ] L'accélération de cette voiture électrique est impressionnante. » Bu elektrikli arabanın hızlanması etkileyici.
+      [E] Le conducteur appuie doucement sur l'accélérateur. » Sürücü gaz pedalına yavaşça basıyor.
+
+[130] se coucher (yatmak)
+      [İ] Nous regardons le magnifique coucher du soleil sur la mer. » Deniz üzerindeki muhteşem gün batımını izliyoruz.
+      [S] Le bébé est couché dans son lit depuis vingt heures. » Bebek saat sekizden beri yatağında yatmış durumda.
+      [E] La mère couche doucement son enfant dans le berceau. » Anne çocuğunu yavaşça beşiğe yatırıyor.
+
+[131] pleuvoir (yağmur yağmak)
+      [İ] La pluie tombe sans arrêt depuis ce matin. » Bu sabahtan beri yağmur durmadan yağıyor.
+      [S] L'automne est souvent une saison très pluvieuse ici. » Sonbahar burada genellikle çok yağmurlu bir mevsimdir.
+      [E] N'oublie pas de prendre ton parapluie avant de sortir. » Dışarı çıkmadan önce şemsiyeni almayı unutma.
+
+[132] neiger (kar yağmak)
+      [İ] Les enfants adorent jouer dans la neige fraîche. » Çocuklar taze karda oynamaya bayılıyor.
+      [S] Les sommets des montagnes sont encore enneigés en mai. » Dağların zirveleri mayıs ayında hala karla kaplı.
+      [E] Nous avons construit un grand bonhomme de neige dans le jardin. » Bahçede büyük bir kardan adam yaptık.
+
+[133] geler (donmak)
+      [İ] Le gel d'hiver a abîmé les fleurs du balcon. » Kış ayazı balkondaki çiçeklere zarar verdi.
+      [S] Le lac est complètement gelé, on peut patiner dessus. » Göl tamamen donmuş, üzerinde paten yapılabilir.
+      [S] Un vent glacial souffle du nord aujourd'hui. » Bugün kuzeyden buz gibi bir rüzgar esiyor.
+      [E] Le soleil fait dégeler la neige sur les toits. » Güneş çatılardaki karın buzunu çözüyor.
+      [E] J'ai mis la glace dans le congélateur. » Dondurmayı derin dondurucuya koydum.
+
+[134] briller (parlamak)
+      [İ] Ce produit donne une belle brillance aux cheveux. » Bu ürün saçlara güzel bir parlaklık veriyor.
+      [S] C'est une étudiante très brillante qui réussit tous ses examens. » Tüm sınavlarını başaran çok parlak/zeki bir öğrencidir.
+
+[135] souffler (esmek, üflemek)
+      [İ] Il a couru si vite qu'il a perdu son souffle. » O kadar hızlı koştu ki nefesi kesildi.
+      [S] Après cinq étages à pied, je suis complètement essoufflé. » Yürüyerek beş kat çıktıktan sonra tamamen nefes nefese kaldım.
+      [E] Il s'essouffle rapidement quand il monte cette côte. » Bu yokuşu çıkarken çabuk nefesi kesiliyor.
+
+[136] pousser (büyümek [bitki], itmek)
+      [İ] On voit déjà les jeunes pousses vertes au printemps. » İlkbaharda genç yeşil filizler şimdiden görülüyor.
+      [E] La réunion a été repoussée à la semaine prochaine. » Toplantı gelecek haftaya ertelendi.
+
+[137] planter (dikmek, ekmek)
+      [İ] J'arrose mes plantes d'intérieur deux fois par semaine. » Ev bitkilerimi haftada iki kez sularım.
+      [İ] Cette région est célèbre pour ses plantations de thé. » Bu bölge çay tarlalarıyla ünlüdür.
+      [E] Je me suis complètement planté à mon examen de maths. » Matematik sınavımda tamamen çuvalladım.
+
+[138] polluer (kirletmek)
+      [İ] La pollution de l'air est un problème grave dans les grandes villes. » Hava kirliliği büyük şehirlerde ciddi bir sorundur.
+      [S] Cette rivière est malheureusement très polluée. » Bu nehir ne yazık ki çok kirli.
+      [S] Les vieilles voitures sont beaucoup plus polluantes. » Eski arabalar çok daha kirleticidir.
+      [E] La mairie travaille pour dépolluer le fleuve. » Belediye nehri kirlilikten temizlemek için çalışıyor.
+
+[139] recycler (geri dönüştürmek)
+      [İ] Le recyclage du papier permet de sauver des arbres. » Kağıdın geri dönüşümü ağaçları kurtarmayı sağlar.
+      [S] Cette bouteille en verre est entièrement recyclable. » Bu cam şişe tamamen geri dönüştürülebilir.
+
+[140] dépenser (harcamak)
+      [İ] Il faut faire attention à chaque dépense inutile. » Gereksiz her harcamaya dikkat etmek gerekir.
+      [S] Mon frère est très dépensier, il achète trop de vêtements. » Kardeşim çok savurgandır, çok fazla kıyafet alır.
+      [E] Nous devons réduire nos dépenses mensuelles. » Aylık giderlerimizi azaltmalıyız.
+
+[141] économiser (tasarruf etmek)
+      [İ] Faire des économies permet de voyager plus souvent. » Tasarruf yapmak daha sık seyahat etmeyi sağlar.
+      [S] Cette nouvelle voiture est très économique en carburant. » Bu yeni araba yakıt konusunda çok tasarrufludur.
+      [S] Ma grand-mère est une femme très économe. » Büyükannem çok tutumlu bir kadındır.
+      [E] Il a utilisé toutes ses économies pour acheter cet appartement. » Bu daireyi satın almak için tüm birikimini kullandı.
+
+[142] emprunter (ödünç almak)
+      [İ] Ils ont demandé un emprunt à la banque pour leur maison. » Evleri için bankadan bir kredi/borç istediler.
+      [E] L'emprunteur doit rembourser la somme chaque mois. » Borç alan kişi tutarı her ay geri ödemelidir.
+
+[143] prêter (ödünç vermek)
+      [İ] La banque a accepté notre demande de prêt immobilier. » Banka konut kredisi talebimizi kabul etti.
+      [E] Les valises sont faites, nous sommes prêts à partir ! » Bavullar hazır, yola çıkmaya hazırız!
+
+[144] rembourser (geri ödemek, iade etmek)
+      [İ] J'attends le remboursement de mon billet d'avion annulé. » İptal edilen uçak biletimin para iadesini bekliyorum.
+      [S] Ce médicament est remboursable par la sécurité sociale. » Bu ilaç sosyal güvenlik tarafından geri ödenebilir/karşılanır.
+
+[145] commander (sipariş vermek)
+      [İ] Notre commande arrivera par la poste demain matin. » Siparişimiz yarın sabah postayla gelecek.
+      [E] Où as-tu mis la télécommande de la télévision ? » Televizyonun uzaktan kumandasını nereye koydun?
+
+[146] livrer (teslim etmek)
+      [İ] La livraison à domicile est gratuite à partir de trente euros. » Otuz eurodan itibaren eve teslimat ücretsizdir.
+      [E] Le livreur vient de sonner à la porte avec ton colis. » Kurye az önce kolinle kapıyı çaldı.
+
+[147] réserver (rezervasyon yapmak, ayırmak)
+      [İ] J'ai fait une réservation pour deux personnes au restaurant. » Restoranda iki kişilik bir rezervasyon yaptım.
+      [S] Cette table est déjà réservée pour ce soir. » Bu masa bu akşam için şimdiden ayrılmış.
+      [E] Nous gardons toujours quelques bouteilles d'eau en réserve. » Yedekte/stokta her zaman birkaç şişe su tutarız.
+
+[148] annuler (iptal etmek)
+      [İ] L'annulation du concert a déçu tous les fans. » Konserin iptali tüm hayranları hayal kırıklığına uğrattı.
+      [S] Le vol de dix heures est annulé à cause du brouillard. » Saat on uçuşu sis yüzünden iptal edildi.
+      [E] Ce film était vraiment nul, je me suis ennuyé. » Bu film gerçekten berbattı, çok sıkıldım.
+
+[149] signer (imzalamak)
+      [İ] Il manque votre signature en bas de cette page. » Bu sayfanın altında imzanız eksik.
+      [E] Un sourire est souvent un signe d'amitié. » Bir gülümseme genellikle dostluk işaretidir.
+
+[150] inviter (davet etmek)
+      [İ] Merci beaucoup pour ton invitation à dîner ! » Akşam yemeği davetin için çok teşekkürler!
+      [E] Tous les invités sont arrivés à l'heure pour la fête. » Tüm davetliler parti için tam vaktinde geldi.
+
+[151] remercier (teşekkür etmek)
+      [İ] Elle a envoyé une carte de remerciement après son mariage. » Düğününden sonra bir teşekkür kartı gönderdi.
+      [S] Je suis très reconnaissant pour toute ton aide. » Tüm yardımın için çok minnettarım.
+      [E] Merci infiniment pour ce joli cadeau ! » Bu güzel hediye için sonsuz teşekkürler!
+
+[152] s'excuser (özür dilemek)
+      [İ] Il cherche toujours une excuse quand il arrive en retard. » Geç kaldığında her zaman bir bahane/özür arar.
+      [S] Son erreur est tout à fait excusable, il débute. » Hatası tamamen affedilebilir, henüz yeni başlıyor.
+      [S] Oublier l'anniversaire de sa mère est inexcusable ! » Annesinin doğum gününü unutmak affedilemez!
+      [E] Veuillez m'excuser pour ce léger retard. » Bu küçük gecikme için lütfen beni mazur görün.
+
+[153] féliciter (tebrik etmek)
+      [İ] Toutes mes félicitations pour la naissance de votre fille ! » Kızınızın doğumu için en içten tebriklerimle!
+
+[154] présenter (tanıştırmak, sunmak)
+      [İ] Sa présentation devant la classe était très claire. » Sınıf önündeki sunumu çok netti.
+      [S] Tous les élèves sont présents aujourd'hui, personne n'est absent. » Bugün tüm öğrenciler mevcut/burada, kimse yok yazılmadı.
+      [E] Permettez-moi de me présenter, je m'appelle Marc. » Kendimi tanıtmama izin verin, adım Marc.
+      [E] Ce drapeau représente notre pays. » Bu bayrak ülkemizi temsil ediyor.
+
+[155] saluer (selamlamak)
+      [İ] Il faut écrire une formule de salutation à la fin d'une lettre. » Mektubun sonunda bir selamlama ifadesi yazmak gerekir.
+      [İ] Salut Paul, comment ça va aujourd'hui ? » Selam Paul, bugün nasılsın?
+
+[156] déménager (taşınmak)
+      [İ] Notre déménagement aura lieu samedi prochain. » Taşınmamız gelecek cumartesi gerçekleşecek.
+      [E] Nous allons emménager dans notre nouvel appartement en juillet. » Temmuz ayında yeni dairemize yerleşeceğiz.
+
+[157] se marier (evlenmek)
+      [İ] Le mariage de ma sœur se passe dans un beau jardin. » Kız kardeşimin düğünü güzel bir bahçede yapılıyor.
+      [S] Ils sont mariés depuis plus de vingt ans. » Yirmi yıldan fazla süredir evliler.
+      [E] Son mari travaille comme ingénieur à Lyon. » Kocası Lyon'da mühendis olarak çalışıyor.
+
+[158] divorcer (boşanmak)
+      [İ] Leur divorce a été prononcé l'année dernière. » Boşanmaları geçen yıl resmileşti.
+      [S] Mes parents sont divorcés depuis que j'ai dix ans. » Annem ve babam ben on yaşındayken boşanmışlar.
+
+[159] naître (doğmak)
+      [İ] La naissance d'un enfant est toujours un moment magique. » Bir çocuğun doğumu her zaman büyülü bir andır.
+      [S] Je suis né à Izmir au mois de février. » Şubat ayında İzmir'de doğdum.
+      [S] Elle a un talent inné pour les langues étrangères. » Yabancı dillere doğuştan gelen bir yeteneği var.
+      [E] Écrivez votre date de naissance en haut du formulaire. » Formun üst kısmına doğum tarihinizi yazın.
+
+[160] mourir (ölmek)
+      [İ] La mort de ce grand écrivain a attristé tout le pays. » Bu büyük yazarın ölümü tüm ülkeyi üzdü.
+      [S] Les feuilles mortes tombent des arbres en automne. » Ölü (kuru) yapraklar sonbaharda ağaçlardan düşer.
+      [S] Ce serpent possède un venin mortel. » Bu yılan ölümcül bir zehre sahiptir.
+      [E] Les héros de ces légendes sont immortels. » Bu efsanelerin kahramanları ölümsüzdür.
+
+[161] s'ennuyer (sıkılmak)
+      [İ] L'ennui peut parfois stimuler l'imagination. » Can sıkıntısı bazen hayal gücünü harekete geçirebilir.
+      [S] Ce discours est vraiment trop long et ennuyeux. » Bu konuşma gerçekten çok uzun ve sıkıcı.
+      [E] Je ne veux pas t'ennuyer avec mes petits problèmes. » Küçük sorunlarımla canını sıkmak istemiyorum.
+
+[162] s'amuser (eğlenmek)
+      [İ] Ce parc d'attractions offre beaucoup d'amusement aux enfants. » Bu eğlence parkı çocuklara çok fazla eğlence sunuyor.
+      [S] C'est une histoire très amusante qui fait rire tout le monde. » Herkesi güldüren çok eğlenceli bir hikaye.
+      [E] Le clown fait des tours pour amuser le public. » Palyaço seyirciyi eğlendirmek için numaralar yapıyor.
+
+[163] se tromper (yanılmak, hata yapmak)
+      [İ] Cette publicité est une vraie tromperie pour les clients. » Bu reklam müşteriler için tam bir aldatmaca.
+      [S] Les apparences sont parfois trompeuses. » Görünüşler bazen yanıltıcıdır.
+      [E] Il ne faut jamais tromper la confiance de ses amis. » Arkadaşlarının güvenini asla boşa çıkarmamak/aldatmamak gerekir.
+
+[164] convaincre (ikna etmek)
+      [İ] Il parle avec beaucoup de conviction. » Büyük bir inançla/kanaatle konuşuyor.
+      [S] Son argument n'est pas très convaincant. » Argümanı pek ikna edici değil.
+      [S] Je suis convaincu de sa sincérité. » Samimiyetine ikna oldum.
+      [E] Elle essaie de se convaincre qu'elle a raison. » Haklı olduğuna kendini ikna etmeye çalışıyor.

@@ -1,0 +1,734 @@
+[001] être (olmak)
+      • İsim         : l'être (varlık)
+      • Ek Türev     : le bien-être (esenlik, refah)
+
+[002] avoir (sahip olmak)
+      • İsim         : l'avoir (mal varlığı / alacak)
+
+[003] faire (yapmak)
+      • İsim         : le fait (gerçek, olgu) / la fabrication (üretim)
+      • Sıfat/Zarf   : faisable (yapılabilir) / parfait(e) (mükemmel)
+      • Ek Türev     : refaire (yeniden yapmak) / défaire (bozmak, sökmek)
+
+[004] dire (söylemek)
+      • İsim         : le dicton (atasözü, deyiş) / la diction (diksiyon)
+      • Ek Türev     : interdire (yasaklamak) / prédire (tahmin etmek)
+
+[005] aller (gitmek)
+      • İsim         : l'aller (gidiş) / l'allée (yol, geçit)
+      • Ek Türev     : l'aller-retour (gidiş-dönüş)
+
+[006] voir (görmek)
+      • İsim         : la vue (görüş, manzara) / la vision (vizyon, görme)
+      • Sıfat/Zarf   : visible (görünür) / invisible (görünmez)
+      • Ek Türev     : revoir (tekrar görmek) / prévoir (öngörmek)
+
+[007] savoir (bilmek)
+      • İsim         : le savoir (bilgi, birikim) / la science (bilim)
+      • Sıfat/Zarf   : savant(e) (bilgin, alim)
+      • Ek Türev     : le savoir-faire (uzmanlık, beceri) / le savoir-vivre (görgü kuralları)
+
+[008] pouvoir (-ebilmek)
+      • İsim         : le pouvoir (güç, iktidar) / la possibilité (olasılık)
+      • Sıfat/Zarf   : possible (mümkün) / puissant(e) (güçlü)
+      • Ek Türev     : la puissance (güç, kudret)
+
+[009] vouloir (istemek)
+      • İsim         : la volonté (irade, istek)
+      • Sıfat/Zarf   : volontaire (gönüllü, kasıtlı) / involontaire (istemsiz)
+      • Ek Türev     : le/la volontaire (gönüllü kişi)
+
+[010] devoir (zorunda olmak)
+      • İsim         : le devoir (görev, ödev)
+      • Ek Türev     : les devoirs (ev ödevleri)
+
+[011] prendre (almak)
+      • İsim         : la prise (priz, ele geçirme)
+      • Sıfat/Zarf   : surpris(e) (şaşırmış)
+      • Ek Türev     : comprendre (anlamak) → la compréhension / apprendre (öğrenmek) → l'apprentissage
+
+[012] venir (gelmek)
+      • İsim         : la venue (geliş) / l'avenir (gelecek)
+      • Ek Türev     : devenir (olmak, dönüşmek) / se souvenir (hatırlamak) → le souvenir (anı)
+
+[013] partir (ayrılmak, yola çıkmak)
+      • İsim         : le départ (kalkış, ayrılış) / la partie (parça, bölüm)
+      • Sıfat/Zarf   : partiel(le) (kısmi)
+      • Ek Türev     : partager (paylaşmak) → le partage
+
+[014] arriver (varmak, ulaşmak)
+      • İsim         : l'arrivée (varış)
+
+[015] donner (vermek)
+      • İsim         : le don (bağış, yetenek) / la donnée (veri)
+      • Ek Türev     : pardonner (affetmek) → le pardon / abandonner (terk etmek)
+
+[016] parler (konuşmak)
+      • İsim         : la parole (söz, konuşma)
+      • Sıfat/Zarf   : bavard(e) (geveze - eş anlam)
+      • Ek Türev     : le haut-parleur (hoparlör)
+
+[017] aimer (sevmek)
+      • İsim         : l'amour (aşk) / l'amitié (dostluk)
+      • Sıfat/Zarf   : amoureux / amoureuse (aşık) / aimable (nazik, sevimli)
+      • Ek Türev     : l'amant(e) (sevgili)
+
+[018] croire (inanmak)
+      • İsim         : la croyance (inanç)
+      • Sıfat/Zarf   : croyable (inanılır) / incroyable (inanılmaz)
+      • Ek Türev     : le/la croyant(e) (inançlı kişi)
+
+[019] connaître (tanımak, bilmek)
+      • İsim         : la connaissance (bilgi, tanıdık)
+      • Sıfat/Zarf   : connu(e) (tanınmış, ünlü) / inconnu(e) (bilinmeyen)
+      • Ek Türev     : reconnaître (tanımak, kabul etmek) → la reconnaissance
+
+[020] vivre (yaşamak)
+      • İsim         : la vie (hayat, yaşam)
+      • Sıfat/Zarf   : vivant(e) (canlı) / vital(e) (hayati)
+      • Ek Türev     : survivre (hayatta kalmak) → la survie
+
+[021] écrire (yazmak)
+      • İsim         : l'écriture (yazı) / l'écrivain(e) (yazar)
+      • Sıfat/Zarf   : écrit(e) (yazılı)
+      • Ek Türev     : décrire (tasvir etmek) → la description / inscrire (kaydetmek) → l'inscription
+
+[022] lire (okumak)
+      • İsim         : la lecture (okuma) / le lecteur / la lectrice (okuyucu)
+      • Sıfat/Zarf   : lisible (okunaklı) / illisible (okunaksız)
+      • Ek Türev     : relire (tekrar okumak)
+
+[023] attendre (beklemek)
+      • İsim         : l'attente (bekleyiş, beklenti)
+      • Sıfat/Zarf   : inattendu(e) (beklenmedik)
+      • Ek Türev     : s'attendre à (beklemek, ummak)
+
+[024] entendre (duymak)
+      • İsim         : l'entente (anlaşma, uyum)
+      • Ek Türev     : s'entendre (anlaşmak) / le malentendu (yanlış anlaşılma)
+
+[025] changer (değiştirmek)
+      • İsim         : le changement (değişiklik)
+      • Sıfat/Zarf   : changeant(e) (değişken)
+      • Ek Türev     : échanger (takas etmek) → l'échange
+
+[026] penser (düşünmek)
+      • İsim         : la pensée (düşünce)
+      • Sıfat/Zarf   : pensif / pensive (düşünceli)
+      • Ek Türev     : le penseur (düşünür)
+
+[027] trouver (bulmak)
+      • İsim         : la trouvaille (buluş, kelepir)
+      • Sıfat/Zarf   : introuvable (bulunamaz)
+      • Ek Türev     : retrouver (tekrar bulmak / buluşmak)
+
+[028] passer (geçmek, geçirmek)
+      • İsim         : le passage (geçit) / le passé (geçmiş)
+      • Sıfat/Zarf   : passager / passagère (geçici)
+      • Ek Türev     : dépasser (aşmak, sollamak)
+
+[029] rester (kalmak)
+      • İsim         : le reste (geri kalan)
+      • Sıfat/Zarf   : restant(e) (kalan)
+      • Ek Türev     : les restes (artıklar)
+
+[030] mettre (koymak)
+      • İsim         : la mise (koyma, bahis)
+      • Ek Türev     : permettre (izin vermek) → la permission / promettre (söz vermek) → la promesse
+
+[031] tenir (tutmak)
+      • İsim         : la tenue (kıyafet, duruş)
+      • Ek Türev     : obtenir (elde etmek) / retenir (akılda tutmak)
+
+[032] porter (taşımak, giymek)
+      • İsim         : le port (liman / taşıma)
+      • Sıfat/Zarf   : portable (taşınabilir)
+      • Ek Türev     : apporter (getirmek) / emporter (götürmek)
+
+[033] demander (istemek, sormak)
+      • İsim         : la demande (talep, istek)
+      • Ek Türev     : le demandeur (talep eden)
+
+[034] répondre (cevap vermek)
+      • İsim         : la réponse (cevap)
+      • Sıfat/Zarf   : responsable (sorumlu)
+      • Ek Türev     : la responsabilité (sorumluluk)
+
+[035] ouvrir (açmak)
+      • İsim         : l'ouverture (açılış)
+      • Sıfat/Zarf   : ouvert(e) (açık)
+      • Ek Türev     : découvrir (keşfetmek) → la découverte
+
+[036] fermer (kapatmak)
+      • İsim         : la fermeture (kapanış)
+      • Sıfat/Zarf   : fermé(e) (kapalı)
+      • Ek Türev     : enfermer (kilitlemek, hapsetmek)
+
+[037] entrer (girmek)
+      • İsim         : l'entrée (giriş)
+      • Ek Türev     : rentrer (eve dönmek) → la rentrée (okul açılışı)
+
+[038] sortir (çıkmak)
+      • İsim         : la sortie (çıkış)
+      • Ek Türev     : ressortir (tekrar çıkmak / öne çıkmak)
+
+[039] monter (çıkmak, binmek)
+      • İsim         : la montée (yokuş, yükseliş)
+      • Sıfat/Zarf   : montant(e) (yükselen)
+      • Ek Türev     : démonter (sökmek) / remonter (tekrar çıkmak)
+
+[040] descendre (inmek)
+      • İsim         : la descente (iniş)
+      • Ek Türev     : les descendants (torunlar, soy)
+
+[041] tomber (düşmek)
+      • İsim         : la tombe (mezar)
+      • Ek Türev     : retomber (tekrar düşmek) / la tombée de la nuit (gece çökmesi)
+
+[042] marcher (yürümek, çalışmak)
+      • İsim         : la marche (yürüyüş, basamak)
+      • Ek Türev     : le marcheur (yürüyüşçü)
+
+[043] courir (koşmak)
+      • İsim         : la course (koşu, yarış)
+      • Ek Türev     : le coureur (koşucu) / parcourir (katetmek) → le parcours
+
+[044] manger (yemek)
+      • İsim         : le repas (eş anlam)
+      • Sıfat/Zarf   : mangeable (yenilebilir)
+      • Ek Türev     : démanger (kaşınmak)
+
+[045] boire (içmek)
+      • İsim         : la boisson (içecek)
+      • Sıfat/Zarf   : buvable (içilebilir)
+      • Ek Türev     : le pourboire (bahşiş)
+
+[046] dormir (uyumak)
+      • İsim         : le sommeil (kök değişir)
+      • Sıfat/Zarf   : endormi(e) (uyumuş)
+      • Ek Türev     : s'endormir (uyuyakalmak) / le dortoir (yatakhane)
+
+[047] acheter (satın almak)
+      • İsim         : l'achat (satın alma, alışveriş)
+      • Ek Türev     : l'acheteur / l'acheteuse (alıcı) / racheter (geri satın almak)
+
+[048] vendre (satmak)
+      • İsim         : la vente (satış)
+      • Sıfat/Zarf   : invendable (satılamaz)
+      • Ek Türev     : le vendeur / la vendeuse (satıcı)
+
+[049] payer (ödemek)
+      • İsim         : le paiement (ödeme) / la paye (maaş)
+      • Sıfat/Zarf   : payant(e) (ücretli)
+      • Ek Türev     : impayé(e) (ödenmemiş)
+
+[050] coûter (mal olmak)
+      • İsim         : le coût (maliyet)
+      • Sıfat/Zarf   : coûteux / coûteuse (pahalı, masraflı)
+
+[051] gagner (kazanmak)
+      • İsim         : le gain (kazanç)
+      • Sıfat/Zarf   : gagnant(e) (kazanan)
+
+[052] perdre (kaybetmek)
+      • İsim         : la perte (kayıp)
+      • Sıfat/Zarf   : perdu(e) (kayıp, şaşkın)
+      • Ek Türev     : le perdant (kaybeden)
+
+[053] commencer (başlamak)
+      • İsim         : le commencement (başlangıç)
+      • Ek Türev     : recommencer (yeniden başlamak)
+
+[054] finir (bitirmek)
+      • İsim         : la fin (son)
+      • Sıfat/Zarf   : fini(e) (bitmiş) / infini(e) (sonsuz)
+      • Ek Türev     : définir (tanımlamak) → la définition
+
+[055] continuer (devam etmek)
+      • İsim         : la continuation (devam) / la suite (eş anlam)
+      • Sıfat/Zarf   : continu(e) (sürekli)
+      • Ek Türev     : continuellement (sürekli olarak)
+
+[056] arrêter (durdurmak)
+      • İsim         : l'arrêt (durak, durma)
+      • Ek Türev     : s'arrêter (durmak) / sans arrêt (durmadan)
+
+[057] choisir (seçmek)
+      • İsim         : le choix (seçim)
+      • Sıfat/Zarf   : choisi(e) (seçilmiş)
+
+[058] décider (karar vermek)
+      • İsim         : la décision (karar)
+      • Sıfat/Zarf   : décidé(e) (kararlı) / indécis(e) (kararsız)
+      • Ek Türev     : décisif / décisive (belirleyici)
+
+[059] expliquer (açıklamak)
+      • İsim         : l'explication (açıklama)
+      • Sıfat/Zarf   : inexplicable (açıklanamaz)
+
+[060] comprendre (anlamak)
+      • İsim         : la compréhension (anlayış)
+      • Sıfat/Zarf   : compréhensible (anlaşılır) / compréhensif (anlayışlı)
+      • Ek Türev     : l'incompréhension (anlayışsızlık)
+
+[061] apprendre (öğrenmek)
+      • İsim         : l'apprentissage (öğrenim, çıraklık)
+      • Ek Türev     : l'apprenti(e) (çırak)
+
+[062] oublier (unutmak)
+      • İsim         : l'oubli (unutma, ihmal)
+      • Sıfat/Zarf   : inoubliable (unutulmaz)
+      • Ek Türev     : oublieux / oublieuse (unutkan)
+
+[063] se souvenir (hatırlamak)
+      • İsim         : le souvenir (anı, hatıra)
+      • Ek Türev     : les souvenirs (hediyelik eşyalar)
+
+[064] chercher (aramak)
+      • İsim         : la recherche (araştırma)
+      • Sıfat/Zarf   : recherché(e) (aranan, rağbet gören)
+      • Ek Türev     : le chercheur / la chercheuse (araştırmacı)
+
+[065] essayer (denemek)
+      • İsim         : l'essai (deneme)
+      • Ek Türev     : la salle d'essayage (deneme kabini)
+
+[066] utiliser (kullanmak)
+      • İsim         : l'utilisation (kullanım)
+      • Sıfat/Zarf   : utile (faydalı) / inutile (faydasız)
+      • Ek Türev     : l'utilisateur / l'utilisatrice (kullanıcı)
+
+[067] aider (yardım etmek)
+      • İsim         : l'aide (yardım)
+      • Ek Türev     : l'aide-soignant(e) (hasta bakıcı)
+
+[068] travailler (çalışmak)
+      • İsim         : le travail (iş, çalışma)
+      • Sıfat/Zarf   : travailleur / travailleuse (çalışkan)
+      • Ek Türev     : le/la travailleur(euse) (işçi, çalışan)
+
+[069] jouer (oynamak, çalmak)
+      • İsim         : le jeu (oyun) / le jouet (oyuncak)
+      • Ek Türev     : le joueur / la joueuse (oyuncu)
+
+[070] chanter (şarkı söylemek)
+      • İsim         : le chant (şan, şarkı söyleme) / la chanson (şarkı)
+      • Ek Türev     : le chanteur / la chanteuse (şarkıcı)
+
+[071] regarder (bakmak, izlemek)
+      • İsim         : le regard (bakış)
+      • Ek Türev     : le téléspectateur (izleyici)
+
+[072] écouter (dinlemek)
+      • İsim         : l'écoute (dinleme)
+      • Sıfat/Zarf   : attentif (yakın anlam)
+      • Ek Türev     : être à l'écoute (dinlemeye açık olmak)
+
+[073] sentir (hissetmek, koklamak)
+      • İsim         : le sentiment (duygu) / le sens (duyu, anlam)
+      • Sıfat/Zarf   : sensible (hassas) / sensuel(le) (duyusal)
+      • Ek Türev     : la sensation (his, sansasyon)
+
+[074] rire (gülmek)
+      • İsim         : le rire (gülüş, kahkaha)
+      • Sıfat/Zarf   : ridicule (gülünç)
+      • Ek Türev     : sourire (gülümsemek) → le sourire
+
+[075] pleurer (ağlamak)
+      • İsim         : les pleurs (gözyaşları, ağlama)
+      • Ek Türev     : pleurnicher (mızmızlanmak)
+
+[076] craindre (korkmak, çekinmek)
+      • İsim         : la crainte (korku, endişe)
+      • Sıfat/Zarf   : craintif / craintive (ürkek)
+      • Ek Türev     : sans crainte (korkusuzca)
+
+[077] espérer (ummak)
+      • İsim         : l'espoir (umut) / l'espérance (beklenti, umut)
+      • Sıfat/Zarf   : désespéré(e) (umutsuz)
+      • Ek Türev     : le désespoir (umutsuzluk)
+
+[078] souhaiter (dilemek)
+      • İsim         : le souhait (dilek)
+      • Sıfat/Zarf   : souhaitable (arzu edilir, uygun)
+
+[079] accepter (kabul etmek)
+      • İsim         : l'acceptation (kabul)
+      • Sıfat/Zarf   : acceptable (kabul edilebilir) / inacceptable (kabul edilemez)
+
+[080] refuser (reddetmek)
+      • İsim         : le refus (ret)
+
+[081] envoyer (göndermek)
+      • İsim         : l'envoi (gönderi)
+      • Ek Türev     : renvoyer (geri göndermek, kovmak)
+
+[082] recevoir (almak, teslim almak)
+      • İsim         : la réception (resepsiyon, kabul) / le reçu (makbuz)
+      • Sıfat/Zarf   : réceptif / réceptive (algısı açık)
+      • Ek Türev     : la recette (tarif / hasılat)
+
+[083] garder (saklamak, korumak)
+      • İsim         : la garde (nöbet, koruma)
+      • Ek Türev     : le gardien / la gardienne (bekçi, kaleci)
+
+[084] laisser (bırakmak)
+      • İsim         : le laisser-aller (boşvermişlik)
+      • Ek Türev     : délaisser (ihmal etmek)
+
+[085] préparer (hazırlamak)
+      • İsim         : la préparation (hazırlık)
+      • Sıfat/Zarf   : préparé(e) (hazırlıklı)
+      • Ek Türev     : les préparatifs (hazırlıklar)
+
+[086] nettoyer (temizlemek)
+      • İsim         : le nettoyage (temizlik)
+      • Sıfat/Zarf   : net(te) (net, temiz)
+      • Ek Türev     : le nettoyeur (temizleyici)
+
+[087] casser (kırmak)
+      • İsim         : la casse (kırılma, hurda)
+      • Sıfat/Zarf   : cassé(e) (kırık) / cassant(e) (kırılgan)
+      • Ek Türev     : le casse-tête (bulmaca, baş belası)
+
+[088] construire (inşa etmek)
+      • İsim         : la construction (inşaat, yapı)
+      • Sıfat/Zarf   : constructif / constructive (yapıcı)
+      • Ek Türev     : détruire (yıkmak) → la destruction
+
+[089] produire (üretmek)
+      • İsim         : la production (üretim) / le produit (ürün)
+      • Sıfat/Zarf   : productif / productive (üretken)
+      • Ek Türev     : reproduire (çoğaltmak) → la reproduction
+
+[090] conduire (sürmek, yönetmek)
+      • İsim         : la conduite (sürüş, davranış)
+      • Ek Türev     : le conducteur / la conductrice (sürücü)
+
+[091] suivre (takip etmek)
+      • İsim         : la suite (devam, sonuç)
+      • Sıfat/Zarf   : suivant(e) (sonraki)
+      • Ek Türev     : poursuivre (kovalamak, sürdürmek)
+
+[092] servir (hizmet etmek, servis yapmak)
+      • İsim         : le service (hizmet, servis)
+      • Sıfat/Zarf   : serviable (yardımsever)
+      • Ek Türev     : le serveur / la serveuse (garson)
+
+[093] offrir (hediye etmek, sunmak)
+      • İsim         : l'offre (teklif)
+      • Sıfat/Zarf   : offert(e) (ikram, hediye)
+
+[094] montrer (göstermek)
+      • İsim         : la montre (kol saati)
+      • Ek Türev     : démontrer (kanıtlamak) → la démonstration
+
+[095] cacher (saklamak)
+      • İsim         : la cachette (saklanma yeri)
+      • Sıfat/Zarf   : caché(e) (gizli)
+      • Ek Türev     : à cache-cache (saklambaç)
+
+[096] protéger (korumak)
+      • İsim         : la protection (koruma)
+      • Sıfat/Zarf   : protecteur / protectrice (koruyucu)
+
+[097] sauver (kurtarmak)
+      • İsim         : le sauvetage (kurtarma)
+      • Sıfat/Zarf   : sauf / sauve (sağ salim)
+      • Ek Türev     : le sauveur (kurtarıcı)
+
+[098] guérir (iyileşmek, iyileştirmek)
+      • İsim         : la guérison (iyileşme)
+      • Sıfat/Zarf   : guéri(e) (iyileşmiş) / inguérissable (iyileşmez)
+
+[099] grandir (büyümek)
+      • İsim         : la grandeur (büyüklük)
+      • Sıfat/Zarf   : grand(e) (büyük)
+      • Ek Türev     : agrandir (büyütmek) → l'agrandissement
+
+[100] vieillir (yaşlanmak)
+      • İsim         : la vieillesse (yaşlılık) / le vieillissement (yaşlanma)
+      • Sıfat/Zarf   : vieux / vieille (yaşlı, eski)
+      • Ek Türev     : le vieillard (yaşlı adam)
+
+[101] ranger (toplamak, düzenlemek)
+      • İsim         : le rangement (düzenleme, depolama)
+      • Sıfat/Zarf   : rangé(e) (toplu, düzenli)
+      • Ek Türev     : déranger (rahatsız etmek, bozmak) → le dérangement
+
+[102] balayer (süpürmek)
+      • İsim         : le balai (süpürge) / le balayage (süpürme)
+
+[103] aspirer (süpürgeyle çekmek / içine çekmek)
+      • İsim         : l'aspirateur (elektrikli süpürge) / l'aspiration (emme / arzu)
+      • Ek Türev     : respirer (nefes almak) → la respiration
+
+[104] repasser (ütü yapmak / tekrar geçmek)
+      • İsim         : le repassage (ütüleme)
+      • Sıfat/Zarf   : repassé(e) (ütülü) / froissé(e) (zıttı: buruşuk)
+      • Ek Türev     : le fer à repasser (ütü)
+
+[105] sécher (kurutmak, kurumak)
+      • İsim         : le séchage (kurutma) / la sécheresse (kuraklık)
+      • Sıfat/Zarf   : sec / sèche (kuru)
+      • Ek Türev     : le sèche-cheveux (saç kurutma makinesi) / essuyer (silerek kurulamak)
+
+[106] plier (katlamak)
+      • İsim         : le pli (kıvrım, kat izi) / le pliage (katlama)
+      • Sıfat/Zarf   : pliable (katlanabilir)
+      • Ek Türev     : déplier (açmak, yaymak)
+
+[107] arroser (sulamak)
+      • İsim         : l'arrosage (sulama)
+      • Ek Türev     : l'arrosoir (sulama kabı)
+
+[108] réparer (tamir etmek)
+      • İsim         : la réparation (tamir, onarım)
+      • Sıfat/Zarf   : réparable (tamir edilebilir) / irréparable (onarılamaz)
+      • Ek Türev     : le réparateur (tamirci)
+
+[109] jeter (atmak, çöpe atmak)
+      • İsim         : le jet (fırlatma, fıskiye)
+      • Sıfat/Zarf   : jetable (tek kullanımlık)
+      • Ek Türev     : rejeter (reddetmek, geri çevirmek) → le rejet
+
+[110] trier (ayırmak, sınıflandırmak)
+      • İsim         : le tri (ayrıştırma - le tri sélectif: geri dönüşüm)
+
+[111] se réveiller (uyanmak)
+      • İsim         : le réveil (uyanma / çalar saat)
+      • Sıfat/Zarf   : éveillé(e) (uyanık)
+      • Ek Türev     : réveiller (uyandırmak)
+
+[112] se lever (kalkmak)
+      • İsim         : le lever (kalkış / doğuş - le lever du soleil)
+      • Ek Türev     : élever (yükseltmek, yetiştirmek) → l'élevage
+
+[113] se laver (yıkanmak)
+      • İsim         : le lavage (yıkama)
+      • Sıfat/Zarf   : lavable (yıkanabilir)
+      • Ek Türev     : le lavabo (lavabo) / le lave-linge (çamaşır makinesi)
+
+[114] se doucher (duş almak)
+      • İsim         : la douche (duş)
+      • Ek Türev     : le gel douche (duş jeli)
+
+[115] se brosser (fırçalamak)
+      • İsim         : la brosse (fırça)
+      • Ek Türev     : le brossage (fırçalama) / la brosse à dents (diş fırçası)
+
+[116] se peigner / se coiffer (taranmak / saçını yapmak)
+      • İsim         : le peigne (tarak) / la coiffure (saç modeli)
+      • Sıfat/Zarf   : coiffé(e) (saçı yapılı) / décoiffé(e) (saçı dağınık)
+      • Ek Türev     : le coiffeur / la coiffeuse (kuaför)
+
+[117] se raser (tıraş olmak)
+      • İsim         : le rasage (tıraş)
+      • Ek Türev     : le rasoir (tıraş bıçağı/makinesi)
+
+[118] se maquiller (makyaj yapmak)
+      • İsim         : le maquillage (makyaj)
+      • Sıfat/Zarf   : maquillé(e) (makyajlı)
+      • Ek Türev     : se démaquiller (makyajı silmek)
+
+[119] s'habiller (giyinmek)
+      • İsim         : l'habit (kıyafet - genelde çoğul: les habits)
+      • Sıfat/Zarf   : habillé(e) (giyinik)
+      • Ek Türev     : se déshabiller (soyunmak) / l'habillement (giyim)
+
+[120] se chausser (ayakkabı giymek)
+      • İsim         : la chaussure (ayakkabı)
+      • Sıfat/Zarf   : chaussé(e) (ayakkabılı)
+      • Ek Türev     : se déchausser (ayakkabı çıkarmak) / les chaussons (terlik/panduf)
+
+[121] se dépêcher (acele etmek)
+      • İsim         : la dépêche (telgraf / acele haber)
+      • Sıfat/Zarf   : pressé(e) (eş anlam: acelesi olan)
+      • Ek Türev     : empêcher (engel olmak)
+
+[122] se promener (gezmek, yürüyüş yapmak)
+      • İsim         : la promenade (gezinti, yürüyüş)
+      • Ek Türev     : le promeneur / la promeneuse (gezinen kişi)
+
+[123] se reposer (dinlenmek)
+      • İsim         : le repos (dinlenme, istirahat)
+      • Sıfat/Zarf   : reposant(e) (dinlendirici)
+      • Ek Türev     : poser (koymak) → la pose
+
+[124] s'allonger (uzanmak)
+      • Sıfat/Zarf   : allongé(e) (uzanmış, uzun)
+      • Ek Türev     : allonger (uzatmak) → l'allongement
+
+[125] s'asseoir (oturmak)
+      • İsim         : le siège (eş anlam: koltuk)
+      • Sıfat/Zarf   : assis(e) (oturmuş)
+
+[126] se garer (park etmek)
+      • İsim         : la gare (tren garı)
+      • Ek Türev     : le garage (garaj)
+
+[127] traverser (karşıdan karşıya geçmek)
+      • İsim         : la traversée (geçiş, yolculuk)
+      • Ek Türev     : à travers (boyunca, içinden)
+
+[128] ralentir (yavaşlamak)
+      • İsim         : le ralentissement (yavaşlama)
+      • Sıfat/Zarf   : lent(e) (yavaş)
+      • Ek Türev     : le ralentisseur (hız kesici kasis)
+
+[129] accélérer (hızlanmak)
+      • İsim         : l'accélération (hızlanma)
+      • Ek Türev     : l'accélérateur (gaz pedalı)
+
+[130] se coucher (yatmak)
+      • İsim         : le coucher (yatış / batış - le coucher du soleil)
+      • Sıfat/Zarf   : couché(e) (yatmış)
+      • Ek Türev     : coucher (yatırmak)
+
+[131] pleuvoir (yağmur yağmak)
+      • İsim         : la pluie (yağmur)
+      • Sıfat/Zarf   : pluvieux / pluvieuse (yağmurlu)
+      • Ek Türev     : le parapluie (şemsiye)
+
+[132] neiger (kar yağmak)
+      • İsim         : la neige (kar)
+      • Sıfat/Zarf   : enneigé(e) (karlı, karla kaplı)
+      • Ek Türev     : le bonhomme de neige (kardan adam)
+
+[133] geler (donmak)
+      • İsim         : le gel (don, ayaz)
+      • Sıfat/Zarf   : gelé(e) (donmuş) / glacial(e) (buz gibi)
+      • Ek Türev     : dégeler (buzu çözülmek) / le congélateur (derin dondurucu)
+
+[134] briller (parlamak)
+      • İsim         : la brillance (parlaklık)
+      • Sıfat/Zarf   : brillant(e) (parlak / zeki)
+
+[135] souffler (esmek, üflemek)
+      • İsim         : le souffle (nefes, esinti)
+      • Sıfat/Zarf   : essoufflé(e) (nefes nefese kalmış)
+      • Ek Türev     : s'essouffler (nefesi kesilmek)
+
+[136] pousser (büyümek [bitki], itmek)
+      • İsim         : la pousse (filiz, büyüme)
+      • Ek Türev     : repousser (geri itmek / ertelemek)
+
+[137] planter (dikmek, ekmek)
+      • İsim         : la plante (bitki) / la plantation (ekim, tarla)
+      • Ek Türev     : se planter (argo: çuvallamak, yanılmak)
+
+[138] polluer (kirletmek)
+      • İsim         : la pollution (kirlilik)
+      • Sıfat/Zarf   : pollué(e) (kirli) / polluant(e) (kirletici)
+      • Ek Türev     : dépolluer (kirliliği temizlemek)
+
+[139] recycler (geri dönüştürmek)
+      • İsim         : le recyclage (geri dönüşüm)
+      • Sıfat/Zarf   : recyclable (geri dönüştürülebilir)
+
+[140] dépenser (harcamak)
+      • İsim         : la dépense (harcama, masraf)
+      • Sıfat/Zarf   : dépensier / dépensière (savurgan)
+      • Ek Türev     : les dépenses (giderler)
+
+[141] économiser (tasarruf etmek)
+      • İsim         : l'économie (ekonomi, tasarruf)
+      • Sıfat/Zarf   : économique (ekonomik, tasarruflu) / économe (tutumlu)
+      • Ek Türev     : les économies (birikim)
+
+[142] emprunter (ödünç almak)
+      • İsim         : l'emprunt (borç, kredi, ödünç)
+      • Ek Türev     : l'emprunteur (borç alan)
+
+[143] prêter (ödünç vermek)
+      • İsim         : le prêt (kredi, ödünç)
+      • Ek Türev     : être prêt(e) (dikkat: hazır olmak)
+
+[144] rembourser (geri ödemek, iade etmek)
+      • İsim         : le remboursement (geri ödeme, para iadesi)
+      • Sıfat/Zarf   : remboursable (iade edilebilir)
+
+[145] commander (sipariş vermek)
+      • İsim         : la commande (sipariş, kumanda)
+      • Ek Türev     : la télécommande (uzaktan kumanda)
+
+[146] livrer (teslim etmek)
+      • İsim         : la livraison (teslimat)
+      • Ek Türev     : le livreur / la livreuse (kurye)
+
+[147] réserver (rezervasyon yapmak, ayırmak)
+      • İsim         : la réservation (rezervasyon)
+      • Sıfat/Zarf   : réservé(e) (ayrılmış / içine kapanık)
+      • Ek Türev     : la réserve (yedek, stok)
+
+[148] annuler (iptal etmek)
+      • İsim         : l'annulation (iptal)
+      • Sıfat/Zarf   : annulé(e) (iptal edilmiş)
+      • Ek Türev     : nul(le) (sıfır / berbat)
+
+[149] signer (imzalamak)
+      • İsim         : la signature (imza)
+      • Ek Türev     : le signe (işaret)
+
+[150] inviter (davet etmek)
+      • İsim         : l'invitation (davet, davetiye)
+      • Ek Türev     : l'invité(e) (davetli, misafir)
+
+[151] remercier (teşekkür etmek)
+      • İsim         : le remerciement (teşekkür)
+      • Sıfat/Zarf   : reconnaissant(e) (eş anlam: minnettar)
+      • Ek Türev     : merci (teşekkürler)
+
+[152] s'excuser (özür dilemek)
+      • İsim         : l'excuse (özür, bahane)
+      • Sıfat/Zarf   : excusable (affedilebilir) / inexcusable (affedilemez)
+      • Ek Türev     : excuser (affetmek, mazur görmek)
+
+[153] féliciter (tebrik etmek)
+      • İsim         : les félicitations (tebrikler)
+
+[154] présenter (tanıştırmak, sunmak)
+      • İsim         : la présentation (sunum, tanıtım)
+      • Sıfat/Zarf   : présent(e) (mevcut, orada bulunan)
+      • Ek Türev     : se présenter (kendini tanıtmak) / représenter (temsil etmek)
+
+[155] saluer (selamlamak)
+      • İsim         : la salutation (selamlama) / le salut (selam / kurtuluş)
+
+[156] déménager (taşınmak)
+      • İsim         : le déménagement (taşınma)
+      • Ek Türev     : emménager (yeni eve yerleşmek)
+
+[157] se marier (evlenmek)
+      • İsim         : le mariage (evlilik, düğün)
+      • Sıfat/Zarf   : marié(e) (evli)
+      • Ek Türev     : le mari (koca)
+
+[158] divorcer (boşanmak)
+      • İsim         : le divorce (boşanma)
+      • Sıfat/Zarf   : divorcé(e) (boşanmış)
+
+[159] naître (doğmak)
+      • İsim         : la naissance (doğum)
+      • Sıfat/Zarf   : né(e) (doğmuş) / inné(e) (doğuştan gelen)
+      • Ek Türev     : la date de naissance (doğum tarihi)
+
+[160] mourir (ölmek)
+      • İsim         : la mort (ölüm)
+      • Sıfat/Zarf   : mort(e) (ölü) / mortel(le) (ölümcül)
+      • Ek Türev     : immortel(le) (ölümsüz)
+
+[161] s'ennuyer (sıkılmak)
+      • İsim         : l'ennui (can sıkıntısı, dert)
+      • Sıfat/Zarf   : ennuyeux / ennuyeuse (sıkıcı)
+      • Ek Türev     : ennuyer (canını sıkmak)
+
+[162] s'amuser (eğlenmek)
+      • İsim         : l'amusement (eğlence)
+      • Sıfat/Zarf   : amusant(e) (eğlenceli)
+      • Ek Türev     : amuser (eğlendirmek)
+
+[163] se tromper (yanılmak, hata yapmak)
+      • İsim         : la tromperie (aldatma, hile)
+      • Sıfat/Zarf   : trompeur / trompeuse (yanıltıcı)
+      • Ek Türev     : tromper (aldatmak)
