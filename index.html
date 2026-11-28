@@ -220,15 +220,37 @@ textarea.json{width:100%;min-height:140px;font-family:ui-monospace,Menlo,monospa
 @keyframes nudge{0%,100%{translate:0 0}50%{translate:0 8px}}
 .inst.top .arrow{animation-name:nudgeup}
 @keyframes nudgeup{0%,100%{translate:0 0}50%{translate:0 -8px}}
+
+/* ---------- écran d'ouverture & signature */
+#splash{position:fixed;inset:0;z-index:100;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .5s ease, visibility .5s}
+#splash.out{opacity:0;visibility:hidden}
+#splash .mark{width:92px;height:92px;border-radius:24px;background:var(--bord);color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--serif);font-size:44px;line-height:1;box-shadow:0 18px 40px -22px rgba(109,27,43,.7);animation:rise .7s ease both}
+#splash .mark i{display:block;width:34px;height:2px;background:var(--cream);margin-top:7px;opacity:.9}
+#splash .name{font-family:var(--serif);font-size:30px;color:var(--bord);margin-top:22px;letter-spacing:-.01em;animation:rise .7s .08s ease both}
+#splash .name em{color:var(--ink);font-style:italic;font-weight:400}
+#splash .sub{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:8px;animation:rise .7s .14s ease both}
+#splash .credit{position:absolute;bottom:calc(34px + env(safe-area-inset-bottom));font-family:var(--serif);font-style:italic;font-size:15px;color:var(--muted);animation:fade 1s .3s ease both}
+#splash .credit b{font-style:normal;font-weight:500;color:var(--ink)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#splash *{animation:none!important}#splash{transition:none}}
+.credit-foot{text-align:center;margin:48px 0 0;font-family:var(--serif);font-style:italic;font-size:14px;color:var(--muted)}
+.credit-foot b{font-style:normal;font-weight:500;color:var(--ink2)}
 </style>
 </head>
 <body>
+<div id="splash" aria-hidden="true">
+  <div class="mark">Fr<i></i></div>
+  <div class="name">Fran<em>ç</em>ais</div>
+  <div class="sub">carnet personnel</div>
+  <div class="credit">Une production d'<b>Ateş Tokhay</b></div>
+</div>
 <div class="wrap">
   <header class="top">
     <div class="brand" data-go="accueil">Fran<i>ç</i>ais<small>carnet personnel</small></div>
     <nav class="tabs" id="tabs"></nav>
   </header>
   <main id="app"><p class="muted">Chargement…</p></main>
+  <footer class="credit-foot">Une production d'<b>Ateş Tokhay</b></footer>
 </div>
 <div class="bottomnav" id="bnav"></div>
 <div id="layer"></div>
@@ -1027,7 +1049,7 @@ const Install = {
     if (!this.canShow()) return;
     const m = lsGet("francais.v1.install", {});
     if (m.never || (m.later && now() - m.later < 3*DAY)) return;
-    setTimeout(() => { if (!$("#layer").children.length && view !== "session") this.show(); }, 1200);
+    setTimeout(() => { if (!$("#layer").children.length && view !== "session") this.show(); }, 2400);
   },
   show(){
     const e = this.env();
@@ -1081,6 +1103,12 @@ window.addEventListener("appinstalled", () => { lsSet("francais.v1.install", { n
 
 /* ---------------------------------------------------------------- démarrage */
 function renderError(app){ app.innerHTML = `<div class="empty"><h3>Le dictionnaire de base n'a pas pu être chargé.</h3><p>Rechargez la page. Vos propres mots et votre progression restent enregistrés.</p></div>`; }
+const SPLASH_T0 = performance.now();
+function hideSplash(){
+  const el = document.getElementById("splash"); if (!el) return;
+  const wait = Math.max(0, 1300 - (performance.now() - SPLASH_T0));   // au moins ~1,3 s, puis fondu
+  setTimeout(() => { el.classList.add("out"); setTimeout(() => el.remove(), 600); }, wait);
+}
 async function boot(){
   render();
   try {
@@ -1089,7 +1117,7 @@ async function boot(){
     SEED = data.cards; SEEDMAP = {}; SEED.forEach((c,i) => { SEEDMAP[c.id] = c; SEEDORDER[c.id] = i; });
   } catch(e){ console.error(e); view = "erreur"; }
   seedReady = true; touched();
-  route(); render();
+  route(); render(); hideSplash();
   Sync.init(); initTTS(); Install.auto();
 }
 boot();
