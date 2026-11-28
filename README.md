@@ -19,3 +19,8 @@ Je ne savais pas öğrenme aşamasına döndürür. 14 gün ve üstü = « acqui
 
 Kullanıcı verisi (düzenlemeler, eklenen kelimeler, ilerleme) tarayıcıda ve Claude artifact veritabanında
 saklanır; İstatistik sayfasından JSON olarak dışa/içe aktarılabilir.
+
+## Telefona kurmak (PWA)
+GitHub Pages'te yayınlanır: repo → Settings → Pages → Branch `main` / root.
+Sonra iPhone'da Safari ile `https://atestokhay.github.io/francais/` adresini aç → Paylaş → **Ana Ekrana Ekle**.
+Uygulama tam ekran ve çevrimdışı açılır; veriler o cihazda saklanır (İstatistik → Exporter ile yedek al).
