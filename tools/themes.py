@@ -86,8 +86,8 @@ def apply(cards):
     for c in cards:
         th = out.get(c["id"]) or rule(c)
         if th: c["th"] = th
-        if not c["ex"] and c["id"] in EXS: c["ex"] = [EXS[c["id"]]]
         else: miss += 1
+        if not c["ex"] and c["id"] in EXS: c["ex"] = [EXS[c["id"]]]
     return miss
 
 
