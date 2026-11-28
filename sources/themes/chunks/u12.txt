@@ -1,0 +1,300 @@
+fl-chaleureusement-adv|chaleureusement|sıcak bir şekilde|E
+fl-materiellement-adv|matériellement|maddi olarak; fiilen|E
+fl-periodiquement-adv|périodiquement|dönemsel olarak|E
+fl-decortiquer-ver|décortiquer|kabuğunu soymak; didik didik incelemek|E
+fl-le-deficit-nom|le déficit|açık (bütçe)|E
+fl-la-perturbation-nom|la perturbation|aksama, bozulma|E
+fl-l-ambulancier-l-ambulanciere-nom|l'ambulancier / l'ambulancière|ambulans görevlisi|E
+fl-la-berline-nom|la berline|sedan (araba)|E
+fl-la-collectivite-nom|la collectivité|topluluk; yerel yönetim|E
+fl-le-pointille-nom|le pointillé|noktalı çizgi|E
+fl-defaillant-adj|défaillant|zayıf, aksayan|E
+fl-devastateur-adj|dévastateur|yıkıcı|E
+fl-retravailler-ver|retravailler|yeniden üzerinde çalışmak|E
+fl-terminal-adj|terminal|son (classe terminale: lise son sınıf) (le te|E
+fl-athletique-adj|athlétique|atletik|E
+fl-atmospherique-adj|atmosphérique|atmosferik|E
+fl-la-desillusion-nom|la désillusion|hayal kırıklığı|E
+fl-la-conjoncture-nom|la conjoncture|konjonktür, durum|E
+fl-l-idealiste-nom|l'idéaliste|idealist|E
+fl-scientifiquement-adv|scientifiquement|bilimsel olarak|E
+fl-adjurer-ver|adjurer|yalvarmak|E
+fl-la-deformation-nom|la déformation|biçim bozulması (déformation professionnelle)|E
+fl-impatiemment-adv|impatiemment|sabırsızlıkla|E
+fl-prealable-adj|préalable|önceden yapılan (au préalable: önceden)|E
+fl-consciemment-adv|consciemment|bilinçli olarak|E
+fl-le-manifeste-nom|le manifeste|bildiri, manifesto (sıfat: açık)|E
+fl-vacciner-ver|vacciner|aşılamak|E
+fl-florissant-adj|florissant|gelişen, parlak|E
+fl-l-infiltration-nom|l'infiltration|sızma|E
+fl-la-qualification-nom|la qualification|nitelik; yeterlilik; eleme|E
+fl-residentiel-adj|résidentiel|konut (quartier résidentiel)|E
+fl-attachant-adj|attachant|sevimli, bağlanılan|E
+fl-se-familiariser-ver|se familiariser|alışmak, tanımak (se familiariser avec)|E
+fl-prematurement-adv|prématurément|vakitsiz, erken|E
+fl-recenser-ver|recenser|sayım yapmak|E
+fl-le-boom-nom|le boom|patlama (ekonomik), hızlı artış|E
+fl-deca-adv|deçà|(en deçà de: berisinde, altında)|E
+fl-l-extraction-nom|l'extraction|çıkarma (maden)|E
+fl-gracieusement-adv|gracieusement|zarafetle; ücretsiz|E
+fl-le-podium-nom|le podium|kürsü, podyum|E
+fl-le-promoteur-la-promotrice-nom|le promoteur / la promotrice|müteahhit, yatırımcı; destekleyici|E
+fl-resorber-ver|résorber|emmek, gidermek|E
+fl-l-accompagnement-nom|l'accompagnement|eşlik; garnitür|E
+fl-flamand-adj|flamand|Flaman|E
+fl-nocif-adj|nocif|zararlı|E
+fl-representatif-adj|représentatif|temsilî|E
+fl-l-exhibition-nom|l'exhibition|teşhir, gösteri|E
+fl-expressif-adj|expressif|anlamlı, etkileyici|E
+fl-homogene-adj|homogène|türdeş|E
+fl-le-catholicisme-nom|le catholicisme|Katoliklik|E
+fl-centrer-ver|centrer|ortalamak; odaklamak|E
+fl-le-saladier-nom|le saladier|salata kâsesi|E
+fl-s-abonner-ver|s'abonner|abone olmak|E
+fl-concretement-adv|concrètement|somut olarak|E
+fl-puritain-adj|puritain|püriten|E
+fl-brillamment-adv|brillamment|parlak biçimde|E
+fl-le-chamois-nom|le chamois|dağ keçisi; güderi|E
+fl-fondamentalement-adv|fondamentalement|temelde|E
+fl-huitieme-adj|huitième|sekizinci|E
+fl-incontestable-adj|incontestable|tartışılmaz|E
+fl-l-harmonica-nom|l'harmonica|armonika|E
+fl-ministeriel-adj|ministériel|bakanlığa ait|E
+fl-l-apogee-nom|l'apogée|doruk|E
+fl-le-cocotier-nom|le cocotier|hindistan cevizi ağacı|E
+fl-intransigeant-adj|intransigeant|uzlaşmaz|E
+fl-preparatoire-adj|préparatoire|hazırlık (classe préparatoire)|E
+fl-reinventer-ver|réinventer|yeniden icat etmek|E
+fl-la-retombee-nom|la retombée|serpinti; sonuç, etki|E
+fl-le-resident-la-residente-nom|le résident / la résidente|ikamet eden|E
+fl-le-couchage-nom|le couchage|yatak takımı (sac de couchage: uyku tulumu)|E
+fl-l-hemisphere-nom|l'hémisphère|yarıküre|E
+fl-l-arrachement-nom|l'arrachement|kopuş, ayrılık acısı|E
+fl-conditionner-ver|conditionner|şartlandırmak; ambalajlamak|E
+fl-exorbitant-adj|exorbitant|fahiş|E
+fl-influer-ver|influer|etkilemek (influer sur)|E
+fl-l-interim-nom|l'intérim|vekâlet; geçici iş|E
+fl-la-meprise-nom|la méprise|yanılgı, karıştırma|E
+fl-le-rabais-nom|le rabais|indirim|E
+fl-l-archeologie-nom|l'archéologie|arkeoloji|E
+fl-inversement-adv|inversement|tersine|E
+fl-le-troc-nom|le troc|takas|E
+fl-energetique-adj|énergétique|enerjiye ait|E
+fl-l-abonne-l-abonnee-nom|l'abonné / l'abonnée|abone|E
+fl-l-allumage-nom|l'allumage|ateşleme, kontak|E
+fl-le-narrateur-la-narratrice-nom|le narrateur / la narratrice|anlatıcı|E
+fl-pedagogique-adj|pédagogique|pedagojik, eğitsel|E
+fl-l-innovation-nom|l'innovation|yenilik|E
+fl-raffiner-ver|raffiner|arıtmak (raffiné: zarif, rafine)|E
+fl-feodal-adj|féodal|feodal|E
+fl-parachuter-ver|parachuter|paraşütle atmak; (konuşma dili) tepeden atama|E
+fl-le-vandalisme-nom|le vandalisme|vandalizm|E
+fl-emailler-ver|émailler|mineyle kaplamak; serpiştirmek|E
+fl-coder-ver|coder|kodlamak|E
+fl-deconnecter-ver|déconnecter|bağlantıyı kesmek|E
+fl-l-euphemisme-nom|l'euphémisme|örtmece|E
+fl-preventif-adj|préventif|önleyici|E
+fl-aristocratique-adj|aristocratique|aristokratik|E
+fl-empieter-ver|empiéter|tecavüz etmek (sınıra) (empiéter sur)|E
+fl-handicaper-ver|handicaper|dezavantajlı duruma sokmak|E
+fl-monetaire-adj|monétaire|parasal|E
+fl-la-rarete-nom|la rareté|nadirlik|E
+fl-le-cancan-nom|le cancan|dedikodu; kankan dansı|E
+fl-le-nickel-nom|le nickel|nikel (sıfat, konuşma dili: tertemiz)|E
+fl-l-opposant-l-opposante-nom|l'opposant / l'opposante|muhalif|E
+fl-le-safari-nom|le safari|safari|E
+fl-editer-ver|éditer|yayımlamak; düzenlemek (metin)|E
+fl-communement-adv|communément|genellikle, yaygın olarak|E
+fl-cotier-adj|côtier|kıyı (sıfat)|E
+fl-fonde-adj|fondé|temelli, haklı (fondé de pouvoir: yetkili)|E
+fl-le-fuseau-nom|le fuseau|iğ; dar pantolon (fuseau horaire: saat dilimi|E
+fl-pervertir-ver|pervertir|ahlakını bozmak|E
+fl-zebrer-ver|zébrer|çizgilerle kaplamak|E
+fl-incalculable-adj|incalculable|hesaplanamaz|E
+fl-la-cantatrice-nom|la cantatrice|opera şarkıcısı (kadın)|E
+fl-vehiculer-ver|véhiculer|taşımak, aktarmak|E
+fl-la-brimade-nom|la brimade|zorbalık, eziyet|E
+fl-la-feve-nom|la fève|bakla; galette des rois'daki figür|E
+fl-le-racket-nom|le racket|haraç|E
+fl-divertissant-adj|divertissant|eğlendirici|E
+fl-la-substitution-nom|la substitution|yerine koyma|E
+fl-architectural-adj|architectural|mimari|E
+fl-consecutif-adj|consécutif|ardışık; -den kaynaklanan|E
+fl-memoriser-ver|mémoriser|ezberlemek|E
+fl-transversal-adj|transversal|enine; disiplinlerarası|E
+fl-petrolier-adj|pétrolier|petrole ait (le pétrolier: tanker)|E
+fl-la-complainte-nom|la complainte|ağıt|E
+fl-la-delinquance-nom|la délinquance|suçluluk|E
+fl-le-colloque-nom|le colloque|sempozyum|E
+fl-irreductible-adj|irréductible|indirgenemez; boyun eğmez|E
+fl-le-magnetoscope-nom|le magnétoscope|video kaset oynatıcı|E
+fl-le-pourtour-nom|le pourtour|çevre, kenar|E
+fl-unifier-ver|unifier|birleştirmek|E
+fl-le-neurone-nom|le neurone|nöron|E
+fl-la-savane-nom|la savane|savan|E
+fl-vieillot-adj|vieillot|demode, eski moda|E
+fl-la-multiplication-nom|la multiplication|çarpma; çoğalma|E
+fl-le-reperage-nom|le repérage|yer tespiti, keşif (çekim)|E
+fl-eplore-adj|éploré|gözü yaşlı|E
+fl-environnant-adj|environnant|çevredeki|E
+fl-le-soja-nom|le soja|soya|E
+fl-la-suppression-nom|la suppression|kaldırma, silme|E
+fl-rafraichissant-adj|rafraîchissant|serinletici|E
+fl-remarquablement-adv|remarquablement|dikkat çekecek kadar|E
+fl-revoltant-adj|révoltant|iğrenç, isyan ettirici|E
+fl-le-semis-nom|le semis|ekim; fide|E
+fl-l-avant-gout-nom|l'avant-goût|ön tadımlık, fikir|E
+fl-la-madeleine-nom|la madeleine|madlen (kek)|E
+fl-la-marelle-nom|la marelle|seksek|E
+fl-la-prospection-nom|la prospection|araştırma (maden); müşteri arama|E
+fl-l-anticipation-nom|l'anticipation|öngörü (roman d'anticipation: bilimkurgu)|E
+fl-le-negociant-la-negociante-nom|le négociant / la négociante|tüccar|E
+fl-cosmopolite-adj|cosmopolite|kozmopolit|E
+fl-hypothequer-ver|hypothéquer|ipotek etmek; tehlikeye atmak|E
+fl-omnipresent-adj|omniprésent|her yerde var olan|E
+fl-bouquiner-ver|bouquiner|(konuşma dili) kitap okumak|E
+fl-l-exportation-nom|l'exportation|ihracat|E
+fl-la-fronde-nom|la fronde|sapan; isyan|E
+fl-thermique-adj|thermique|ısıl|E
+fl-la-vidange-nom|la vidange|boşaltma; yağ değişimi (araba)|E
+fl-l-asperite-nom|l'aspérité|pürüz|E
+fl-la-degustation-nom|la dégustation|tadım|E
+fl-generer-ver|générer|üretmek, oluşturmak|E
+fl-l-oubliette-nom|l'oubliette|zindan (tomber aux oubliettes: unutulup gitme|E
+fl-proner-ver|prôner|savunmak, övmek|E
+fl-proliferer-ver|proliférer|çoğalmak, yayılmak|E
+fl-scandinave-adj|scandinave|İskandinav|E
+fl-la-visibilite-nom|la visibilité|görüş mesafesi; görünürlük|E
+fl-adroitement-adv|adroitement|beceriyle|E
+fl-le-fast-food-nom|le fast-food|fast food|E
+fl-incommoder-ver|incommoder|rahatsız etmek|E
+fl-le-jongleur-la-jongleuse-nom|le jongleur / la jongleuse|hokkabaz|E
+fl-moleculaire-adj|moléculaire|moleküler|E
+fl-demoraliser-ver|démoraliser|moralini bozmak|E
+fl-la-ponction-nom|la ponction|ponksiyon; kesinti|E
+fl-rallonger-ver|rallonger|uzatmak (la rallonge: uzatma kablosu)|E
+fl-reapprendre-ver|réapprendre|yeniden öğrenmek|E
+fl-le-suivi-nom|le suivi|takip|E
+fl-l-alcoolisme-nom|l'alcoolisme|alkolizm|E
+fl-le-canular-nom|le canular|şaka, eşek şakası|E
+fl-le-capteur-nom|le capteur|sensör, algılayıcı|E
+fl-se-costumer-ver|se costumer|kostüm giymek (costumé: kostümlü)|E
+fl-errone-adj|erroné|hatalı|E
+fl-indeniable-adj|indéniable|inkâr edilemez|E
+fl-le-tempo-nom|le tempo|tempo|E
+fl-viable-adj|viable|yaşayabilir; uygulanabilir|E
+fl-decaler-ver|décaler|kaydırmak, ertelemek (décalé: aykırı)|E
+fl-ferroviaire-adj|ferroviaire|demiryolu (sıfat)|E
+fl-irrationnel-adj|irrationnel|akıl dışı|E
+fl-la-schizophrenie-nom|la schizophrénie|şizofreni|E
+fl-pianoter-ver|pianoter|parmaklarıyla tıklatmak; klavyede yazmak|E
+fl-le-combustible-nom|le combustible|yakıt|E
+fl-dependant-adj|dépendant|bağımlı|E
+fl-le-fossile-nom|le fossile|fosil (énergie fossile)|E
+fl-legislatif-adj|législatif|yasama (élections législatives)|E
+fl-le-marketing-nom|le marketing|pazarlama|E
+fl-l-utopie-nom|l'utopie|ütopya|E
+fl-la-canalisation-nom|la canalisation|boru hattı|E
+fl-degradant-adj|dégradant|onur kırıcı|E
+fl-le-scarabee-nom|le scarabée|bok böceği, kınkanatlı|E
+fl-assouplir-ver|assouplir|esnetmek, yumuşatmak|E
+fl-le-physicien-la-physicienne-nom|le physicien / la physicienne|fizikçi|E
+fl-la-repercussion-nom|la répercussion|yansıma, sonuç|E
+fl-l-inhibition-nom|l'inhibition|ketlenme|E
+fl-le-show-nom|le show|şov|E
+fl-cibler-ver|cibler|hedeflemek|E
+fl-l-enchanteur-l-enchanteresse-nom|l'enchanteur / l'enchanteresse|büyücü (sıfat: büyüleyici)|E
+fl-l-humanisme-nom|l'humanisme|hümanizm|E
+fl-la-modalite-nom|la modalité|yöntem, koşul (modalités de paiement)|E
+fl-vieillissant-adj|vieillissant|yaşlanan|E
+fl-immensement-adv|immensément|son derece|E
+fl-la-luminosite-nom|la luminosité|parlaklık, ışık|E
+fl-le-postier-la-postiere-nom|le postier / la postière|postacı (memur)|E
+fl-baliser-ver|baliser|işaretlemek (parkur); (argo) korkmak|E
+fl-financierement-adv|financièrement|maddi olarak|E
+fl-matrimonial-adj|matrimonial|evliliğe ait (agence matrimoniale)|E
+fl-ecologique-adj|écologique|ekolojik, çevre dostu|E
+fl-allouer-ver|allouer|tahsis etmek|E
+fl-divergent-adj|divergent|farklı, ayrışan|E
+fl-le-philtre-nom|le philtre|iksir (aşk)|E
+fl-communautaire-adj|communautaire|topluluğa ait; AB'ye ait|E
+fl-le-calembour-nom|le calembour|kelime oyunu, cinas|E
+fl-desesperant-adj|désespérant|umutsuzluğa düşüren|E
+fl-l-imagerie-nom|l'imagerie|görüntüleme (imagerie médicale)|E
+fl-synchroniser-ver|synchroniser|senkronize etmek|E
+fl-disseminer-ver|disséminer|dağıtmak, serpiştirmek|E
+fl-l-emprisonnement-nom|l'emprisonnement|hapis|E
+fl-le-metrage-nom|le métrage|uzunluk (court-métrage: kısa film)|E
+fl-le-saphir-nom|le saphir|safir|E
+fl-subvenir-ver|subvenir|karşılamak (subvenir aux besoins)|E
+fl-volcanique-adj|volcanique|volkanik|E
+fl-la-filiation-nom|la filiation|soy bağı|E
+fl-le-generique-nom|le générique|jenerik (film) (sıfat: jenerik ilaç)|E
+fl-le-quota-nom|le quota|kota|E
+fl-idyllique-adj|idyllique|cennet gibi, idilik|E
+fl-la-legislation-nom|la législation|mevzuat|E
+fl-obsessionnel-adj|obsessionnel|takıntılı|E
+fl-l-allegorie-nom|l'allégorie|alegori|E
+fl-la-garderie-nom|la garderie|kreş|E
+fl-le-refroidissement-nom|le refroidissement|soğuma|E
+fl-academique-adj|académique|akademik|E
+fl-le-devis-nom|le devis|fiyat teklifi, keşif|E
+fl-fantaisiste-adj|fantaisiste|hayal ürünü, uydurma|E
+fl-le-verglas-nom|le verglas|yolda buzlanma|E
+fl-le-contre-courant-nom|le contre-courant|ters akıntı (à contre-courant: akıntıya karşı|E
+fl-desalterer-ver|désaltérer|susuzluğunu gidermek|E
+fl-le-mammifere-nom|le mammifère|memeli|E
+fl-les-annales-nom|les annales|yıllıklar; çıkmış sorular|E
+fl-la-flanerie-nom|la flânerie|aylak gezinti|E
+fl-le-gouvernant-nom|le gouvernant|yönetici (les gouvernants)|E
+fl-la-moustiquaire-nom|la moustiquaire|cibinlik|E
+fl-l-autochtone-nom|l'autochtone|yerli|E
+fl-meteorologique-adj|météorologique|meteorolojik|E
+fl-titulaire-adj|titulaire|kadrolu, asıl|E
+fl-la-criminalite-nom|la criminalité|suç oranı|E
+fl-le-gourmet-nom|le gourmet|gurme|E
+fl-la-legitimite-nom|la légitimité|meşruiyet|E
+fl-le-contrebandier-nom|le contrebandier|kaçakçı|E
+fl-inactif-adj|inactif|hareketsiz; işsiz|E
+fl-la-main-d-uvre-nom|la main-d'œuvre|iş gücü; işçilik|E
+fl-minier-adj|minier|madene ait|E
+fl-la-buanderie-nom|la buanderie|çamaşırhane|E
+fl-le-commentateur-la-commentatrice-nom|le commentateur / la commentatrice|yorumcu, spiker|E
+fl-effiler-ver|effiler|sivriltmek, inceltmek|E
+fl-l-embrassade-nom|l'embrassade|kucaklaşma|E
+fl-moderniser-ver|moderniser|modernleştirmek|E
+fl-la-creativite-nom|la créativité|yaratıcılık|E
+fl-illicite-adj|illicite|yasa dışı|E
+fl-lucratif-adj|lucratif|kazançlı (but non lucratif: kâr amacı gütmeye|E
+fl-la-discrimination-nom|la discrimination|ayrımcılık|E
+fl-le-forum-nom|le forum|forum|E
+fl-pathologique-adj|pathologique|patolojik|E
+fl-illegitime-adj|illégitime|gayrimeşru|E
+fl-proscrire-ver|proscrire|yasaklamak|E
+fl-le-telegraphe-nom|le télégraphe|telgraf|E
+fl-la-conciliation-nom|la conciliation|uzlaştırma|E
+fl-la-cueillette-nom|la cueillette|toplama (meyve, çiçek)|E
+fl-parental-adj|parental|ebeveyne ait|E
+fl-synonyme-adj|synonyme|eş anlamlı (le synonyme: eş anlamlı kelime)|E
+fl-cristalliser-ver|cristalliser|kristalleştirmek; somutlaştırmak|E
+fl-gastronomique-adj|gastronomique|gastronomik|E
+fl-leser-ver|léser|zarar vermek, mağdur etmek|E
+fl-la-scolarite-nom|la scolarité|öğrenim süresi; okul hayatı|E
+fl-s-endetter-ver|s'endetter|borçlanmak|E
+fl-la-crudite-nom|la crudité|çiğlik (les crudités: çiğ sebze tabağı)|E
+fl-l-expediteur-l-expeditrice-nom|l'expéditeur / l'expéditrice|gönderen|E
+fl-l-irrigation-nom|l'irrigation|sulama|E
+fl-marginal-adj|marginal|marjinal|E
+fl-le-regroupement-nom|le regroupement|toplama, birleşme (regroupement familial)|E
+fl-epileptique-adj|épileptique|epileptik|E
+fl-la-cooperative-nom|la coopérative|kooperatif|E
+fl-le-dressage-nom|le dressage|terbiye (hayvan)|E
+fl-la-manufacture-nom|la manufacture|imalathane|E
+fl-specifiquement-adv|spécifiquement|özellikle|E
+fl-categoriquement-adv|catégoriquement|kesin bir dille|E
+fl-cohabiter-ver|cohabiter|birlikte yaşamak|E
+fl-l-hotellerie-nom|l'hôtellerie|otelcilik|E
+fl-le-minerai-nom|le minerai|maden cevheri|E
+fl-occasionner-ver|occasionner|sebep olmak|E
+fl-la-reinsertion-nom|la réinsertion|topluma yeniden kazandırma|E
+fl-la-calorie-nom|la calorie|kalori|E

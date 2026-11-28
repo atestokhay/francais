@@ -1,0 +1,300 @@
+fl-se-resigner-ver|se résigner|razı olmak, boyun eğmek|E
+fl-elargir-ver|élargir|genişletmek|E
+fl-les-m-urs-nom|les mœurs|örf ve âdetler, ahlak|E
+fl-plaider-ver|plaider|savunmak (mahkemede)|E
+fl-intimider-ver|intimider|gözdağı vermek|E
+fl-le-robinet-nom|le robinet|musluk|E
+fl-se-ruer-ver|se ruer|üstüne atılmak (se ruer sur)|E
+fl-le-sous-sol-nom|le sous-sol|bodrum|E
+fl-l-amertume-nom|l'amertume|acılık; kırgınlık|E
+fl-le-chirurgien-la-chirurgienne-nom|le chirurgien / la chirurgienne|cerrah|E
+fl-rabattre-ver|rabattre|katlamak, indirmek (se rabattre sur: yetinmek|E
+fl-le-degat-nom|le dégât|hasar|E
+fl-inevitable-adj|inévitable|kaçınılmaz|E
+fl-accoucher-ver|accoucher|doğurmak|E
+fl-l-echantillon-nom|l'échantillon|numune, örnek|E
+fl-le-faubourg-nom|le faubourg|banliyö, varoş|E
+fl-la-rangee-nom|la rangée|sıra, dizi|E
+fl-eclatant-adj|éclatant|parlak, göz kamaştırıcı|E
+fl-singulier-adj|singulier|tuhaf; tekil|E
+fl-complice-adj|complice|suç ortağı olan; anlaşan (regard complice)|E
+fl-la-vanite-nom|la vanité|kendini beğenmişlik; boşunalık|E
+fl-feuilleter-ver|feuilleter|karıştırmak (kitap sayfalarını)|E
+fl-permanent-adj|permanent|kalıcı, sürekli|E
+fl-le-foulard-nom|le foulard|eşarp|E
+fl-la-malediction-nom|la malédiction|lanet|E
+fl-l-autel-nom|l'autel|sunak|E
+fl-l-exploit-nom|l'exploit|başarı, kahramanlık|E
+fl-la-melancolie-nom|la mélancolie|melankoli, hüzün|E
+fl-le-peignoir-nom|le peignoir|bornoz, sabahlık|E
+fl-transferer-ver|transférer|aktarmak, transfer etmek|E
+fl-le-casino-nom|le casino|kumarhane|E
+fl-l-audience-nom|l'audience|duruşma; dinleyiciler; huzura kabul|E
+fl-nettement-adv|nettement|açıkça, belirgin şekilde|E
+fl-la-muraille-nom|la muraille|sur (la Grande Muraille: Çin Seddi)|E
+fl-capturer-ver|capturer|yakalamak, ele geçirmek|E
+fl-la-deception-nom|la déception|hayal kırıklığı|E
+fl-le-clin-d-il-nom|le clin d'œil|göz kırpma (en un clin d'œil: göz açıp kapayı|E
+fl-l-ignorance-nom|l'ignorance|cehalet, bilgisizlik|E
+fl-detenir-ver|détenir|elinde tutmak; alıkoymak (détenu: tutuklu)|E
+fl-l-observation-nom|l'observation|gözlem; uyarı|E
+fl-identique-adj|identique|aynı, özdeş|E
+fl-l-attentat-nom|l'attentat|suikast, saldırı (terör)|E
+fl-legal-adj|légal|yasal|E
+fl-le-rite-nom|le rite|ayin, ritüel|E
+fl-la-substance-nom|la substance|madde; öz|E
+fl-le-cortege-nom|le cortège|alay, kortej|E
+fl-le-tsar-nom|le tsar|çar|E
+fl-incomprehensible-adj|incompréhensible|anlaşılmaz|E
+fl-le-cable-nom|le câble|kablo|E
+fl-le-cognac-nom|le cognac|konyak|E
+fl-le-scrupule-nom|le scrupule|vicdani kaygı, tereddüt|E
+fl-le-senateur-la-senatrice-nom|le sénateur / la sénatrice|senatör|E
+fl-tacher-ver2|tacher|lekelemek|E
+fl-l-harmonie-nom|l'harmonie|uyum, ahenk|E
+fl-le-mannequin-nom|le mannequin|manken; vitrin mankeni|E
+fl-le-bracelet-nom|le bracelet|bilezik; saat kayışı|E
+fl-abaisser-ver|abaisser|indirmek, alçaltmak|E
+fl-le-prophete-nom|le prophète|peygamber, kâhin|E
+fl-le-rempart-nom|le rempart|sur, kale duvarı|E
+fl-proclamer-ver|proclamer|ilan etmek|E
+fl-odieux-adj|odieux|iğrenç, tiksindirici|E
+fl-masquer-ver|masquer|gizlemek, maskelemek|E
+fl-la-confession-nom|la confession|itiraf; günah çıkarma; mezhep|E
+fl-le-manuscrit-nom|le manuscrit|el yazması|E
+fl-derisoire-adj|dérisoire|gülünç derecede küçük|E
+fl-la-nuance-nom|la nuance|ton farkı, nüans|E
+fl-le-defile-nom|le défilé|geçit töreni; defile|E
+fl-favori-adj|favori|en sevilen, gözde|E
+fl-antique-adj|antique|antik, eski|E
+fl-le-bourreau-nom|le bourreau|cellat; zalim|E
+fl-le-syndicat-nom|le syndicat|sendika|E
+fl-le-rivage-nom|le rivage|kıyı|E
+fl-constant-adj|constant|sürekli, değişmez|E
+fl-le-ciseau-nom|le ciseau|keski (les ciseaux: makas)|E
+fl-soi-disant-adj|soi-disant|sözde, güya|E
+fl-l-etang-nom|l'étang|gölet|E
+fl-enqueter-ver|enquêter|soruşturmak, araştırmak|E
+fl-l-arc-nom|l'arc|yay; kemer (arc de triomphe)|E
+fl-feroce-adj|féroce|vahşi, yırtıcı|E
+fl-la-phase-nom|la phase|evre, aşama|E
+fl-l-exigence-nom|l'exigence|gereklilik, talep|E
+fl-la-signification-nom|la signification|anlam|E
+fl-s-elancer-ver|s'élancer|atılmak, fırlamak|E
+fl-bercer-ver|bercer|beşikte sallamak, ninni ile uyutmak|E
+fl-courber-ver|courber|bükmek, eğmek|E
+fl-le-pinceau-nom|le pinceau|fırça (boya)|E
+fl-rajouter-ver|rajouter|eklemek (bir daha)|E
+fl-l-estime-nom|l'estime|saygı, takdir|E
+fl-la-fourmi-nom|la fourmi|karınca|E
+fl-la-piqure-nom|la piqûre|iğne (enjeksiyon); sokma|E
+fl-souiller-ver|souiller|kirletmek, lekelemek|E
+fl-la-tripe-nom|la tripe|işkembe (les tripes: bağırsaklar)|E
+fl-le-haricot-nom|le haricot|fasulye|E
+fl-honorable-adj|honorable|saygın, onurlu|E
+fl-le-certificat-nom|le certificat|belge, sertifika|E
+fl-apparent-adj|apparent|görünür; görünüşteki|E
+fl-questionner-ver|questionner|soru sormak, sorgulamak|E
+fl-le-dessein-nom|le dessein|niyet, amaç|E
+fl-l-objection-nom|l'objection|itiraz|E
+fl-le-caoutchouc-nom|le caoutchouc|kauçuk, lastik|E
+fl-offenser-ver|offenser|gücendirmek|E
+fl-le-beton-nom|le béton|beton|E
+fl-provisoire-adj|provisoire|geçici|E
+fl-le-gage-nom|le gage|rehin; teminat, kanıt|E
+fl-l-aura-nom|l'aura|hale, aura|E
+fl-la-griffe-nom|la griffe|pençe; marka|E
+fl-favorable-adj|favorable|elverişli, olumlu|E
+fl-aveugler-ver|aveugler|kör etmek, gözünü kamaştırmak|E
+fl-exasperer-ver|exaspérer|çileden çıkarmak|E
+fl-la-fosse-nom|la fosse|çukur; mezar|E
+fl-caler-ver|caler|sabitlemek; (motor) stop etmek|E
+fl-l-intervalle-nom|l'intervalle|aralık|E
+fl-le-gemissement-nom|le gémissement|inilti|E
+fl-manier-ver|manier|kullanmak (alet)|E
+fl-la-remise-nom|la remise|indirim; teslim; sundurma|E
+fl-croise-adj|croisé|çapraz (mots croisés: bulmaca)|E
+fl-la-corbeille-nom|la corbeille|sepet (çöp sepeti)|E
+fl-inonder-ver|inonder|su basmak|E
+fl-paralyser-ver|paralyser|felç etmek|E
+fl-le-pois-nom|le pois|bezelye (petits pois); puan (à pois: puantiye|E
+fl-l-interrogatoire-nom|l'interrogatoire|sorgu|E
+fl-devoiler-ver|dévoiler|açığa çıkarmak|E
+fl-le-bouchon-nom|le bouchon|tıpa, mantar; trafik sıkışıklığı|E
+fl-se-faufiler-ver|se faufiler|sızmak, araya sokulmak|E
+fl-eclaircir-ver|éclaircir|aydınlatmak, açıklığa kavuşturmak|E
+fl-la-baleine-nom|la baleine|balina|E
+fl-l-ivresse-nom|l'ivresse|sarhoşluk|E
+fl-la-mefiance-nom|la méfiance|güvensizlik, kuşku|E
+fl-cligner-ver|cligner|kırpmak (göz)|E
+fl-le-tabouret-nom|le tabouret|tabure|E
+fl-la-coupure-nom|la coupure|kesik; kesinti (coupure de courant)|E
+fl-le-peril-nom|le péril|tehlike|E
+fl-le-delit-nom|le délit|suç (hafif)|E
+fl-le-registre-nom|le registre|kayıt defteri; (dil) üslup düzeyi|E
+fl-la-composition-nom|la composition|bileşim; kompozisyon, beste|E
+fl-trinquer-ver|trinquer|kadeh tokuşturmak|E
+fl-l-abord-nom|l'abord|(d'abord: önce; au premier abord: ilk bakışta|E
+fl-l-injure-nom|l'injure|hakaret, küfür|E
+fl-l-humiliation-nom|l'humiliation|aşağılanma|E
+fl-perpetuel-adj|perpétuel|sürekli, ebedî|E
+fl-le-platre-nom|le plâtre|alçı|E
+fl-le-fermier-la-fermiere-nom|le fermier / la fermière|çiftçi|E
+fl-le-gilet-nom|le gilet|yelek; hırka (gilet jaune: sarı yelek)|E
+fl-inconscient-adj|inconscient|bilinçsiz; baygın (l'inconscient: bilinçaltı)|E
+fl-la-courbe-nom|la courbe|eğri|E
+fl-l-ere-nom|l'ère|çağ, devir|E
+fl-la-consigne-nom|la consigne|talimat; emanet (bagaj)|E
+fl-la-rafale-nom|la rafale|bora, sağanak (rüzgâr); seri atış|E
+fl-forger-ver|forger|dövmek (demir); oluşturmak|E
+fl-proprement-adv|proprement|temizce; tam anlamıyla|E
+fl-la-flute-nom|la flûte|flüt; ince baget; flüt kadeh|E
+fl-renier-ver|renier|inkâr etmek, yadsımak|E
+fl-dechiffrer-ver|déchiffrer|çözmek (şifre), sökmek (yazı)|E
+fl-le-toast-nom|le toast|kızarmış ekmek; kadeh kaldırma|E
+fl-obseder-ver|obséder|takıntı haline gelmek|E
+fl-enrouler-ver|enrouler|sarmak, dolamak|E
+fl-exploiter-ver|exploiter|işletmek; sömürmek|E
+fl-infliger-ver|infliger|vermek (ceza, acı)|E
+fl-authentique-adj|authentique|gerçek, otantik|E
+fl-le-relief-nom|le relief|kabartma; yer şekilleri (mettre en relief: vu|E
+fl-le-survivant-la-survivante-nom|le survivant / la survivante|hayatta kalan|E
+fl-l-assassinat-nom|l'assassinat|suikast, cinayet|E
+fl-embarrasser-ver|embarrasser|mahcup etmek; zor durumda bırakmak|E
+fl-entrouvrir-ver|entrouvrir|aralamak|E
+fl-diffuser-ver|diffuser|yaymak; yayınlamak|E
+fl-l-excitation-nom|l'excitation|heyecan|E
+fl-le-crapaud-nom|le crapaud|kurbağa (karakurbağası)|E
+fl-renaitre-ver|renaître|yeniden doğmak|E
+fl-la-gifle-nom|la gifle|tokat|E
+fl-freiner-ver|freiner|fren yapmak; yavaşlatmak|E
+fl-polir-ver|polir|cilalamak (poli: kibar; cilalı)|E
+fl-le-fragment-nom|le fragment|parça|E
+fl-interne-adj|interne|iç (l'interne: yatılı öğrenci; asistan doktor|E
+fl-l-intuition-nom|l'intuition|sezgi|E
+fl-couronner-ver|couronner|taç giydirmek; ödüllendirmek|E
+fl-survenir-ver|survenir|meydana gelmek, aniden olmak|E
+fl-le-benefice-nom|le bénéfice|kâr; yarar|E
+fl-bailler-ver|bâiller|esnemek|E
+fl-gracieux-adj|gracieux|zarif; ücretsiz (à titre gracieux)|E
+fl-epouvantable-adj|épouvantable|korkunç, berbat|E
+fl-le-detachement-nom|le détachement|kayıtsızlık; müfreze; (memur) geçici görev|E
+fl-excessif-adj|excessif|aşırı|E
+fl-reconstituer-ver|reconstituer|yeniden oluşturmak, canlandırmak|E
+fl-le-compartiment-nom|le compartiment|kompartıman; bölme|E
+fl-le-culte-nom|le culte|tapınma, ibadet (film culte: kült film)|E
+fl-la-destinee-nom|la destinée|kader, yazgı|E
+fl-capital-adj|capital|başlıca, temel (peine capitale: idam cezası)|E
+fl-menacant-adj|menaçant|tehditkâr|E
+fl-escalader-ver|escalader|tırmanmak|E
+fl-naviguer-ver|naviguer|denizde yol almak; (internet) gezinmek|E
+fl-le-porche-nom|le porche|sundurma, giriş kemeri|E
+fl-le-billard-nom|le billard|bilardo|E
+fl-douteux-adj|douteux|şüpheli|E
+fl-quasi-adv|quasi|neredeyse|E
+fl-la-torche-nom|la torche|meşale; el feneri|E
+fl-l-antenne-nom|l'antenne|anten (à l'antenne: yayında)|E
+fl-infernal-adj|infernal|cehennemî, dayanılmaz|E
+fl-le-poignard-nom|le poignard|hançer|E
+fl-irresistible-adj|irrésistible|karşı konulmaz|E
+fl-le-pacte-nom|le pacte|pakt, anlaşma|E
+fl-peiner-ver|peiner|zorlanmak; üzmek|E
+fl-poster-ver|poster|postalamak; (internetten) paylaşmak; konuşlan|E
+fl-implorer-ver|implorer|yalvarmak|E
+fl-la-these-nom|la thèse|tez|E
+fl-l-obsession-nom|l'obsession|saplantı, takıntı|E
+fl-la-lanterne-nom|la lanterne|fener|E
+fl-le-lard-nom|le lard|domuz yağı, pastırma|E
+fl-le-cocktail-nom|le cocktail|kokteyl|E
+fl-rassurant-adj|rassurant|güven verici|E
+fl-le-ralenti-nom|le ralenti|ağır çekim; rölanti|E
+fl-affectueux-adj|affectueux|sevecen, şefkatli|E
+fl-gravir-ver|gravir|tırmanmak|E
+fl-l-evasion-nom|l'évasion|kaçış (hapisten) (évasion fiscale: vergi kaça|E
+fl-avide-adj|avide|açgözlü, hırslı|E
+fl-la-procedure-nom|la procédure|prosedür, usul|E
+fl-le-virage-nom|le virage|viraj; dönüm noktası|E
+fl-insinuer-ver|insinuer|ima etmek|E
+fl-demissionner-ver|démissionner|istifa etmek|E
+fl-la-splendeur-nom|la splendeur|ihtişam|E
+fl-incarner-ver|incarner|canlandırmak, temsil etmek|E
+fl-use-adj|usé|eskimiş, aşınmış; yorgun|E
+fl-dechainer-ver|déchaîner|coşturmak (se déchaîner: kudurmak)|E
+fl-subit-adj|subit|ani|E
+fl-la-fente-nom|la fente|yarık|E
+fl-terrestre-adj|terrestre|karaya ait; dünyaya ait|E
+fl-bombarder-ver|bombarder|bombalamak|E
+fl-le-porteur-la-porteuse-nom|le porteur / la porteuse|hamal; taşıyıcı|E
+fl-la-trompette-nom|la trompette|trompet|E
+fl-valable-adj|valable|geçerli|E
+fl-le-prestige-nom|le prestige|prestij, saygınlık|E
+fl-l-academie-nom|l'académie|akademi|E
+fl-la-menotte-nom|la menotte|kelepçe|E
+fl-capter-ver|capter|yakalamak (sinyal); ilgisini çekmek|E
+fl-impregner-ver|imprégner|emdirmek, işlemek|E
+fl-repliquer-ver|répliquer|karşılık vermek|E
+fl-la-concession-nom|la concession|taviz; imtiyaz; mezar yeri|E
+fl-indigne-adj|indigne|layık olmayan, yakışıksız|E
+fl-alerter-ver|alerter|uyarmak, haber vermek|E
+fl-la-cavalerie-nom|la cavalerie|süvari|E
+fl-rauque-adj|rauque|boğuk (ses)|E
+fl-la-berge-nom|la berge|nehir kıyısı|E
+fl-emouvant-adj|émouvant|dokunaklı, duygulandırıcı|E
+fl-mediocre-adj|médiocre|vasat, sıradan|E
+fl-la-correspondance-nom|la correspondance|yazışma; aktarma (ulaşım)|E
+fl-la-vigueur-nom|la vigueur|güç, canlılık (en vigueur: yürürlükte)|E
+fl-activer-ver|activer|etkinleştirmek; hızlandırmak|E
+fl-le-recul-nom|le recul|geri çekilme; mesafe (prendre du recul: uzakt|E
+fl-insignifiant-adj|insignifiant|önemsiz|E
+fl-la-saute-nom|la saute|ani değişim (saute d'humeur: ruh hali dalgala|E
+fl-calmement-adv|calmement|sakince|E
+fl-subsister-ver|subsister|varlığını sürdürmek|E
+fl-s-epanouir-ver|s'épanouir|açmak (çiçek); gelişmek, mutlu olmak|E
+fl-refroidir-ver|refroidir|soğutmak, soğumak|E
+fl-impuissant-adj|impuissant|güçsüz, çaresiz|E
+fl-l-impuissance-nom|l'impuissance|güçsüzlük, çaresizlik|E
+fl-le-banquier-la-banquiere-nom|le banquier / la banquière|bankacı|E
+fl-invoquer-ver|invoquer|ileri sürmek; yakarmak|E
+fl-persister-ver|persister|ısrar etmek; sürmek|E
+fl-le-vacarme-nom|le vacarme|gürültü patırtı|E
+fl-l-agression-nom|l'agression|saldırı|E
+fl-embaucher-ver|embaucher|işe almak|E
+fl-le-lustre-nom|le lustre|avize|E
+fl-pascal-adj|pascal|Paskalya'ya ait|E
+fl-raisonner-ver|raisonner|akıl yürütmek|E
+fl-l-abeille-nom|l'abeille|arı|E
+fl-la-concentration-nom|la concentration|yoğunlaşma, dikkat|E
+fl-l-humidite-nom|l'humidité|nem|E
+fl-le-pou-nom|le pou|bit|E
+fl-l-aviation-nom|l'aviation|havacılık|E
+fl-la-resolution-nom|la résolution|karar; çözüm; çözünürlük|E
+fl-soucieux-adj|soucieux|endişeli|E
+fl-la-monture-nom|la monture|binek hayvanı; çerçeve (gözlük)|E
+fl-le-palmier-nom|le palmier|palmiye|E
+fl-la-recolte-nom|la récolte|hasat|E
+fl-redire-ver|redire|tekrar söylemek (trouver à redire: kusur bulm|E
+fl-le-torrent-nom|le torrent|sel, çağlayan|E
+fl-la-depression-nom|la dépression|depresyon; alçak basınç|E
+fl-flamber-ver|flamber|alev alev yanmak; (fiyat) fırlamak|E
+fl-la-noblesse-nom|la noblesse|soyluluk, asalet|E
+fl-la-marine-nom|la marine|donanma; denizcilik|E
+fl-le-mendiant-la-mendiante-nom|le mendiant / la mendiante|dilenci|E
+fl-le-sifflement-nom|le sifflement|ıslık sesi|E
+fl-le-retrait-nom|le retrait|geri çekilme; para çekme|E
+fl-poussiereux-adj|poussiéreux|tozlu|E
+fl-grotesque-adj|grotesque|gülünç, grotesk|E
+fl-apres-demain-adv|après-demain|öbür gün|E
+fl-la-balance-nom|la balance|terazi (Balance: Terazi burcu)|E
+fl-masser-ver|masser|masaj yapmak; toplamak|E
+fl-veuf-adj|veuf|dul (erkek)|E
+fl-la-permanence-nom|la permanence|süreklilik; nöbet (en permanence: sürekli)|E
+fl-savourer-ver|savourer|tadını çıkarmak|E
+fl-oriental-adj|oriental|doğulu, doğu|E
+fl-l-oie-nom|l'oie|kaz|E
+fl-maudire-ver|maudire|lanetlemek|E
+fl-le-squelette-nom|le squelette|iskelet|E
+fl-l-oxygene-nom|l'oxygène|oksijen|E
+fl-l-invasion-nom|l'invasion|istila|E
+fl-manipuler-ver|manipuler|kullanmak (elle); manipüle etmek|E
+fl-oblige-adj|obligé|zorunda; minnettar|E
+fl-mauve-adj|mauve|leylak rengi|E

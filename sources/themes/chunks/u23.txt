@@ -1,0 +1,72 @@
+fl-le-denim-nom|le denim|kot kumaşı|E
+fl-la-globalite-nom|la globalité|bütünlük|E
+fl-locatif-adj|locatif|kiraya ait (logement locatif)|E
+fl-l-enneigement-nom|l'enneigement|kar kalınlığı|E
+fl-la-legitimation-nom|la légitimation|meşrulaştırma|E
+fl-l-americanisation-nom|l'américanisation|Amerikanlaşma|E
+fl-kafkaien-adj|kafkaïen|Kafkaesk, absürt-bürokratik|E
+fl-quadriennal-adj|quadriennal|dört yıllık|E
+fl-le-substrat-nom|le substrat|alt tabaka|E
+fl-eurasien-adj|eurasien|Avrasyalı|E
+fl-exigible-adj|exigible|talep edilebilir, ödenmesi gereken|E
+fl-incitatif-adj|incitatif|teşvik edici|E
+fl-interculturel-adj|interculturel|kültürlerarası|E
+fl-le-jumelage-nom|le jumelage|kardeş şehir ilişkisi|E
+fl-linguistiquement-adv|linguistiquement|dilbilimsel olarak|E
+fl-le-micro-organisme-nom|le micro-organisme|mikroorganizma|E
+fl-regalien-adj|régalien|devlete ait (fonctions régaliennes)|E
+fl-reinscrire-ver|réinscrire|yeniden kaydetmek|E
+fl-repulsif-adj|répulsif|itici, kovucu (le répulsif: böcek kovucu)|E
+fl-la-semiologie-nom|la sémiologie|göstergebilim|E
+fl-le-thesard-la-thesarde-nom|le thésard / la thésarde|(konuşma dili) doktora öğrencisi|E
+fl-l-epidemiologiste-nom|l'épidémiologiste|epidemiyolog|E
+fl-le-biotope-nom|le biotope|biyotop|E
+fl-chroniquement-adv|chroniquement|kronik olarak|E
+fl-consultable-adj|consultable|incelenebilir|E
+fl-la-fonctionnalite-nom|la fonctionnalité|işlev, özellik (yazılım)|E
+fl-guatemalteque-adj|guatémaltèque|Guatemalalı|E
+fl-iconographique-adj|iconographique|ikonografik|E
+fl-l-oceanographe-nom|l'océanographe|okyanusbilimci|E
+fl-le-paleolithique-nom|le paléolithique|Paleolitik çağ|E
+fl-paritaire-adj|paritaire|eşit temsilli|E
+fl-la-resiliation-nom|la résiliation|fesih (sözleşme)|E
+fl-technocratique-adj|technocratique|teknokratik|E
+fl-le-fioul-nom|le fioul|fuel-oil, mazot|E
+fl-antiviral-adj|antiviral|antiviral|E
+fl-l-interactivite-nom|l'interactivité|etkileşim|E
+fl-la-submersion-nom|la submersion|su altında kalma|E
+fl-autosuffisant-adj|autosuffisant|kendi kendine yeten|E
+fl-l-eldorado-nom|l'eldorado|eldorado|E
+fl-le-malus-nom|le malus|ceza primi (sigorta)|E
+fl-revitalisant-adj|revitalisant|canlandırıcı (soin revitalisant)|E
+fl-surtaxer-ver|surtaxer|ek vergi koymak|E
+fl-antibacterien-adj|antibactérien|antibakteriyel|E
+fl-attribuable-adj|attribuable|-e atfedilebilir|E
+fl-biaise-adj|biaisé|taraflı, çarpık|E
+fl-la-biometrie-nom|la biométrie|biyometri|E
+fl-circadien-adj|circadien|günlük ritme ait (rythme circadien)|E
+fl-le-modelisme-nom|le modélisme|maketçilik|E
+fl-l-ocytocine-nom|l'ocytocine|oksitosin|E
+fl-reeligible-adj|rééligible|yeniden seçilebilir|E
+fl-le-trekking-nom|le trekking|doğa yürüyüşü|E
+fl-attentiste-adj|attentiste|bekle-gör politikası güden|E
+fl-la-cleptomanie-nom|la cleptomanie|kleptomani|E
+fl-la-dengue-nom|la dengue|dang humması|E
+fl-interdependant-adj|interdépendant|karşılıklı bağımlı|E
+fl-la-memorisation-nom|la mémorisation|ezberleme|E
+fl-l-octet-nom|l'octet|bayt|E
+fl-transnational-adj|transnational|uluslarötesi|E
+fl-la-tracabilite-nom|la traçabilité|izlenebilirlik|E
+fl-agroalimentaire-adj|agroalimentaire|gıda sanayiine ait|E
+fl-la-dematerialisation-nom|la dématérialisation|dijitalleşme (belgeler)|E
+fl-derogatoire-adj|dérogatoire|istisnai|E
+fl-filaire-adj|filaire|kablolu|E
+fl-la-feminisation-nom|la féminisation|kadınlaşma (meslek adları)|E
+fl-intercommunal-adj|intercommunal|belediyeler arası|E
+fl-l-interconnexion-nom|l'interconnexion|ara bağlantı|E
+fl-jogger-ver|jogger|koşu yapmak|E
+fl-la-lapalissade-nom|la lapalissade|apaçık gerçek, malumu ilam|E
+fl-la-lisibilite-nom|la lisibilité|okunabilirlik|E
+fl-le-multiculturalisme-nom|le multiculturalisme|çokkültürlülük|E
+fl-la-neurobiologie-nom|la neurobiologie|nörobiyoloji|E
+fl-la-preconisation-nom|la préconisation|tavsiye|E

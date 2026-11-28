@@ -1,0 +1,300 @@
+fl-civiliser-ver|civiliser|uygarlaştırmak|E
+fl-le-derapage-nom|le dérapage|kayma; kontrolden çıkma|E
+fl-le-bric-a-brac-nom|le bric-à-brac|ıvır zıvır yığını|E
+fl-le-pur-sang-nom|le pur-sang|safkan at|E
+fl-le-recueillement-nom|le recueillement|derin düşünceye/duaya dalma|E
+fl-grave-adj2|gravé|kazınmış|E
+fl-grievement-adv|grièvement|ağır şekilde (grièvement blessé)|E
+fl-brider-ver|brider|dizginlemek, kısıtlamak|E
+fl-limousin-adj|limousin|Limousin'e ait|E
+fl-le-referendum-nom|le référendum|referandum|E
+fl-auguste-adj|auguste|yüce, saygın|E
+fl-distancer-ver|distancer|geride bırakmak|E
+fl-le-harpon-nom|le harpon|zıpkın|E
+fl-l-ombrage-nom|l'ombrage|gölgelik (prendre ombrage: alınmak)|E
+fl-le-transporteur-nom|le transporteur|nakliyeci|E
+fl-l-annulaire-nom|l'annulaire|yüzük parmağı|E
+fl-le-bolide-nom|le bolide|hızlı araba|E
+fl-l-infinite-nom|l'infinité|sonsuzluk; sayısız miktar|E
+fl-le-plasma-nom|le plasma|plazma|E
+fl-la-pouliche-nom|la pouliche|dişi tay|E
+fl-collecter-ver|collecter|toplamak|E
+fl-degotter-ver|dégotter|(konuşma dili) bulmak|E
+fl-la-guinguette-nom|la guinguette|kır meyhanesi (danslı)|E
+fl-houspiller-ver|houspiller|azarlamak|E
+fl-irrespirable-adj|irrespirable|nefes alınamaz; dayanılmaz|E
+fl-journalier-adj|journalier|günlük|E
+fl-malveillant-adj|malveillant|kötü niyetli|E
+fl-le-grille-pain-nom|le grille-pain|ekmek kızartma makinesi|E
+fl-mugir-ver|mugir|böğürmek; uğuldamak|E
+fl-le-relachement-nom|le relâchement|gevşeme|E
+fl-l-adorateur-l-adoratrice-nom|l'adorateur / l'adoratrice|tapan; hayran|E
+fl-coaguler-ver|coaguler|pıhtılaşmak|E
+fl-imaginable-adj|imaginable|düşünülebilir|E
+fl-circonspect-adj|circonspect|ihtiyatlı, temkinli|E
+fl-cooperatif-adj|coopératif|işbirliğine yatkın|E
+fl-enlaidir-ver|enlaidir|çirkinleştirmek|E
+fl-nordique-adj|nordique|İskandinav, kuzeyli|E
+fl-voluptueusement-adv|voluptueusement|zevkle, şehvetle|E
+fl-incompetent-adj|incompétent|beceriksiz, yetersiz|E
+fl-l-omission-nom|l'omission|atlama, ihmal|E
+fl-le-sosie-nom|le sosie|tıpkısı, ikiz benzeri|E
+fl-le-celibat-nom|le célibat|bekârlık|E
+fl-douzieme-adj|douzième|on ikinci|E
+fl-la-hardiesse-nom|la hardiesse|cüret|E
+fl-verdoyant-adj|verdoyant|yemyeşil|E
+fl-incendiaire-adj|incendiaire|yangın çıkaran; kışkırtıcı|E
+fl-le-nectar-nom|le nectar|nektar; meyve suyu|E
+fl-borgne-nom|borgne|tek gözlü; kötü şöhretli|E
+fl-la-pulpe-nom|la pulpe|meyve eti, posa|E
+fl-fulminer-ver|fulminer|köpürmek, öfkeyle bağırmak|E
+fl-ulterieur-adj|ultérieur|sonraki|E
+fl-cuisant-adj|cuisant|yakıcı, acı (échec cuisant)|E
+fl-la-denegation-nom|la dénégation|inkâr|E
+fl-nuisible-adj|nuisible|zararlı|E
+fl-le-preambule-nom|le préambule|giriş, önsöz|E
+fl-le-predateur-nom|le prédateur|yırtıcı|E
+fl-incarcerer-ver|incarcérer|hapse atmak|E
+fl-le-pessimisme-nom|le pessimisme|kötümserlik|E
+fl-le-depotoir-nom|le dépotoir|çöplük|E
+fl-la-fortification-nom|la fortification|tahkimat|E
+fl-loquace-adj|loquace|konuşkan|E
+fl-le-volatile-nom|le volatile|kanatlı hayvan|E
+fl-declinant-adj|déclinant|azalan, sönen|E
+fl-la-voilette-nom|la voilette|tül peçe|E
+fl-accoler-ver|accoler|yan yana koymak|E
+fl-irrecuperable-adj|irrécupérable|geri kazanılamaz, umutsuz|E
+fl-la-prostate-nom|la prostate|prostat|E
+fl-antipathique-adj|antipathique|itici, sevimsiz|E
+fl-l-expedient-nom|l'expédient|geçici çare|E
+fl-l-eglantine-nom|l'églantine|yaban gülü|E
+fl-paresseusement-adv|paresseusement|tembelce|E
+fl-la-mondanite-nom|la mondanité|sosyete hayatı (les mondanités)|E
+fl-la-barrette-nom|la barrette|toka (saç)|E
+fl-la-perfusion-nom|la perfusion|serum (damardan)|E
+fl-forain-nom|forain|panayıra ait (fête foraine: lunapark)|E
+fl-hypothetique-adj|hypothétique|varsayımsal|E
+fl-ironiser-ver|ironiser|alay etmek|E
+fl-la-nicotine-nom|la nicotine|nikotin|E
+fl-le-renne-nom|le renne|ren geyiği|E
+fl-le-trop-plein-nom|le trop-plein|taşma, fazlalık|E
+fl-chauvin-adj|chauvin|şoven|E
+fl-la-grand-tante-nom|la grand-tante|büyük teyze/hala|E
+fl-importun-adj|importun|rahatsız edici, sırnaşık|E
+fl-le-piquant-nom|le piquant|diken; ilginçlik|E
+fl-le-quidam-nom|le quidam|herhangi biri|E
+fl-refoule-adj|refoulé|bastırılmış|E
+fl-le-sponsor-nom|le sponsor|sponsor|E
+fl-ordinairement-adv|ordinairement|genellikle|E
+fl-le-devin-la-devineresse-nom|le devin / la devineresse|kâhin|E
+fl-la-persuasion-nom|la persuasion|ikna|E
+fl-le-rush-nom|le rush|koşuşturma, yoğunluk|E
+fl-sociable-adj|sociable|girişken, sosyal|E
+fl-amiable-adj|amiable|(à l'amiable: dostane yoldan)|E
+fl-contrecarrer-ver|contrecarrer|engel olmak|E
+fl-communicatif-adj|communicatif|bulaşıcı (rire communicatif); konuşkan|E
+fl-l-hepatite-nom|l'hépatite|hepatit|E
+fl-la-merguez-nom|la merguez|merguez (baharatlı sucuk)|E
+fl-le-cartel-nom|le cartel|kartel|E
+fl-la-gazette-nom|la gazette|gazete (eski)|E
+fl-la-conjonction-nom|la conjonction|bağlaç; birleşme|E
+fl-le-pretentieux-la-pretentieuse-nom|le prétentieux / la prétentieuse|kendini beğenmiş kişi|E
+fl-se-renfrogner-ver|se renfrogner|surat asmak (renfrogné: asık suratlı)|E
+fl-surelever-ver|surélever|yükseltmek|E
+fl-l-evade-l-evadee-nom|l'évadé / l'évadée|firari|E
+fl-dispos-adj|dispos|dinç|E
+fl-grade-adj|gradé|rütbeli|E
+fl-inonde-adj|inondé|sular altında|E
+fl-bichonner-ver|bichonner|nazlı nazlı bakmak, üstüne titremek|E
+fl-le-brio-nom|le brio|ustalık (avec brio)|E
+fl-la-carence-nom|la carence|eksiklik (carence en fer)|E
+fl-hardiment-adv|hardiment|cesurca|E
+fl-la-jeremiade-nom|la jérémiade|sızlanma|E
+fl-renaissant-adj|renaissant|yeniden doğan|E
+fl-rejouissant-adj|réjouissant|sevindirici|E
+fl-cervical-adj|cervical|boyna ait|E
+fl-ombrager-ver|ombrager|gölgelemek|E
+fl-la-percussion-nom|la percussion|vurmalı çalgılar; çarpma|E
+fl-perforer-ver|perforer|delmek|E
+fl-l-affichage-nom|l'affichage|afişleme; ekran görüntüsü|E
+fl-la-decoupe-nom|la découpe|kesim|E
+fl-desertique-adj|désertique|çöl gibi|E
+fl-escarpe-adj|escarpé|sarp|E
+fl-sevrer-ver|sevrer|sütten kesmek; yoksun bırakmak|E
+fl-complimenter-ver|complimenter|iltifat etmek|E
+fl-intelligemment-adv|intelligemment|akıllıca|E
+fl-pointilleux-adj|pointilleux|titiz, kılı kırk yaran|E
+fl-recouper-ver|recouper|örtüşmek, doğrulamak (bilgi)|E
+fl-la-maxime-nom|la maxime|özdeyiş|E
+fl-injustifie-adj|injustifié|haksız, gerekçesiz|E
+fl-la-sage-femme-nom|la sage-femme|ebe|E
+fl-subjectif-adj|subjectif|öznel|E
+fl-anesthesier-ver|anesthésier|uyuşturmak|E
+fl-la-culbute-nom|la culbute|takla|E
+fl-recaler-ver|recaler|(konuşma dili) sınavda bırakmak|E
+fl-le-barillet-nom|le barillet|silindir (tabanca, kilit)|E
+fl-l-investisseur-l-investisseuse-nom|l'investisseur / l'investisseuse|yatırımcı|E
+fl-piaffer-ver|piaffer|sabırsızlanmak|E
+fl-reorganiser-ver|réorganiser|yeniden düzenlemek|E
+fl-sourciller-ver|sourciller|(sans sourciller: kaşını bile kıpırdatmadan)|E
+fl-bouddhiste-adj|bouddhiste|Budist|E
+fl-guillotiner-ver|guillotiner|giyotinle idam etmek|E
+fl-l-hortensia-nom|l'hortensia|ortanca|E
+fl-nuancer-ver|nuancer|incelikli hale getirmek, yumuşatmak|E
+fl-l-alienation-nom|l'aliénation|yabancılaşma; devir|E
+fl-essorer-ver|essorer|sıkmak (çamaşır)|E
+fl-abusif-adj|abusif|aşırı, haksız|E
+fl-affolant-adj|affolant|ürkütücü, telaş verici|E
+fl-la-defiance-nom|la défiance|güvensizlik|E
+fl-nimber-ver|nimber|haleyle çevrelemek|E
+fl-calciner-ver|calciner|kömürleştirmek (calciné: kapkara yanmış)|E
+fl-anonner-ver|ânonner|kekeleyerek okumak|E
+fl-la-decapotable-nom|la décapotable|üstü açılır araba|E
+fl-le-tournesol-nom|le tournesol|ayçiçeği|E
+fl-tzigane-adj|tzigane|Çingene|E
+fl-l-hydrogene-nom|l'hydrogène|hidrojen|E
+fl-verse-adj|versé|bilgili (versé dans)|E
+fl-desequilibrer-ver|déséquilibrer|dengesini bozmak|E
+fl-se-pomponner-ver|se pomponner|süslenip püslenmek|E
+fl-la-praline-nom|la praline|pralin|E
+fl-le-cric-nom|le cric|kriko|E
+fl-la-gaucherie-nom|la gaucherie|sakarlık|E
+fl-le-sous-directeur-la-sous-directrice-nom|le sous-directeur / la sous-directrice|müdür yardımcısı|E
+fl-l-absorption-nom|l'absorption|emilim|E
+fl-l-autobiographie-nom|l'autobiographie|özyaşamöyküsü|E
+fl-l-examinateur-l-examinatrice-nom|l'examinateur / l'examinatrice|sınav görevlisi|E
+fl-le-negociateur-la-negociatrice-nom|le négociateur / la négociatrice|müzakereci|E
+fl-transi-ver|transi|donmuş (soğuktan); (amoureux transi: sırılsık|E
+fl-le-diesel-nom|le diesel|dizel|E
+fl-denigrer-ver|dénigrer|kötülemek|E
+fl-la-platitude-nom|la platitude|bayağılık, basmakalıp söz|E
+fl-la-succursale-nom|la succursale|şube|E
+fl-annonciateur-adj|annonciateur|habercisi olan|E
+fl-le-melodrame-nom|le mélodrame|melodram|E
+fl-neuvieme-adj|neuvième|dokuzuncu|E
+fl-epurer-ver|épurer|arıtmak|E
+fl-augurer-ver|augurer|tahmin etmek (rien de bon)|E
+fl-le-dereglement-nom|le dérèglement|düzensizlik, bozukluk|E
+fl-entreprenant-adj|entreprenant|girişken|E
+fl-l-expiration-nom|l'expiration|nefes verme; süre bitimi|E
+fl-pie-adj|pie|alacalı (cheval pie)|E
+fl-tabler-ver|tabler|güvenmek (tabler sur)|E
+fl-le-tantinet-nom|le tantinet|(un tantinet: azıcık)|E
+fl-le-chrysantheme-nom|le chrysanthème|krizantem|E
+fl-pernicieux-adj|pernicieux|zararlı, sinsi|E
+fl-cordialement-adv|cordialement|içtenlikle (mektup sonu: saygılarımla)|E
+fl-entacher-ver|entacher|lekelemek|E
+fl-estropier-ver|estropier|sakatlamak|E
+fl-huppe-adj|huppé|(konuşma dili) kodaman, zengin|E
+fl-l-antipathie-nom|l'antipathie|antipati|E
+fl-auditif-adj|auditif|işitsel|E
+fl-inefficace-adj|inefficace|etkisiz|E
+fl-le-salami-nom|le salami|salam|E
+fl-le-papyrus-nom|le papyrus|papirüs|E
+fl-la-syncope-nom|la syncope|bayılma|E
+fl-le-bourgmestre-nom|le bourgmestre|belediye başkanı (Belçika)|E
+fl-l-arriere-garde-nom|l'arrière-garde|artçı|E
+fl-intensifier-ver|intensifier|yoğunlaştırmak|E
+fl-le-non-lieu-nom|le non-lieu|kovuşturmaya yer olmadığı kararı|E
+fl-le-marqueur-nom|le marqueur|keçeli kalem; belirteç|E
+fl-ronflant-adj|ronflant|tumturaklı|E
+fl-la-deconvenue-nom|la déconvenue|hayal kırıklığı|E
+fl-l-ascendance-nom|l'ascendance|soy|E
+fl-l-empoisonnement-nom|l'empoisonnement|zehirlenme|E
+fl-le-living-room-nom|le living-room|oturma odası|E
+fl-le-mentor-nom|le mentor|akıl hocası|E
+fl-appauvrir-ver|appauvrir|yoksullaştırmak|E
+fl-la-surcharge-nom|la surcharge|aşırı yük|E
+fl-concluant-adj|concluant|ikna edici, olumlu sonuç veren|E
+fl-disgracieux-adj|disgracieux|çirkin, zarafetsiz|E
+fl-disciplinaire-adj|disciplinaire|disiplin (sıfat)|E
+fl-interpose-adj|interposé|aracılı (par personne interposée)|E
+fl-ombreux-adj|ombreux|gölgeli|E
+fl-etourdissant-adj|étourdissant|baş döndürücü|E
+fl-la-lotion-nom|la lotion|losyon|E
+fl-la-similitude-nom|la similitude|benzerlik|E
+fl-craqueler-ver|craqueler|çatlatmak (craquelé: çatlak çatlak)|E
+fl-la-mante-religieuse-nom|la mante religieuse|peygamber devesi|E
+fl-le-bottin-nom|le bottin|telefon rehberi|E
+fl-chomer-ver|chômer|işsiz kalmak (jour chômé: tatil günü)|E
+fl-convoyer-ver|convoyer|taşımak, refakat etmek|E
+fl-l-indigence-nom|l'indigence|yoksulluk|E
+fl-le-des-uvrement-nom|le désœuvrement|işsizlik, aylaklık|E
+fl-la-penicilline-nom|la pénicilline|penisilin|E
+fl-endiguer-ver|endiguer|önlemek, durdurmak|E
+fl-le-vocable-nom|le vocable|sözcük, terim|E
+fl-l-etole-nom|l'étole|şal (kürk)|E
+fl-la-vigie-nom|la vigie|gözcü|E
+fl-l-asteroide-nom|l'astéroïde|asteroit|E
+fl-discipliner-ver|discipliner|disipline etmek|E
+fl-le-profiteur-la-profiteuse-nom|le profiteur / la profiteuse|çıkarcı, fırsatçı|E
+fl-le-rosbif-nom|le rosbif|rozbif|E
+fl-bavarois-adj|bavarois|Bavyeralı|E
+fl-le-troll-nom|le troll|trol|E
+fl-la-literie-nom|la literie|yatak takımı|E
+fl-sud-americain-adj|sud-américain|Güney Amerikalı|E
+fl-la-toge-nom|la toge|cüppe (hâkim)|E
+fl-le-bouddhisme-nom|le bouddhisme|Budizm|E
+fl-le-train-train-nom|le train-train|günlük rutin|E
+fl-la-dysenterie-nom|la dysenterie|dizanteri|E
+fl-la-profanation-nom|la profanation|saygısızlık (kutsala)|E
+fl-le-cocorico-nom|le cocorico|ü-ürü-üü (horoz); (şaka) Fransız övünmesi|E
+fl-le-revirement-nom|le revirement|ani değişiklik (fikir)|E
+fl-electriser-ver|électriser|elektriklemek; coşturmak|E
+fl-la-contrefacon-nom|la contrefaçon|sahte ürün, taklit|E
+fl-deteler-ver|dételer|koşumdan çözmek|E
+fl-festoyer-ver|festoyer|eğlenmek, ziyafet çekmek|E
+fl-le-glaieul-nom|le glaïeul|glayöl|E
+fl-le-tutoiement-nom|le tutoiement|"tu" ile hitap, senli konuşma|E
+fl-la-localisation-nom|la localisation|konum belirleme|E
+fl-pertinemment-adv|pertinemment|çok iyi (savoir pertinemment)|E
+fl-laminer-ver|laminer|haddelemek; ezip geçmek|E
+fl-la-musculature-nom|la musculature|kas yapısı|E
+fl-la-petitesse-nom|la petitesse|küçüklük; bayağılık|E
+fl-le-recensement-nom|le recensement|nüfus sayımı|E
+fl-exempt-adj|exempt|muaf|E
+fl-familierement-adv|familièrement|teklifsizce|E
+fl-le-trust-nom|le trust|tröst|E
+fl-la-rehabilitation-nom|la réhabilitation|itibar iadesi; restorasyon|E
+fl-la-superstar-nom|la superstar|süperstar|E
+fl-la-transgression-nom|la transgression|kural ihlali|E
+fl-affligeant-adj|affligeant|üzücü, acınası|E
+fl-le-cottage-nom|le cottage|kır evi|E
+fl-la-doleance-nom|la doléance|şikâyet (les doléances)|E
+fl-le-detenteur-la-detentrice-nom|le détenteur / la détentrice|sahip, elinde bulunduran|E
+fl-reboucher-ver|reboucher|yeniden kapatmak (şişe)|E
+fl-la-subsistance-nom|la subsistance|geçim|E
+fl-tonique-adj|tonique|canlandırıcı|E
+fl-indiscutablement-adv|indiscutablement|tartışmasız|E
+fl-l-oscillation-nom|l'oscillation|salınım|E
+fl-surmener-ver|surmener|aşırı yormak (surmené: aşırı yorgun)|E
+fl-la-serenade-nom|la sérénade|serenat|E
+fl-le-blue-jean-nom|le blue-jean|kot pantolon|E
+fl-deshonorant-adj|déshonorant|onur kırıcı|E
+fl-galopant-adj|galopant|hızla artan (inflation galopante)|E
+fl-commemoratif-adj|commémoratif|anma (plaque commémorative)|E
+fl-l-assiduite-nom|l'assiduité|devamlılık, düzenli katılım|E
+fl-l-insolation-nom|l'insolation|güneş çarpması|E
+fl-la-momie-nom|la momie|mumya|E
+fl-le-clignement-nom|le clignement|göz kırpma|E
+fl-indiscipline-adj|indiscipliné|disiplinsiz|E
+fl-reinstaller-ver|réinstaller|yeniden kurmak|E
+fl-l-energumene-nom|l'énergumène|azgın, deli dolu kişi|E
+fl-hermetiquement-adv|hermétiquement|sımsıkı, hava geçirmez şekilde|E
+fl-la-primeur-nom|la primeur|turfanda (en avoir la primeur: ilk öğrenen ol|E
+fl-le-periscope-nom|le périscope|periskop|E
+fl-la-rosace-nom|la rosace|gül pencere|E
+fl-la-maisonnee-nom|la maisonnée|ev halkı|E
+fl-le-potassium-nom|le potassium|potasyum|E
+fl-le-subterfuge-nom|le subterfuge|hile, kaçamak|E
+fl-la-synchronisation-nom|la synchronisation|senkronizasyon|E
+fl-chronologique-adj|chronologique|kronolojik|E
+fl-l-ecchymose-nom|l'ecchymose|morluk|E
+fl-la-facetie-nom|la facétie|şaka, muziplik|E
+fl-le-macaque-nom|le macaque|makak maymunu|E
+fl-pretendument-adv|prétendument|sözde, güya|E
+fl-volatil-adj|volatil|uçucu; değişken|E
+fl-apeurer-ver|apeurer|korkutmak|E
+fl-le-collage-nom|le collage|kolaj; yapıştırma|E
+fl-diurne-adj|diurne|gündüze ait|E
+fl-le-latex-nom|le latex|lateks|E

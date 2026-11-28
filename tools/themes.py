@@ -57,9 +57,10 @@ def rule(c):
     return None
 
 
+EXS = {}
 def load_out():
     res = {}
-    for ch in sorted((DIR / "chunks").glob("t*.txt")):
+    for ch in sorted((DIR / "chunks").glob("[tu]*.txt")):
         out = DIR / "out" / ch.name
         if not out.exists(): continue
         a = [l.split("|") for l in ch.read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -75,6 +76,8 @@ def load_out():
             if bad or not codes:
                 print(f"TEMA HATA {ch.name}:{i+1} kod {y[1]!r}"); continue
             res[x[0]] = codes
+            if len(y) >= 4 and y[2].strip():
+                EXS[x[0]] = {"fr": y[2].strip(), "tr": y[3].strip()}
     return res
 
 
@@ -83,9 +86,24 @@ def apply(cards):
     for c in cards:
         th = out.get(c["id"]) or rule(c)
         if th: c["th"] = th
+        if not c["ex"] and c["id"] in EXS: c["ex"] = [EXS[c["id"]]]
         else: miss += 1
     return miss
 
+
+if __name__ == "__main__" and sys.argv[1:] == ["chunk2"]:
+    cards = json.loads((ROOT / "data" / "seed.json").read_text(encoding="utf-8"))["cards"]
+    done = load_out()
+    todo = [c for c in cards if rule(c) is None and c["id"] not in done]
+    for f in (DIR / "chunks").glob("t*.txt"):
+        if not (DIR / "out" / f.name).exists(): f.unlink()
+    N = 300
+    for i in range(0, len(todo), N):
+        lines = [f'{c["id"]}|{c["fr"]}|{c["tr"][:45]}|{"" if c["ex"] else "E"}' for c in todo[i:i + N]]
+        (DIR / "chunks" / f"u{i // N + 1:02d}.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(len(todo), "kart,", sum(1 for c in todo if not c["ex"]), "örneksiz,", (len(todo) + N - 1) // N, "parça")
+    noex_done = [c["fr"] for c in cards if c["id"] in done and not c["ex"]]
+    print("temalı ama örneksiz:", len(noex_done))
 
 if __name__ == "__main__" and sys.argv[1:] == ["chunk"]:
     cards = json.loads((ROOT / "data" / "seed.json").read_text(encoding="utf-8"))["cards"]

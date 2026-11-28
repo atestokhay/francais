@@ -532,6 +532,8 @@ from grammar import apply as apply_gender
 from add_flelex import add as add_flelex
 add_flelex(cards, order)
 print("sans genre:", apply_gender(cards.values()))
+from themes import apply as apply_themes
+print("temasız:", apply_themes(cards.values()))
 for c in cards.values(): c["tags"] = [t for t in c.get("tags", []) if not t.startswith("Defter")]
 EXTR = {}
 for f in sorted((Path(__file__).resolve().parent.parent / "sources" / "extr").glob("e??.txt")):

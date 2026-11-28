@@ -1,0 +1,300 @@
+synthétique|mz
+adepte|ai
+bohémien|to
+standard|ni
+pirogue|ul
+critère|ds
+résidu|ni
+régional|to
+olympique|sp
+amélioration|ey
+choquant|ni
+recueil|sa
+paternité|ai
+retracer|ds
+intensif|ni
+stabilité|ni
+citadin|sh
+fédération|to
+classement|sp
+mensuel|ze
+gouvernemental|to
+candidature|is
+bourgade|sh
+gaulois|ta
+pop|sa
+préhistorique|ta
+automobiliste|ul
+sire|ta
+courageusement|du
+diamètre|ni
+cadrer|ey
+muscler|sp
+foncier|ek
+diffusion|sa
+typiquement|dl
+périple|ul
+logiciel|bi
+numérique|bi
+cinématographique|sa
+variable|ni
+science-fiction|sa
+humanitaire|to
+marathon|sp
+littoral|do
+dominical|ze
+féministe|to
+éducatif|eg
+exotisme|ul
+mobylette|ul
+provincial|sh
+débutant|eg
+bricolage|ev
+fécondité|vu
+design|sa
+insécurité|hu
+sélectif|ni
+baccalauréat|eg
+ethnique|to
+copieux|yi
+flore|hy
+reggae|sa
+ferment|yi
+technologique|bi
+révolutionner|ey
+pique-niquer|yi
+celte|ta
+tambourin|sa
+salarié|is
+subventionner|ek
+cohabitation|ai
+lyonnais|dn
+celtique|ta
+centraliser|to
+immigrer|to
+féminisme|to
+robotique|bi
+convivialité|ai
+maghrébin|dn
+écologie|do
+ménestrel|ta
+high-tech|bi
+participant|ey
+interactif|bi
+surgelé|yi
+colocation|ev
+gallo-romain|ta
+foutre|ka
+truc|dl
+parent|ai
+lâcher|ey
+gueule|vu
+con|du
+filer|ey
+moindre|ni
+arracher|ey
+pur|ni
+crever|ey
+chair|vu
+lieutenant|ta
+fric|ek
+parti|to
+étendre|ey
+foi|ta
+enfer|ta
+enfoncer|ey
+guère|dl
+ficher|ka
+virer|ey
+pote|ai
+meurtre|hu
+plonger|sp
+écarter|ey
+trait|ni
+souci|du
+balancer|ey
+commandant|ta
+achever|ey
+disposer|ey
+cadavre|hu
+vider|ey
+avaler|yi
+ravir|du
+terme|eg
+éclat|ni
+vaisseau|ul
+bombe|ta
+comte|ta
+abattre|ey
+cuir|mz
+univers|do+bi
+tache|ev
+laisse|hy
+génie|ds
+fouiller|ey
+solitude|du
+claquer|ey
+cellule|bi
+aube|ze
+coincer|ey
+bosser|is
+angoisse|du
+rang|ni
+gloire|to
+céder|ey
+crâne|vu
+commettre|hu
+surgir|ey
+unité|ni
+subir|ey
+rat|hy
+cuisse|vu
+comité|to
+fournir|ek
+rigoler|du
+démon|ta
+circonstance|ds
+veiller|ey
+obscur|ni
+résoudre|ds
+tendresse|du
+souffrance|du|Il cache sa souffrance derrière un sourire.|Acısını bir gülümsemenin arkasına saklıyor.
+désigner|ds|Le directeur a désigné un nouveau responsable.|Müdür yeni bir sorumlu atadı.
+flotter|ey|Les drapeaux flottent au vent.|Bayraklar rüzgârda dalgalanıyor.
+tueur|hu|La police recherche le tueur.|Polis katili arıyor.
+allure|ey|Il roule à toute allure.|Son hızla gidiyor.
+cercle|ni|Les enfants forment un cercle.|Çocuklar bir çember oluşturuyor.
+bouffer|yi|On a bien bouffé ce soir !|Bu akşam iyi tıkındık!
+soupirer|du|Elle soupire de fatigue.|Yorgunluktan iç çekiyor.
+horizon|do|Le soleil disparaît à l'horizon.|Güneş ufukta kayboluyor.
+égard|dl|Il est très gentil à mon égard.|Bana karşı çok nazik.
+au-delà|dl|Au-delà de la rivière, il y a une forêt.|Nehrin ötesinde bir orman var.
+lien|ai|Il existe un lien fort entre eux.|Aralarında güçlü bir bağ var.
+lutter|ey|Nous luttons contre la pollution.|Kirliliğe karşı mücadele ediyoruz.
+redresser|ey|Redresse le dos quand tu es assis.|Otururken sırtını dikleştir.
+contempler|vu|Nous contemplons le coucher du soleil.|Gün batımını seyre dalıyoruz.
+drogue|hu|La drogue détruit des vies.|Uyuşturucu hayatları mahvediyor.
+navire|ul|Le navire quitte le port.|Gemi limandan ayrılıyor.
+venu|ey|Bienvenue aux nouveaux venus !|Yeni gelenlere hoş geldiniz!
+sueur|vu|Il est couvert de sueur après la course.|Koşudan sonra ter içinde.
+nation|to|Toute la nation fête la victoire.|Bütün millet zaferi kutluyor.
+fameux|ni|Voici le fameux gâteau de ma grand-mère.|İşte büyükannemin meşhur pastası.
+vêtir|gi|Il était vêtu d'un long manteau.|Uzun bir palto giymişti.
+lueur|do|On voit une lueur au bout du couloir.|Koridorun sonunda bir ışıltı görünüyor.
+censé|ds|Tu es censé arriver à huit heures.|Saat sekizde gelmen gerekiyor.
+régner|ta|Le roi a régné pendant trente ans.|Kral otuz yıl hüküm sürdü.
+dingue|du|C'est dingue, cette histoire !|Bu hikâye inanılmaz!
+procès|hu|Le procès commence lundi.|Dava pazartesi başlıyor.
+étaler|ey|J'étale du beurre sur le pain.|Ekmeğe tereyağı sürüyorum.
+minuscule|ni|Il habite dans un appartement minuscule.|Minicik bir dairede oturuyor.
+grille|sh|La grille du parc est fermée.|Parkın parmaklıklı kapısı kapalı.
+détourner|ey|Il détourne les yeux.|Gözlerini başka yöne çeviriyor.
+sorcier|sa|La sorcière vit dans la forêt.|Cadı ormanda yaşıyor.
+coffre|ul|Mets les valises dans le coffre.|Valizleri bagaja koy.
+poule|hy|La poule a pondu un œuf.|Tavuk bir yumurta yumurtladı.
+paupière|vu|Ses paupières sont lourdes de sommeil.|Uykudan göz kapakları ağırlaşmış.
+commandement|ta|Il prend le commandement de l'équipe.|Ekibin komutasını alıyor.
+juif|ta|Le quartier juif est très ancien.|Yahudi mahallesi çok eski.
+effrayer|du|Le bruit a effrayé les enfants.|Gürültü çocukları korkuttu.
+cool|ka|Ton nouveau prof est cool.|Yeni hocan çok rahat biri.
+chute|ey|Il s'est blessé lors d'une chute.|Bir düşüş sırasında yaralandı.
+majesté|ta|Sa Majesté arrive au palais.|Majesteleri saraya geliyor.
+noyer|ey|Il a failli se noyer dans la mer.|Az kalsın denizde boğuluyordu.
+ongle|vu|Elle se coupe les ongles.|Tırnaklarını kesiyor.
+appliquer|ey|Il faut appliquer la règle.|Kuralı uygulamak gerekiyor.
+chagrin|du|Elle a du chagrin depuis son départ.|O gittiğinden beri kederli.
+viser|ey|Il vise le centre de la cible.|Hedefin ortasına nişan alıyor.
+démarrer|ul|La voiture ne démarre pas.|Araba çalışmıyor.
+cruel|du|C'est un homme cruel.|Zalim bir adam.
+humide|do|L'air est humide aujourd'hui.|Bugün hava nemli.
+gonfler|ey|Je gonfle les ballons pour la fête.|Parti için balonları şişiriyorum.
+hâte|du|J'ai hâte de te revoir.|Seni yeniden görmek için sabırsızlanıyorum.
+empereur|ta|Napoléon est devenu empereur en 1804.|Napolyon 1804'te imparator oldu.
+pointer|ey|Il pointe le doigt vers la mer.|Parmağıyla denizi gösteriyor.
+jadis|ze|Jadis, ce village était très riche.|Bir zamanlar bu köy çok zengindi.
+là-dessus|dl|Je n'ai rien à dire là-dessus.|Bu konuda söyleyecek bir şeyim yok.
+constituer|ey|Ces douze pays constituent un groupe.|Bu on iki ülke bir grup oluşturuyor.
+franchement|dl|Franchement, je n'aime pas ce film.|Açıkçası bu filmi sevmiyorum.
+exécuter|ey|Il exécute les ordres du chef.|Şefin emirlerini yerine getiriyor.
+signal|ul|Attends le signal pour partir.|Yola çıkmak için işareti bekle.
+créature|sa|Une étrange créature sort de l'eau.|Sudan tuhaf bir yaratık çıkıyor.
+colonne|sh|Le temple a de grandes colonnes.|Tapınağın büyük sütunları var.
+soie|mz|Elle porte une écharpe en soie.|İpek bir eşarp takıyor.
+punir|hu|Le professeur a puni l'élève.|Öğretmen öğrenciyi cezalandırdı.
+bloquer|ey|La neige bloque la route.|Kar yolu kapatıyor.
+malin|du|Le renard est un animal malin.|Tilki kurnaz bir hayvandır.
+cogner|ey|Il s'est cogné la tête contre la porte.|Başını kapıya çarptı.
+jouir|du|Il jouit d'une bonne santé.|Sağlığı yerinde.
+fragile|ni|Attention, ce vase est fragile.|Dikkat, bu vazo kırılgan.
+enceinte|vu|Ma sœur est enceinte de six mois.|Kız kardeşim altı aylık hamile.
+nerf|vu|Ce bruit me tape sur les nerfs.|Bu gürültü sinirimi bozuyor.
+digne|du|Il est digne de confiance.|Güvene layık biri.
+efforcer|ey|Je m'efforce de parler lentement.|Yavaş konuşmaya çabalıyorum.
+cage|hy|L'oiseau chante dans sa cage.|Kuş kafesinde ötüyor.
+rumeur|ds|Une rumeur circule dans l'école.|Okulda bir söylenti dolaşıyor.
+débarquer|ul|Les passagers débarquent du bateau.|Yolcular gemiden iniyor.
+entretenir|ev|Il entretient bien son jardin.|Bahçesinin bakımını iyi yapıyor.
+poignée|ev|Tourne la poignée de la porte.|Kapının kolunu çevir.
+dissimuler|ey|Il dissimule mal sa colère.|Öfkesini pek gizleyemiyor.
+délicat|ni|C'est une question délicate.|Hassas bir soru.
+guetter|ey|Le chat guette la souris.|Kedi fareyi kolluyor.
+embarquer|ul|Les passagers embarquent à dix heures.|Yolcular saat onda uçağa biniyor.
+pression|bi|Vérifie la pression des pneus.|Lastiklerin basıncını kontrol et.
+ôter|ey|Ôte tes chaussures avant d'entrer.|İçeri girmeden ayakkabılarını çıkar.
+instrument|sa|Tu joues d'un instrument ?|Bir çalgı çalıyor musun?
+nuque|vu|J'ai mal à la nuque.|Ensem ağrıyor.
+épuiser|vu|Ce long voyage m'a épuisé.|Bu uzun yolculuk beni bitkin düşürdü.
+repérer|ey|J'ai repéré un bon restaurant.|İyi bir restoran gözüme kestirdim.
+bagnole|ul|Il a acheté une nouvelle bagnole.|Yeni bir araba almış.
+pompe|mz|La pompe à eau est en panne.|Su pompası bozuk.
+singe|hy|Le singe grimpe à l'arbre.|Maymun ağaca tırmanıyor.
+percer|ey|Il perce un trou dans le mur.|Duvarda bir delik açıyor.
+empreinte|hu|La police a trouvé des empreintes.|Polis parmak izleri buldu.
+extrême|ni|Il fait un froid extrême.|Aşırı soğuk var.
+ordure|do|Les ordures sont ramassées le lundi.|Çöpler pazartesi toplanıyor.
+incliner|ey|Il incline la tête pour saluer.|Selam vermek için başını eğiyor.
+reflet|do|Je vois mon reflet dans l'eau.|Sudaki aksimi görüyorum.
+prétexte|ds|Il cherche un prétexte pour partir.|Gitmek için bir bahane arıyor.
+volant|ul|Garde les mains sur le volant.|Ellerini direksiyonda tut.
+filet|sp|Le ballon est dans le filet !|Top ağlarda!
+inquiétude|du|Ton silence cause de l'inquiétude.|Sessizliğin endişeye yol açıyor.
+saigner|vu|Mon nez saigne.|Burnum kanıyor.
+division|ni|Les enfants apprennent la division.|Çocuklar bölme işlemini öğreniyor.
+vaguement|ni|Je me souviens vaguement de lui.|Onu belli belirsiz hatırlıyorum.
+persuader|ds|Il m'a persuadé de rester.|Kalmam için beni ikna etti.
+enfiler|gi|J'enfile un pull et je sors.|Bir kazak geçirip çıkıyorum.
+flot|do|Un flot de touristes envahit la ville.|Bir turist akını şehri istila ediyor.
+vertu|du|La patience est une vertu.|Sabır bir erdemdir.
+emplir|ey|La joie emplit son cœur.|Sevinç kalbini dolduruyor.
+bloc|eg|Je note tout sur mon bloc.|Her şeyi not defterime yazıyorum.
+revolver|ta|Le bandit sort son revolver.|Haydut tabancasını çıkarıyor.
+bal|sa|Ils dansent au bal du village.|Köy balosunda dans ediyorlar.
+whisky|yi|Il boit un verre de whisky.|Bir kadeh viski içiyor.
+fondre|do|La neige fond au soleil.|Kar güneşte eriyor.
+culotte|gi|L'enfant porte une culotte courte.|Çocuk kısa bir şort giymiş.
+veine|vu|L'infirmière cherche une veine.|Hemşire bir damar arıyor.
+soumettre|ds|Je soumets mon projet au directeur.|Projemi müdüre sunuyorum.
+maudit|ta|Cette maudite voiture ne démarre pas !|Bu kahrolası araba çalışmıyor!
+douloureux|vu|C'est une blessure douloureuse.|Acı veren bir yara.
+entreprendre|ey|Il a entrepris un long voyage.|Uzun bir yolculuğa girişti.
+exciter|du|Le match excite les supporters.|Maç taraftarları heyecanlandırıyor.
+estomac|vu|J'ai mal à l'estomac.|Midem ağrıyor.
+pente|do|La rue monte en pente raide.|Sokak dik bir yokuşla çıkıyor.
+luxe|ek|Ils vivent dans le luxe.|Lüks içinde yaşıyorlar.
+soupçonner|hu|La police soupçonne le voisin.|Polis komşudan şüpheleniyor.
+paire|ni|J'ai acheté une paire de chaussures.|Bir çift ayakkabı aldım.
+raccrocher|bi|Ne raccroche pas, j'arrive !|Kapatma, geliyorum!
+pile|bi|La télécommande n'a plus de piles.|Kumandanın pili bitti.
+pistolet|ta|Le policier porte un pistolet.|Polis tabanca taşıyor.
+vaincre|ta|Notre armée a vaincu l'ennemi.|Ordumuz düşmanı yendi.
+buter|ey|J'ai buté contre une pierre.|Bir taşa takıldım.
+approche|ey|L'approche de l'hiver se fait sentir.|Kışın yaklaştığı hissediliyor.
+poudre|mz|Elle met de la poudre sur son visage.|Yüzüne pudra sürüyor.
+forcément|dl|Ce n'est pas forcément vrai.|Bu illa ki doğru değil.
+grange|hy|Le foin est rangé dans la grange.|Saman ambarda duruyor.
+canard|hy|Les canards nagent sur le lac.|Ördekler gölde yüzüyor.
+suspendre|ey|Le match est suspendu à cause de la pluie.|Maç yağmur yüzünden askıya alındı.
+serré|ni|Ce pantalon est trop serré.|Bu pantolon çok dar.
+couche|ni|Une couche de neige couvre la route.|Yolu bir kar tabakası kaplıyor.
+tracer|eg|Trace une ligne droite.|Düz bir çizgi çiz.
+poignet|vu|Il porte une montre au poignet.|Bileğinde bir saat var.
