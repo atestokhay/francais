@@ -115,7 +115,8 @@ h3{font-size:18px}
 .chip .x{margin-left:6px;color:var(--muted);font-family:var(--sans)}
 .rel{margin-top:18px}
 .rel .eyebrow{margin-bottom:8px}
-.rate{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.ratehint{text-align:center;font-size:12.5px;color:var(--muted);margin-top:18px}
+.rate{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:8px}
 .rate button{border:1px solid var(--line2);background:var(--paper);border-radius:12px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;font-weight:600;font-size:14px}
 .rate button span{font-weight:400;font-size:12px;color:var(--muted)}
 .rate button kbd{font-family:var(--sans);font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-top:4px}
@@ -294,7 +295,14 @@ function lsSet(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); return t
 function shuffle(a){ for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 function startOfDay(t){ const d=new Date(t); d.setHours(0,0,0,0); return d.getTime(); }
 function dayKey(t){ const d=new Date(t); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
-function fmtIv(days){ if (days===0) return "2 min"; if (days<30) return days+" j"; return Math.round(days/30)+" mois"; }
+function fmtIv(days){
+  if (days===0) return "2 minutes";
+  if (days===1) return "1 jour";
+  if (days%7===0 && days<30) return (days/7)+" semaine"+(days>7?"s":"");
+  if (days<30) return days+" jours";
+  return Math.round(days/30)+" mois";
+}
+function whenIv(days){ return days===0 ? "dans 2 min" : days===1 ? "demain" : "dans " + fmtIv(days); }
 function fmtDate(t){ return new Date(t).toLocaleDateString("fr-FR",{day:"numeric",month:"short",year: new Date(t).getFullYear()!==new Date().getFullYear()?"numeric":undefined}); }
 function fmtWhen(t){
   const d = t - now();
@@ -379,7 +387,7 @@ function schedule(s, r, t=now()){
     first: s && s.first || t,
   };
 }
-function previewLabel(s, r){ const n = schedule(s, r); return r === 0 ? "2 min" : fmtIv(LADDER[n.level]); }
+function previewLabel(s, r){ const n = schedule(s, r); return r === 0 ? whenIv(0) : whenIv(LADDER[n.level]); }
 function rate(id, r){
   const s = srsOf(id), n = schedule(s, r);
   const hist = ((USER[id] && USER[id].hist) || []).concat([{ t: n.last, r, l: n.level }]).slice(-HIST_MAX);
@@ -657,7 +665,7 @@ function renderSession(app){
           ${relChips(c, true)}
         </div>` : `<button class="btn dark reveal" id="show">Afficher la réponse</button>`}
     </div>
-    ${session.shown ? `<div class="rate">${RATINGS.map((r,i)=>`<button class="r${i}" data-rate="${i}">${r.label}<span>${previewLabel(s,i)}</span><kbd>${r.key}</kbd></button>`).join("")}</div>` : ""}
+    ${session.shown ? `<div class="ratehint">Quand revoir ce mot ?</div><div class="rate">${RATINGS.map((r,i)=>`<button class="r${i}" data-rate="${i}">${r.label}<span>${previewLabel(s,i)}</span><kbd>${r.key}</kbd></button>`).join("")}</div>` : ""}
     <div class="hint">${session.shown?"1 · 2 · 3 · 4 pour répondre":"Espace pour retourner la carte"} · Échap pour quitter</div>`;
   $("#quit").onclick = () => go("accueil");
   $("#edit").onclick = () => go("ajouter", { id, ret:"session" });
@@ -780,7 +788,7 @@ function renderDetail(app){
         <div class="kv">
           <div><b>${STATUS_FR[st]}</b><span>statut</span></div>
           <div><b>${s?fmtWhen(s.due):"—"}</b><span>prochaine révision</span></div>
-          <div><b>${s?(s.level<0?"2 min":fmtIv(LADDER[s.level])):"—"}</b><span>intervalle</span></div>
+          <div><b>${s?(s.level<0?"2 minutes":fmtIv(LADDER[s.level])):"—"}</b><span>intervalle</span></div>
           <div><b>${s?s.reps:0}${s&&s.lapses?` · ${s.lapses} oubli${s.lapses>1?"s":""}`:""}</b><span>répétitions</span></div>
         </div>
         ${hist.length?`<div class="hist">${hist.slice().reverse().slice(0,20).map(h=>`<span>${fmtDate(h.t)} — ${RATINGS[h.r].label}</span>`).join("")}</div>`:""}
