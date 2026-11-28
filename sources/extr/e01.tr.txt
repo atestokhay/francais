@@ -1,0 +1,460 @@
+Ben öğrenciyim.
+Bir kedim var.
+Spor yapıyorum.
+Ne diyorsun?
+Üniversiteye gidiyorum.
+Bir kuş görüyorum.
+Fransızca konuşmayı biliyorum.
+Sana yardım edebilirim.
+Bir kahve istiyorum.
+Derslerime çalışmam lazım.
+Üniversiteye gitmek için otobüse biniyorum.
+Bizimle geliyor musun?
+Saat sekizde çıkıyorum.
+Tren gara varıyor.
+Kardeşime bir kitap veriyorum.
+Fransızca konuşuyorum.
+Müzik dinlemeyi seviyorum.
+Bence haklısın.
+Bu şehri tanıyorum.
+İstanbul'da yaşıyorum.
+Bir mektup yazıyorum.
+Bir roman okuyorum.
+Arkadaşımı bekliyorum.
+Hiçbir şey duymuyorum.
+İş değiştiriyor.
+Tatilimi düşünüyorum.
+Anahtarlarımı buluyorum.
+Bu hafta sonu evde kalıyorum.
+Montumu giyiyorum.
+Mavi bir elbise giyiyor.
+Saati soruyorum.
+Soruma cevap ver.
+Kapıyı aç.
+Kapıyı kapat.
+Girin, lütfen.
+Bu akşam dışarı çıkıyoruz.
+Otobüse biniyorum.
+Bir sonraki durakta iniyorum.
+Kar yağıyor.
+Okula gitmek için on dakika yürüyorum.
+Sabahları koşuyorum.
+Bir elma yiyorum.
+Su içiyorum.
+Gecede sekiz saat uyuyorum.
+Yeni bir gömlek alıyorum.
+Kitap satıyor.
+Kartla ödüyorum.
+Bu kitap kaç para?
+Takımımız maçı kazanıyor.
+Kalemimi kaybettim.
+Dersler saat dokuzda başlıyor.
+İşimi bitiriyorum.
+Dümdüz devam edin.
+Bir elbise seçiyorum.
+Öğretmen dersi anlatıyor.
+Dersi anlıyorum.
+Fransızca öğreniyorum.
+Anahtarlarımı hep unutuyorum.
+Telefonumu arıyorum.
+Bu ceketi deniyorum.
+Telefonumu kullanıyorum.
+Ödevlerini yapmana yardım ediyorum.
+Cumartesileri çalışıyorum.
+Çocuklar bahçede oynuyor.
+Çok güzel şarkı söylüyor.
+Bir film izliyorum.
+Müzik dinliyorum.
+Güzel kokuyor!
+Birlikte çok gülüyoruz.
+Bebek ağlıyor.
+Kız kardeşime mesaj gönderiyorum.
+Bir mektup alıyorum.
+Akşam yemeğini hazırlıyorum.
+Odamı temizliyorum.
+Bir bardak kırdım.
+Bu fabrika araba üretiyor.
+Babam hızlı araba kullanıyor.
+Bu sokağı takip edin.
+Anneme çiçek hediye ediyorum.
+Doğayı korumak gerekir.
+Eşyalarımı topluyorum.
+Arabamı tamir ediyor.
+Sabahları erken uyanıyorum.
+Saat yedide kalkıyorum.
+Ellerimi yıkıyorum.
+Dışarı çıkmadan önce makyaj yapıyor.
+Sabahları giyiniyorum.
+Acele et, geç kaldık!
+Parkta geziniyoruz.
+Pazar günleri dinleniyorum.
+Oturun, lütfen.
+Karşıdan karşıya geçin.
+Geç yatıyorum.
+Çok fazla para harcıyorum.
+Borcunu geri ödüyor.
+Uçuşu iptal ediyorlar.
+Buraya imzalayın, lütfen.
+Arkadaşlarımı akşam yemeğine davet ediyorum.
+Yardımınız için teşekkür ederim.
+Geç kaldığım için özür dilerim.
+Başarın için seni tebrik ederim!
+Sana arkadaşımı tanıştırayım.
+Geçen yıl evlendiler.
+2007'de doğdum.
+Çiçekler kışın ölür.
+Çok eğleniyoruz.
+Yolu karıştırdım.
+Gelmem için beni ikna etti.
+Burada sigara içmek yasak.
+Temmuzda bir seyahat planlıyoruz.
+Bilim her gün ilerliyor.
+Habere şaşırdım.
+Geleceğimi düşünüyorum.
+Mühendis olmak istiyorum.
+Hareket saat dokuzda.
+Bir daireyi paylaşıyoruz.
+Varış öğlen olarak bekleniyor.
+Arkadaşım çok konuşkan.
+Aşktan bahsediyor.
+Dostluğumuz çok güçlü.
+Bu hikâye inanılmaz.
+Tarih konusunda bilgisi iyi.
+Hayat güzel.
+Bana evini anlat.
+Üniversiteye kayıt zorunludur.
+Geçmişinden bahsediyor.
+Bu bana zaman kazandırıyor.
+Diplomasını aldı.
+Telefonumu unuttum.
+Cevap doğru.
+Projeden o sorumlu.
+Mağaza açık.
+Şehri keşfediyorum.
+Bu keşif dünyayı değiştirdi.
+Müzeye giriş ücretsiz.
+Saat altıda eve dönüyorum.
+Çıkış sağda.
+Her gün yürüyüş yapıyorum.
+Koşu yapıyorum.
+Yemek hazır.
+Akşamları geç uyuyorum.
+Bu alışveriş gereksizdi.
+Satış yarın başlıyor.
+Hayat pahalılığı artıyor.
+Zor bir seçim.
+Doğru kararı verdi.
+Araştırma alanında çalışıyor.
+Bilgisayar bilimlerinde araştırmacı.
+İşim saat dokuzda başlıyor.
+Çalışkan bir öğrenci.
+İyi bir oyuncu.
+Bu şarkıya bayılıyorum.
+Popüler bir şarkıcı.
+Çok duyarlı biri.
+Garson menüyü getiriyor.
+İstanbul büyük bir şehir.
+Dedem yaşlı.
+Duş banyoda.
+Kuaföre gidiyorum.
+Yağmur dışarı çıkmamızı engelliyor.
+Tren gardan kalkıyor.
+Araba garajda.
+Kaplumbağa yavaş.
+Sabahtan beri yağmur yağıyor.
+Şemsiyemi alıyorum.
+Çocuklar karda oynuyor.
+Hava kirliliği bir sorun.
+Geri dönüşüm çevreyi korur.
+Harcamalar her ay artıyor.
+Ülke ekonomisi büyüyor.
+Ekonomik durum zor.
+Teslimat üç gün sürüyor.
+Selam, nasılsın?
+Kız kardeşim evli.
+Kocası bir ofiste çalışıyor.
+Ailesi boşanmış.
+Film sıkıcı.
+Eğlenceli bir oyun.
+Gar yakın.
+Erkek kardeşim bekâr.
+Kurallara uymak gerekir.
+Hemşire doktora yardım ediyor.
+Eczacı bana tavsiye veriyor.
+Öğretmen Fransızca öğretiyor.
+Öğretmen dersi anlatıyor.
+Bilgisayar mühendisi.
+Parlak bir bilim insanı.
+Avukat olarak çalışıyor.
+Polis insanlara yardım ediyor.
+İtfaiyeci yangını söndürüyor.
+Gazeteci bir makale yazıyor.
+Victor Hugo ünlü bir yazardır.
+Ünlü bir oyuncu.
+Aşçı güzel bir yemek hazırlıyor.
+Fırıncı güzel ekmek yapıyor.
+Pastacı güzel pastalar yapıyor.
+Kasap eti kesiyor.
+Çiftçi tarlada çalışıyor.
+Satıcı bir mağazada çalışıyor.
+Esnaf dükkânını açıyor.
+Şirket müdürü burada değil.
+Bugün çok mutluyum.
+Bugün üzgün.
+Arkadaşına küs.
+Annem endişeli.
+İçim rahatladı!
+Sonuçtan hayal kırıklığına uğradı.
+Kıskanç değil.
+Seni gördüğüme çok sevindim.
+Taze ekmek alıyorum.
+Ekmekle peynir yiyorum.
+Tereyağlı ekmek yiyorum.
+Fırında tavuk yiyorum.
+Izgara balık yiyorum.
+Tavuklu pilav yiyorum.
+Salataya sarımsak ekliyorum.
+Et yiyorum.
+Sıcak bir çorba içiyorum.
+Reçelli ekmek yiyorum.
+Salataya biraz yağ ekliyorum.
+Makarna yemeyi seviyorum.
+Sabahları gevrek yiyorum.
+Sabahları kahve içiyorum.
+Sıcak çay içiyorum.
+Bir bardak süt içiyorum.
+Çikolata yemeyi seviyorum.
+Soğuk bir limonata içiyorum.
+Çikolatalı dondurma yiyorum.
+Bir domates doğruyorum.
+Patates yiyorum.
+Bir havuç yiyorum.
+Taze bir salata yiyorum.
+Kabak pişiriyorum.
+Patlıcan yemeyi seviyorum.
+Ormanda mantar arıyorum.
+Lahana pişiriyorum.
+Bir soğan doğruyorum.
+Maymun muz yiyor.
+Çilek yemeyi seviyorum.
+Portakal suyu içiyorum.
+Turuncu rengi seviyorum.
+Fıstıklı dondurmayı seviyorum.
+Yer fıstığı yemeyi seviyorum.
+Cevizli kek çok lezzetli.
+Fındık yemeyi seviyorum.
+Badem yiyorum.
+Çaya limon ekliyorum.
+Üzüm yiyor.
+Patates kızartması yiyorum.
+Fırında patates pişiriyorum.
+Mantarlar tavada pişirilir.
+Fırında tavuğu seviyorum.
+Ekmek taze.
+Çorba tencerede pişiyor.
+Çorba büyük tencerede kaynıyor.
+Yumurtaları tavada pişiriyorum.
+Sebzeleri kesme tahtasında doğruyorum.
+Tabakları masaya koy.
+Çatalla yiyorum.
+Çorbayı kaşıkla içiyorum.
+Peçete kullanıyorum.
+Sebzeleri doğramak için şef bıçağı kullanıyorum.
+Bardağımı suyla dolduruyorum.
+Çorbaya tuz ekliyorum.
+Tuz ve karabiber ekliyorum.
+Çorbaya maydanoz ekliyorum.
+Naneli çayı seviyorum.
+Bir şişe su alıyorum.
+Bir tablet çikolata alıyorum.
+Bir dilim pasta istiyorum.
+Bir kavanoz reçel alıyorum.
+Bir paket bisküvi alıyorum.
+Soğanları doğruyorum.
+Tuz ekliyorum.
+Bu çorbanın tadına bak.
+Herkese karşı çok nazik.
+Amcam çok cömert.
+Cesur bir öğrenci.
+Ciddi bir öğrenci.
+Bu film çok komik.
+Hırslı bir genç adam.
+Biraz bencil.
+Erkek kardeşim inatçı.
+Tembel değil, iyi çalışıyor.
+Biraz utangaç.
+Bu köpek kötü değil.
+Paris'e gidiyorum.
+Trafik yüzünden geç kaldım.
+Banka postanenin yanında.
+Hoşça kal, yarın görüşürüz!
+Hastane eczanenin sağında.
+Park müzenin solunda.
+Onu bir bıçak yardımıyla açıyorum.
+Gelecekte daha dikkatli olacağım.
+Yurt dışında okuyor.
+Ders tam vaktinde başlıyor.
+İçerisi sıcak.
+Hem komik hem zeki.
+Yağmur yağmazsa geliyorum.
+Bence bu harika bir fikir.
+Yarından itibaren diyete başlıyorum.
+Yaklaşık yirmi kişi var.
+Projen hakkında konuşuyoruz.
+Çıkıyorum, birazdan görüşürüz!
+Doğrusu bu filmi beğenmedim.
+Davetini kabul ediyorum.
+Şimdiki durum zor.
+Şu anda Paris'te çalışıyorum.
+Hesap, lütfen.
+Çikolataya bayılırım.
+Adresin ne?
+Havalimanına taksiyle gidiyorum.
+Hava berbat.
+Sınavımı geçmek için tekrar yapıyorum.
+Fas Afrika'dadır.
+Kaç yaşındasın?
+Hoş bir yer.
+Tarım iklime bağlıdır.
+Böylece sorunu çözdük.
+Cezayir, Cezayir'in başkentidir.
+Berlin Almanya'nın başkentidir.
+Öğretmenim Alman.
+Paris'e tek yön bir bilet, lütfen.
+Yağmur yağıyor, o yüzden evde kalıyorum.
+Annesi hastayken o dışarı çıkıyor.
+Fransızcamı geliştirmek istiyorum.
+Fransızcam gelişiyor.
+Arkadaşım Amerikalı.
+Güney Amerika'da seyahat ediyor.
+Bu benim arkadaşım.
+Sonuçları analiz ediyoruz.
+İngiliz çayı meşhurdur.
+Londra İngiltere'dedir.
+Kedi bir ev hayvanıdır.
+Bu yıl üniversitede okuyorum.
+Geçen yıl Paris'teydim.
+Doğum günüm martta.
+Ağustosta hava çok sıcak.
+Dördüncü kattaki bir dairede oturuyorum.
+Bu kitap kız kardeşime ait.
+Annemi arıyorum.
+Benim adım Deniz.
+Fransızca öğrenmek için bir uygulama kullanıyorum.
+Yardımını takdir ediyorum.
+Dersten sonra eve dönüyorum.
+Ben gittikten sonra telefon etti.
+Öğleden sonra çalışıyorum.
+Bahçede büyük bir ağaç var.
+Mimar olarak çalışıyor.
+Seyahat etmek için paraya ihtiyacım var.
+Her hafta harçlık alıyorum.
+Buenos Aires Arjantin'dedir.
+Argümanın ikna edici.
+Kıyafetlerim gardıropta.
+Otobüsü durakta bekliyorum.
+Yetenekli bir sanatçı.
+Asansör bozuk.
+Japonya Asya'dadır.
+Yeterince param yok.
+Atletizm yapıyor.
+Hedefimize ulaştık.
+Ev sokağın sonunda.
+Eczane sokağın köşesinde.
+Yorgun değilim, tam tersine!
+Başta zordu.
+Bahçe sokağın dibinde.
+Uyumak yerine oyun oynuyor.
+Çeşme meydanın ortasında.
+En azından bir mesajla cevap ver.
+Seninle işin hakkında konuşmak istiyorum.
+Komşu benim alt katımda oturuyor.
+Lamba masanın üstünde.
+Fiyatlar artıyor.
+Bugün hava güzel.
+Ben de kahveyi severim.
+Kangurular Avustralya'da yaşar.
+Senin kadar kitabım var.
+Sonbaharda çok yağmur yağar.
+Evin etrafında ağaçlar var.
+Bir fincan çay daha istiyorum.
+Eskiden internet yoktu.
+Viyana Avusturya'dadır.
+Yemekten önce ellerimi yıkıyorum.
+Yağmur yağmadan önce çık.
+Bu çözümün tek bir dezavantajı var.
+Kahveyi sütlü içiyorum.
+Uçak öğlen varıyor.
+On sekiz yaşındayım.
+Bir sözlüğe ihtiyacım var.
+Üşüyorum, pencereyi kapatıyorum.
+Seni tanıdığım için şanslıyım.
+Canım kahve çekiyor.
+Acıktım, bir sandviç yiyorum.
+Yorgun görünüyorsun.
+Konser cumartesi günü.
+Başım ağrıyor.
+Köpeklerden korkarım.
+Gelmemekle hata ediyorsun.
+Susadım, su içiyorum.
+Uykum geldi, yatmaya gidiyorum.
+Nisanda sık sık yağmur yağar.
+Balkonda çiçeklerim var.
+Para çekmek için bankaya gidiyorum.
+Sakalı var.
+Arkadaşlarımla basketbol oynuyorum.
+Boğaz'ı tekneyle geçiyoruz.
+Paris güzel bir şehir.
+Eniştem pilot.
+Arkadaşımın kayınpederi çok nazik.
+Çok çalışıyorum.
+Çok kalabalık.
+Bebek uyuyor.
+Belçika birasını sever.
+Brüksel Belçika'dadır.
+Kayınvalide iyi yemek yapar.
+Yengem Ankara'da oturuyor.
+Öğrenciler indirimden yararlanıyor.
+Dinlenmeye ihtiyacım var.
+Bu aptalca bir soru değil.
+Kütüphanede ders çalışıyorum.
+İyi Fransızca konuşuyor.
+Yorgun olmasına rağmen çalışmaya devam ediyor.
+Geliyor musun? — Tabii ki!
+Yakında görüşürüz!
+Bira içiyor.
+Bir tren bileti alıyorum.
+Tuhaf, burada değil.
+Kar beyazdır.
+Gökyüzü mavi.
+Sarı saçlı.
+Sığır etini tavuğa tercih ederim.
+Bir kutu ton balığı alıyorum.
+İyi bir fikir.
+Bu restoran ucuz.
+Çocuklar şekerleri sever.
+Mutluluk parada değil.
+Herkese merhaba.
+İyi günler!
+İyi geceler, yarın görüşürüz.
+İyi akşamlar dostlarım.
+Ağzını aç, lütfen.
+Kasaptan et alıyorum.
+Haşlanmış yumurtayı tercih ederim.
+Fırından kruvasan alıyorum.
+Otelimiz büyük bulvarın üzerinde.
+Burs kazandı.
+Şişe boş.
+Boks yapıyor.
+Kolu kırık.
+Brezilya'da yaşıyor.
+Yemekten sonra dişlerimi fırçalıyorum.
+Kahverengi saçlı.
+Babam ofiste.
+Her gün otobüse biniyorum.
+Hedefim akıcı konuşmak.
+Gelmemen çok yazık.
+Korkuyorum, bu yüzden burada kalıyorum.
+Yarın, yani cumartesi geliyor.
+— Geliyor musun? — Duruma bağlı.
+Çay ya da kahve, benim için fark etmez.

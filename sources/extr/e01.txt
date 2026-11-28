@@ -1,0 +1,460 @@
+Je suis étudiant.
+J'ai un chat.
+Je fais du sport.
+Qu'est-ce que tu dis ?
+Je vais à l'université.
+Je vois un oiseau.
+Je sais parler français.
+Je peux t'aider.
+Je veux un café.
+Je dois étudier mes leçons.
+Je prends le bus pour aller à l'université.
+Tu viens avec nous ?
+Je pars à huit heures.
+Le train arrive à la gare.
+Je donne un livre à mon frère.
+Je parle français.
+J'aime écouter de la musique.
+Je crois que tu as raison.
+Je connais cette ville.
+Je vis à Istanbul.
+J'écris une lettre.
+Je lis un roman.
+J'attends mon ami.
+Je n'entends rien.
+Il change de travail.
+Je pense à mes vacances.
+Je trouve mes clés.
+Je reste à la maison ce week-end.
+Je mets mon manteau.
+Elle porte une robe bleue.
+Je demande l'heure.
+Réponds à ma question.
+Ouvre la porte.
+Ferme la porte.
+Entrez, s'il vous plaît.
+Nous sortons ce soir.
+Je monte dans le bus.
+Je descends à la prochaine station.
+La neige tombe.
+Je marche dix minutes pour aller à l'école.
+Je cours le matin.
+Je mange une pomme.
+Je bois de l'eau.
+Je dors huit heures par nuit.
+J'achète une nouvelle chemise.
+Il vend des livres.
+Je paie par carte.
+Combien coûte ce livre ?
+Notre équipe gagne le match.
+J'ai perdu mon stylo.
+Les cours commencent à neuf heures.
+Je finis mon travail.
+Continuez tout droit.
+Je choisis une robe.
+Le professeur explique la leçon.
+Je comprends la leçon.
+J'apprends le français.
+J'oublie toujours mes clés.
+Je cherche mon portable.
+J'essaie cette veste.
+J'utilise mon téléphone.
+Je t'aide à faire tes devoirs.
+Je travaille le samedi.
+Les enfants jouent dans le jardin.
+Elle chante très bien.
+Je regarde un film.
+J'écoute de la musique.
+Ça sent bon !
+Nous rions beaucoup ensemble.
+Le bébé pleure.
+J'envoie un message à ma sœur.
+Je reçois une lettre.
+Je prépare le dîner.
+Je nettoie ma chambre.
+J'ai cassé un verre.
+Cette usine produit des voitures.
+Mon père conduit vite.
+Suivez cette rue.
+J'offre des fleurs à ma mère.
+Il faut protéger la nature.
+Je range mes affaires.
+Il répare ma voiture.
+Je me réveille tôt le matin.
+Je me lève à sept heures.
+Je me lave les mains.
+Elle se maquille avant de sortir.
+Je m'habille le matin.
+Dépêche-toi, on est en retard !
+Nous nous promenons au parc.
+Je me repose le dimanche.
+Asseyez-vous, s'il vous plaît.
+Traversez la rue.
+Je me couche tard.
+Je dépense trop d'argent.
+Il rembourse sa dette.
+Ils annulent le vol.
+Signez ici, s'il vous plaît.
+J'invite mes amis à dîner.
+Je vous remercie de votre aide.
+Je m'excuse pour mon retard.
+Je te félicite pour ta réussite !
+Je te présente mon ami.
+Ils se sont mariés l'année dernière.
+Je suis né en 2007.
+Les fleurs meurent en hiver.
+Nous nous amusons beaucoup.
+Je me suis trompé de route.
+Il m'a convaincu de venir.
+On interdit de fumer ici.
+Nous prévoyons un voyage en juillet.
+La science progresse chaque jour.
+Je suis surpris par la nouvelle.
+Je pense à mon avenir.
+Je veux devenir ingénieur.
+Le départ est à neuf heures.
+Nous partageons un appartement.
+L'arrivée est prévue à midi.
+Mon amie est très bavarde.
+Il parle d'amour.
+Notre amitié est très forte.
+Cette histoire est incroyable.
+Il a de bonnes connaissances en histoire.
+La vie est belle.
+Décris-moi ta maison.
+L'inscription à l'université est obligatoire.
+Il parle de son passé.
+Cela me permet de gagner du temps.
+Elle a obtenu son diplôme.
+J'ai oublié mon portable.
+La réponse est correcte.
+Elle est responsable du projet.
+Le magasin est ouvert.
+Je découvre la ville.
+Cette découverte a changé le monde.
+L'entrée du musée est gratuite.
+Je rentre à six heures.
+La sortie est à droite.
+Je fais de la marche tous les jours.
+Je fais de la course à pied.
+Le repas est prêt.
+Je m'endors tard le soir.
+Cet achat était inutile.
+La vente commence demain.
+Le coût de la vie augmente.
+C'est un choix difficile.
+Il a pris la bonne décision.
+Elle travaille dans la recherche.
+Il est chercheur en informatique.
+Mon travail commence à neuf heures.
+C'est une étudiante travailleuse.
+C'est un bon joueur.
+J'adore cette chanson.
+C'est un chanteur populaire.
+Elle est très sensible.
+Le serveur apporte le menu.
+Istanbul est une grande ville.
+Mon grand-père est vieux.
+La douche est dans la salle de bains.
+Je vais chez le coiffeur.
+La pluie nous empêche de sortir.
+Le train part de la gare.
+La voiture est dans le garage.
+La tortue est lente.
+La pluie tombe depuis ce matin.
+Je prends mon parapluie.
+Les enfants jouent dans la neige.
+La pollution de l'air est un problème.
+Le recyclage protège l'environnement.
+Les dépenses augmentent chaque mois.
+L'économie du pays est en croissance.
+La situation économique est difficile.
+La livraison prend trois jours.
+Salut, ça va ?
+Ma sœur est mariée.
+Le mari travaille dans un bureau.
+Ses parents sont divorcés.
+Le film est ennuyeux.
+C'est un jeu amusant.
+La gare est proche.
+Mon frère est célibataire.
+Il faut respecter les règles.
+L'infirmière aide le médecin.
+Le pharmacien me donne des conseils.
+Le professeur enseigne le français.
+L'enseignante explique la leçon.
+Il est ingénieur en informatique.
+C'est une scientifique brillante.
+Elle travaille comme avocate.
+Le policier aide les gens.
+Le pompier éteint le feu.
+Le journaliste écrit un article.
+Victor Hugo est un écrivain célèbre.
+Il est un acteur célèbre.
+Le cuisinier prépare un bon repas.
+Le boulanger fait du bon pain.
+Le pâtissier fait de bons gâteaux.
+Le boucher coupe la viande.
+L'agriculteur travaille dans les champs.
+Le vendeur travaille dans un magasin.
+Le commerçant ouvre son magasin.
+Le directeur de l'entreprise est absent.
+Je suis très heureux aujourd'hui.
+Il est triste aujourd'hui.
+Il est fâché avec son ami.
+Ma mère est inquiète.
+Je suis soulagé !
+Il est déçu par le résultat.
+Il n'est pas jaloux.
+Je suis ravi de te voir.
+J'achète du pain frais.
+Je mange du fromage avec du pain.
+Je mange du pain avec du beurre.
+Je mange du poulet rôti.
+Je mange du poisson grillé.
+Je mange du riz avec du poulet.
+J'ajoute de l'ail dans la salade.
+Je mange de la viande.
+Je bois une soupe chaude.
+Je mange du pain avec de la confiture.
+J'ajoute un peu d'huile dans la salade.
+J'aime manger des pâtes.
+Je mange des céréales le matin.
+Je bois un café le matin.
+Je bois du thé chaud.
+Je bois un verre de lait.
+J'aime manger du chocolat.
+Je bois une limonade fraîche.
+Je mange une glace au chocolat.
+Je coupe une tomate.
+Je mange des pommes de terre.
+Je mange une carotte.
+Je mange une salade fraîche.
+Je cuisine des courgettes.
+J'aime manger des aubergines.
+Je cherche des champignons dans la forêt.
+Je cuisine le chou.
+Je coupe un oignon.
+Le singe mange une banane.
+J'aime manger des fraises.
+Je bois un jus d'orange.
+J'aime la couleur orange.
+J'aime la glace à la pistache.
+J'aime manger des cacahuètes.
+Le gâteau aux noix est délicieux.
+J'aime manger des noisettes.
+Je mange des amandes.
+J'ajoute du citron dans le thé.
+Elle mange du raisin.
+Je mange des pommes de terre frites.
+Je cuisine des pommes de terre au four.
+On cuisine les champignons à la poêle.
+J'aime le poulet rôti.
+Le pain est frais.
+La soupe cuit dans la casserole.
+La soupe bout dans la marmite.
+Je cuis les œufs dans la poêle.
+Je coupe les légumes sur la planche à découper.
+Mets les assiettes sur la table.
+Je mange avec une fourchette.
+Je mange la soupe avec une cuillère.
+J'utilise une serviette.
+J'utilise un couteau de chef pour couper les légumes.
+Je remplis mon verre d'eau.
+J'ajoute du sel dans la soupe.
+J'ajoute du sel et du poivre.
+J'ajoute du persil dans la soupe.
+J'aime le thé à la menthe.
+J'achète une bouteille d'eau.
+J'achète une tablette de chocolat.
+Je veux une part de gâteau.
+J'achète un pot de confiture.
+J'achète un paquet de biscuits.
+Je coupe les oignons.
+J'ajoute du sel.
+Goûte cette soupe.
+Elle est très gentille avec tout le monde.
+Mon oncle est très généreux.
+C'est un étudiant courageux.
+Il est un étudiant sérieux.
+Ce film est très drôle.
+C'est un jeune homme ambitieux.
+Il est un peu égoïste.
+Mon frère est têtu.
+Il n'est pas paresseux, il travaille bien.
+Il est un peu timide.
+Ce chien n'est pas méchant.
+Je vais à Paris.
+Je suis en retard à cause du trafic.
+La banque est à côté de la poste.
+Au revoir, à demain !
+L'hôpital est à droite de la pharmacie.
+Le parc est à gauche du musée.
+Je l'ouvre à l'aide d'un couteau.
+À l'avenir, je serai plus prudent.
+Il étudie à l'étranger.
+Le cours commence à l'heure.
+Il fait chaud à l'intérieur.
+Elle est à la fois drôle et intelligente.
+Je viens, à moins qu'il ne pleuve.
+À mon avis, c'est une excellente idée.
+À partir de demain, je commence un régime.
+Il y a à peu près vingt personnes.
+Nous parlons à propos de ton projet.
+Je pars, à tout à l'heure !
+À vrai dire, je n'ai pas aimé ce film.
+J'accepte ton invitation.
+La situation actuelle est difficile.
+Actuellement, je travaille à Paris.
+L'addition, s'il vous plaît.
+J'adore le chocolat.
+Quelle est ton adresse ?
+Je vais à l'aéroport en taxi.
+Il fait un temps affreux.
+Je révise afin de réussir mon examen.
+Le Maroc est en Afrique.
+Quel âge as-tu ?
+C'est un endroit agréable.
+L'agriculture dépend du climat.
+Ainsi, nous avons résolu le problème.
+Alger est la capitale de l'Algérie.
+Berlin est la capitale de l'Allemagne.
+Ma professeure est allemande.
+Un aller simple pour Paris, s'il vous plaît.
+Il pleut, alors je reste à la maison.
+Il sort alors que sa mère est malade.
+Je veux améliorer mon français.
+Mon français s'améliore.
+Mon ami est américain.
+Il voyage en Amérique du Sud.
+C'est mon amie.
+Nous analysons les résultats.
+Le thé anglais est connu.
+Londres est en Angleterre.
+Le chat est un animal domestique.
+Cette année, j'étudie à l'université.
+L'année dernière, j'étais à Paris.
+Mon anniversaire est en mars.
+Il fait très chaud en août.
+J'habite dans un appartement au quatrième étage.
+Ce livre appartient à ma sœur.
+J'appelle ma mère.
+Je m'appelle Deniz.
+J'utilise une application pour apprendre le français.
+J'apprécie ton aide.
+Après le cours, je rentre.
+Il a téléphoné après que je suis parti.
+Je travaille l'après-midi.
+Il y a un grand arbre dans le jardin.
+Il travaille comme architecte.
+J'ai besoin d'argent pour voyager.
+Je reçois de l'argent de poche chaque semaine.
+Buenos Aires est en Argentine.
+Ton argument est convaincant.
+Mes vêtements sont dans l'armoire.
+J'attends le bus à l'arrêt de bus.
+C'est un artiste talentueux.
+L'ascenseur est en panne.
+Le Japon est en Asie.
+Je n'ai pas assez d'argent.
+Elle pratique l'athlétisme.
+Nous avons atteint notre objectif.
+La maison est au bout de la rue.
+La pharmacie est au coin de la rue.
+Je ne suis pas fatigué, au contraire !
+Au début, c'était difficile.
+Le jardin est au fond de la rue.
+Au lieu de dormir, il joue.
+La fontaine est au milieu de la place.
+Réponds-moi au moins par un message.
+Je voudrais te parler au sujet de ton travail.
+Le voisin habite au-dessous de chez moi.
+La lampe est au-dessus de la table.
+Les prix augmentent.
+Aujourd'hui, il fait beau.
+Moi aussi, j'aime le café.
+Les kangourous vivent en Australie.
+J'ai autant de livres que toi.
+En automne, il pleut beaucoup.
+Il y a des arbres autour de la maison.
+Je veux une autre tasse de thé.
+Autrefois, il n'y avait pas d'internet.
+Vienne est en Autriche.
+Je me lave les mains avant le repas.
+Pars avant qu'il ne pleuve.
+Cette solution a un seul inconvénient.
+Je bois du café avec du lait.
+L'avion arrive à midi.
+J'ai dix-huit ans.
+J'ai besoin d'un dictionnaire.
+J'ai froid, je ferme la fenêtre.
+J'ai de la chance de te connaître.
+J'ai envie d'un café.
+J'ai faim, je mange un sandwich.
+Tu as l'air fatigué.
+Le concert a lieu samedi.
+J'ai mal à la tête.
+J'ai peur des chiens.
+Tu as tort de ne pas venir.
+J'ai soif, je bois de l'eau.
+J'ai sommeil, je vais me coucher.
+En avril, il pleut souvent.
+J'ai des fleurs sur le balcon.
+Je vais à la banque retirer de l'argent.
+Il porte une barbe.
+Je joue au basket avec mes amis.
+Nous traversons le Bosphore en bateau.
+Paris est une belle ville.
+Mon beau-frère est pilote.
+Le beau-père de mon ami est très gentil.
+Je travaille beaucoup.
+Il y a beaucoup de monde.
+Le bébé dort.
+Il aime la bière belge.
+Bruxelles est en Belgique.
+La belle-mère cuisine bien.
+Ma belle-sœur habite à Ankara.
+Les étudiants bénéficient d'une réduction.
+J'ai besoin de repos.
+Ce n'est pas une question bête.
+J'étudie à la bibliothèque.
+Il parle bien français.
+Bien qu'il soit fatigué, il continue de travailler.
+Tu viens ? — Bien sûr !
+À bientôt !
+Il boit une bière.
+J'achète un billet de train.
+C'est bizarre, il n'est pas là.
+La neige est blanche.
+Le ciel est bleu.
+Elle a les cheveux blonds.
+Je préfère le bœuf au poulet.
+J'achète une boîte de thon.
+C'est une bonne idée.
+Ce restaurant est bon marché.
+Les enfants aiment les bonbons.
+Le bonheur n'est pas dans l'argent.
+Bonjour tout le monde.
+Bonne journée !
+Bonne nuit, à demain.
+Bonsoir mes amis.
+Ouvre la bouche, s'il te plaît.
+J'achète de la viande à la boucherie.
+Je préfère les œufs bouillis.
+J'achète des croissants à la boulangerie.
+Notre hôtel est sur le grand boulevard.
+Il a reçu une bourse d'études.
+La bouteille est vide.
+Il fait de la boxe.
+Il a le bras cassé.
+Il vit au Brésil.
+Je me brosse les dents après le repas.
+Il a les cheveux bruns.
+Mon père est au bureau.
+Je prends le bus tous les jours.
+Mon objectif est de parler couramment.
+C'est dommage que tu ne viennes pas.
+J'ai peur, c'est pourquoi je reste ici.
+Il vient demain, c'est-à-dire samedi.
+— Tu viens ? — Ça dépend.
+Thé ou café, ça m'est égal.

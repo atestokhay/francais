@@ -533,6 +533,17 @@ from add_flelex import add as add_flelex
 add_flelex(cards, order)
 print("sans genre:", apply_gender(cards.values()))
 for c in cards.values(): c["tags"] = [t for t in c.get("tags", []) if not t.startswith("Defter")]
+EXTR = {}
+for f in sorted((Path(__file__).resolve().parent.parent / "sources" / "extr").glob("e??.txt")):
+    t = f.with_name(f.stem + ".tr.txt")
+    if t.exists():
+        A, B = f.read_text(encoding="utf-8").splitlines(), t.read_text(encoding="utf-8").splitlines()
+        if len(A) != len(B): print("EXTR HATA", f.name, len(A), len(B))
+        else: EXTR.update(zip(A, B))
+for c in cards.values():
+    for e in c["ex"]:
+        if not e["tr"] and e["fr"] in EXTR: e["tr"] = EXTR[e["fr"]]
+print("çevirisiz örnek:", sum(1 for c in cards.values() for e in c["ex"] if not e["tr"]))
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps({"version": 1, "cards": [cards[i] for i in order]}, ensure_ascii=False, separators=(",", ":")),
                encoding="utf-8")
