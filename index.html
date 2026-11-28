@@ -110,6 +110,9 @@ h3{font-size:18px}
 .gb{display:inline-block;text-transform:none;font-size:11px;font-weight:600;letter-spacing:.04em;line-height:1;padding:4px 7px 3px;border-radius:6px;border:1px solid var(--line2);color:var(--ink);background:#fff;vertical-align:1px;margin-left:6px;white-space:nowrap}
 .gb.g-f{color:var(--bord);border-color:rgba(122,28,46,.35)}
 .gb.g-m{color:#3b4a63;border-color:rgba(59,74,99,.35)}
+.gb.lv{color:#2f5d3a;border-color:rgba(47,93,58,.35);background:#f6faf4}
+.gb.lv-B{color:#6a4a12;border-color:rgba(106,74,18,.35);background:#fcf8ef}
+.gb.lv-C{color:#5a2a6b;border-color:rgba(90,42,107,.35);background:#faf5fc}
 .item .gb{margin-left:0;margin-right:6px;padding:3px 5px 2px;font-size:10px}
 .word{font-family:var(--serif);font-weight:400;font-size:clamp(34px,7vw,54px);line-height:1.08;letter-spacing:-.015em;margin:44px 0 10px;text-align:center;word-break:break-word}
 .word.long{font-size:clamp(26px,5vw,38px)}
@@ -254,6 +257,8 @@ textarea.json{width:100%;min-height:140px;font-family:ui-monospace,Menlo,monospa
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){#splash *{animation:none!important}#splash{transition:none}}
 .credit-foot{text-align:center;margin:48px 0 0;font-family:var(--serif);font-style:italic;font-size:14px;color:var(--muted)}
+.credit-foot .src{font-family:var(--sans,system-ui);font-style:normal;font-size:11px;margin-top:8px;opacity:.8}
+.credit-foot .src a{color:inherit}
 .credit-foot b{font-style:normal;font-weight:500;color:var(--ink2)}
 </style>
 </head>
@@ -270,7 +275,7 @@ textarea.json{width:100%;min-height:140px;font-family:ui-monospace,Menlo,monospa
     <div class="hright"><nav class="tabs" id="tabs"></nav><div class="lang" id="lang"></div></div>
   </header>
   <main id="app"><p class="muted">Chargement…</p></main>
-  <footer class="credit-foot">Une production d'<b>Ateş Tokhay</b></footer>
+  <footer class="credit-foot">Une production d'<b>Ateş Tokhay</b><div class="src">Niveaux : <a href="https://cental.uclouvain.be/cefrlex/flelex/" target="_blank" rel="noopener">FLELex</a> (François et al., 2014, CC BY-NC-SA 4.0) · Lexique 3.83 (New &amp; Pallier, CC BY-SA 4.0)</div></footer>
 </div>
 <div class="bottomnav" id="bnav"></div>
 <div id="layer"></div>
@@ -313,6 +318,7 @@ function verbGroupOne(w){
   if (w === "aller") return 3;
   if (/er$/.test(w)) return 1;
   if (/oir$/.test(w) || /re$/.test(w)) return 3;
+  if (/ïr$/.test(w)) return 2;
   if (/ir$/.test(w)) return IR3.some(r => w.endsWith(r)) ? 3 : 2;
   return null;
 }
@@ -345,6 +351,8 @@ function gramBadge(c){
   }
   return "";
 }
+const LVS = ["A1","A2","B1","B2","C1"];
+function lvBadge(c){ return c.lv ? `<span class="gb lv lv-${c.lv[0]}" title="${T("niveau CECRL","CEFR seviyesi")}">${c.lv}</span>` : ""; }
 function applyLang(){
   TYPES = T({ verbe:"verbe", nom:"nom", adjectif:"adjectif", adverbe:"adverbe", expression:"expression", connecteur:"préposition / conjonction", pronom:"pronom", nombre:"nombre", article:"article", phrase:"phrase" },
             { verbe:"fiil", nom:"isim", adjectif:"sıfat", adverbe:"zarf", expression:"kalıp / ifade", connecteur:"edat / bağlaç", pronom:"zamir", nombre:"sayı", article:"tanımlık", phrase:"cümle" });
@@ -490,7 +498,8 @@ function buildSession(mode){
   if (rest > 0){
     const learning = cards.filter(c => { const s=srsOf(c.id); return s && s.due > t && s.level < KNOWN_LEVEL; })
                           .sort((a,b)=>srsOf(a.id).due - srsOf(b.id).due).map(c=>c.id);
-    const fresh = cards.filter(c => !srsOf(c.id)).map(c=>c.id);
+    const lr = c => c.lv ? LVS.indexOf(c.lv) : 2.5;
+    const fresh = cards.filter(c => !srsOf(c.id)).map((c,i)=>[c,i]).sort((a,b)=>lr(a[0])-lr(b[0]) || a[1]-b[1]).map(x=>x[0].id);
     let nNew = Math.min(fresh.length, Math.ceil(rest*0.6));
     let nLearn = Math.min(learning.length, rest - nNew);
     nNew = Math.min(fresh.length, rest - nLearn);
@@ -583,7 +592,7 @@ function speakText(fr){
 function speak(fr){ if (!TTS) return; TTS.speak(speakText(fr), { language:"fr" }).catch(e=>{ if (e && e.code==="not_granted"){ TTS=null; render(); } }); }
 
 /* ---------------------------------------------------------------- navigation */
-let view = "accueil", detailId = null, editId = null, editReturn = null, dictState = { q:"", type:"", tag:"", st:"", limit:150 };
+let view = "accueil", detailId = null, editId = null, editReturn = null, dictState = { q:"", type:"", tag:"", st:"", lv:"", limit:150 };
 let session = lsGet(LS_SESSION, null);
 const HASHES = { accueil:1, dictionnaire:1, ajouter:1, statistiques:1, session:1 };
 
@@ -740,7 +749,7 @@ function renderSession(app){
     </div>
     <div class="card">
       <div class="meta">
-        <span><span class="tag type">${esc(TYPES[c.type]||c.type||"")}</span>${gramBadge(c)}${!s?` <span class="tag">· ${STATUS_FR.new}</span>`:""}</span>
+        <span><span class="tag type">${esc(TYPES[c.type]||c.type||"")}</span>${lvBadge(c)}${gramBadge(c)}${!s?` <span class="tag">· ${STATUS_FR.new}</span>`:""}</span>
         <span class="row" style="gap:2px">${TTS?`<button class="iconbtn" id="say" title="${T("Écouter","Dinle")}">${ICON.speak}</button>`:""}<button class="iconbtn" id="edit" title="${T("Modifier","Düzenle")}">${ICON.edit}</button></span>
       </div>
       <div class="word ${c.fr.length>26?"long":""}">${esc(c.fr)}</div>
@@ -792,7 +801,7 @@ function openPeek(id){
   const c = getCard(id); if (!c) return;
   const s = srsOf(id);
   $("#layer").innerHTML = `<div class="overlay" id="ov"><div class="modal detail" role="dialog">
-    <div class="row"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${gramBadge(c)}<span class="spacer"></span>
+    <div class="row"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${lvBadge(c)}${gramBadge(c)}<span class="spacer"></span>
       ${TTS?`<button class="iconbtn" id="psay">${ICON.speak}</button>`:""}<button class="iconbtn" id="pclose">${ICON.close}</button></div>
     <div class="word">${esc(c.fr)}</div>
     <div class="tr">${esc(c.tr)}</div>
@@ -814,6 +823,7 @@ function filtered(){
   const q = fold(dictState.q).trim(), t = now();
   return allCards().filter(c => {
     if (dictState.type && c.type !== dictState.type) return false;
+    if (dictState.lv && (dictState.lv === "-" ? c.lv : c.lv !== dictState.lv)) return false;
     if (dictState.tag && !(c.tags||[]).includes(dictState.tag)) return false;
     if (dictState.st){ const st = dictState.st === "due" ? (isDue(c.id,t)?"due":"") : stage(c.id); if (st !== dictState.st) return false; }
     if (q && !q.split(/\s+/).every(w => FOLD.get(c.id).includes(w))) return false;
@@ -828,6 +838,7 @@ function renderDict(app){
       <select id="ft"><option value="">${T("Tous les types","Tüm türler")}</option>${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${dictState.type===k?"selected":""}>${v}</option>`).join("")}</select>
       <select id="fc"><option value="">${T("Toutes les catégories","Tüm kategoriler")}</option>${tags.map(t=>`<option value="${esc(t)}" ${dictState.tag===t?"selected":""}>${esc(tagL(t))}</option>`).join("")}</select>
       <select id="fs"><option value="">${T("Tous les statuts","Tüm durumlar")}</option>${["new","learning","known","due"].map(k=>`<option value="${k}" ${dictState.st===k?"selected":""}>${STATUS_FR[k]}</option>`).join("")}</select>
+      <select id="fl"><option value="">${T("Tous les niveaux","Tüm seviyeler")}</option>${LVS.map(k=>`<option value="${k}" ${dictState.lv===k?"selected":""}>${k}</option>`).join("")}<option value="-" ${dictState.lv==="-"?"selected":""}>${T("sans niveau","seviyesiz")}</option></select>
     </div>
     <div id="res"></div>`;
   const q = $("#q");
@@ -835,6 +846,7 @@ function renderDict(app){
   $("#ft").onchange = e => { dictState.type = e.target.value; dictState.limit=150; drawList(); };
   $("#fc").onchange = e => { dictState.tag = e.target.value; dictState.limit=150; drawList(); };
   $("#fs").onchange = e => { dictState.st = e.target.value; dictState.limit=150; drawList(); };
+  $("#fl").onchange = e => { dictState.lv = e.target.value; dictState.limit=150; drawList(); };
   drawList();
   if (matchMedia("(hover:hover)").matches) q.focus();
 }
@@ -846,7 +858,7 @@ function drawList(){
       <div class="item" data-open="${esc(c.id)}">
         <span class="f">${esc(c.fr)}</span>
         <span class="m">${esc(c.tr)}</span>
-        <span class="s">${gramBadge(c)}${esc(TYPES[c.type]||c.type)}<span class="st st-${st}" title="${STATUS_FR[st]}"></span></span>
+        <span class="s">${lvBadge(c)}${gramBadge(c)}${esc(TYPES[c.type]||c.type)}<span class="st st-${st}" title="${STATUS_FR[st]}"></span></span>
       </div>`; }).join("")}</div>
     ${list.length > shown.length ? `<div class="row" style="justify-content:center;margin-top:16px"><button class="btn" id="more">${T("Afficher plus","Daha fazla göster")} (${list.length-shown.length})</button></div>` : ""}
     ${!list.length ? `<div class="empty"><h3>${T("Aucun résultat","Sonuç yok")}</h3><p>${T(`Essayez un autre mot, ou <a href="#" data-go="ajouter">ajoutez-le</a>.`, `Başka bir kelime dene ya da <a href="#" data-go="ajouter">ekle</a>.`)}</p></div>` : ""}`;
@@ -865,7 +877,7 @@ function renderDetail(app){
       <div class="row"><button class="btn ghost" id="back">← ${T("Retour","Geri")}</button>${session && session.i < session.ids.length ? `<button class="btn ghost" data-go="session">${T("Reprendre la session","Oturuma dön")}</button>` : ""}<span class="spacer"></span>
         ${TTS?`<button class="iconbtn" id="say" title="${T("Écouter","Dinle")}">${ICON.speak}</button>`:""}
         <button class="btn" id="edit">${T("Modifier","Düzenle")}</button></div>
-      <div class="row" style="margin-top:22px;gap:8px"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${gramBadge(c)}${(c.tags||[]).map(t=>`<span class="tag">· ${esc(tagL(t))}</span>`).join("")}</div>
+      <div class="row" style="margin-top:22px;gap:8px"><span class="tag type">${esc(TYPES[c.type]||c.type)}</span>${lvBadge(c)}${gramBadge(c)}${(c.tags||[]).map(t=>`<span class="tag">· ${esc(tagL(t))}</span>`).join("")}</div>
       <div class="word">${esc(c.fr)}</div>
       <div class="tr">${esc(c.tr)}</div>
       ${c.note?`<div class="note">${esc(c.note)}</div>`:""}
