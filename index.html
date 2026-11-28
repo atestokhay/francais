@@ -306,8 +306,8 @@ const TAG_TR = { "Mes verbes":"Fiillerim", "Familles de mots":"Kelime aileleri",
   "Caractère":"Karakter", "Professions":"Meslekler", "Cuisine":"Mutfak", "Santé":"Sağlık", "Éducation & Science":"Eğitim & Bilim",
   "Droit & Sécurité":"Hukuk & Güvenlik", "Art & Médias":"Sanat & Medya", "Gastronomie":"Gastronomi", "Commerce & Services":"Ticaret & Hizmet",
   "Aliments":"Yiyecekler", "Boissons":"İçecekler", "Légumes":"Sebzeler", "Fruits":"Meyveler", "Cuisson":"Pişirme", "Ustensiles":"Mutfak gereçleri",
-  "Assaisonnement":"Baharat", "Emballages":"Ambalaj", "Verbes":"Fiiller", "Defter — ma liste":"Defter — listem", "Defter — base":"Defter — temel",
-  "Defter — avancé B1-B2":"Defter — ileri B1-B2", "Sans catégorie":"Kategorisiz" };
+  "Assaisonnement":"Baharat", "Emballages":"Ambalaj", "Verbes":"Fiiller",
+  "Sans catégorie":"Kategorisiz" };
 function tagL(t){ if (LANG !== "tr") return t; return String(t).split(" · ").map(p => TAG_TR[p] || p).join(" · "); }
 /* groupes verbaux & genre */
 const IR3 = ["venir","tenir","partir","sortir","ouvrir","offrir","couvrir","souffrir","courir","dormir","sentir","servir","mourir","mentir","cueillir","fuir","acquérir","conquérir","vêtir","bouillir","quérir"];

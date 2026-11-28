@@ -1,0 +1,600 @@
+s0612|l'économie|ekonomi, tasarruf
+s0613|économique|ekonomik, tasarruflu
+s0614|économe|tutumlu
+s0615|les économies|birikim
+s0616|l'emprunt|borç, kredi, ödünç
+s0617|l'emprunteur|borç alan
+s0618|le prêt|kredi, ödünç
+s0620|le remboursement|geri ödeme, para iadesi
+s0621|remboursable|iade edilebilir
+s0622|la commande|sipariş, kumanda
+s0623|la télécommande|uzaktan kumanda
+s0624|la livraison|teslimat
+s0625|le livreur / la livreuse|kurye
+s0626|la réservation|rezervasyon
+s0627|réservé(e)|ayrılmış / içine kapanık
+s0628|la réserve|yedek, stok
+s0629|l'annulation|iptal
+s0630|annulé(e)|iptal edilmiş
+s0631|nul(le)|sıfır / berbat
+s0632|la signature|imza
+s0633|le signe|işaret
+s0634|l'invitation|davet, davetiye
+s0635|l'invité(e)|davetli, misafir
+s0636|le remerciement|teşekkür
+s0637|reconnaissant(e)|minnettar
+s0639|l'excuse|özür, bahane
+s0640|excusable|affedilebilir
+s0641|inexcusable|affedilemez
+s0642|excuser|affetmek, mazur görmek
+s0643|les félicitations|tebrikler
+s0644|la présentation|sunum, tanıtım
+s0645|présent(e)|mevcut, orada bulunan
+s0646|se présenter|kendini tanıtmak
+s0647|représenter|temsil etmek
+s0648|la salutation|selamlama
+s0649|le salut|selam / kurtuluş, selam / hoşça kal (sam
+s0650|le déménagement|taşınma
+s0651|emménager|yeni eve yerleşmek
+s0652|le mariage|evlilik, düğün
+s0654|le mari|koca / eş
+s0655|le divorce|boşanma
+s0657|la naissance|doğum
+s0658|né(e)|doğmuş
+s0659|inné(e)|doğuştan gelen
+s0660|la date de naissance|doğum tarihi
+s0661|la mort|ölüm
+s0662|mort(e)|ölü
+s0663|mortel(le)|ölümcül
+s0664|immortel(le)|ölümsüz
+s0665|l'ennui|can sıkıntısı, dert
+s0666|ennuyeux / ennuyeuse|sıkıcı
+s0667|ennuyer|canını sıkmak
+s0668|l'amusement|eğlence
+s0670|amuser|eğlendirmek
+s0671|la tromperie|aldatma, hile
+s0672|trompeur / trompeuse|yanıltıcı
+s0673|tromper|aldatmak
+s0674|la conviction|inanç, kanaat
+s0675|convaincant(e)|ikna edici
+s0676|convaincu(e)|ikna olmuş
+s0677|se convaincre|kendini ikna etmek
+s0888|à l'avenir|gelecekte
+s0889|à l'étranger|yurt dışında
+s0891|à l'intérieur / à l'extérieur|içeride / dışarıda
+s0892|à la fois|hem ... hem de ...
+s0896|à peu près|yaklaşık
+s0900|accepter / refuser|kabul etmek / reddetmek
+s0901|actuel(le)|güncel / şimdiki
+s0902|actuellement|şu anda / günümüzde
+s0903|l'addition|hesap
+s0904|adorer|bayılmak
+s0905|l'adresse|adres
+s0906|l'aéroport|havalimanı
+s0907|affreux / affreuse|berbat / iğrenç
+s0909|l'Afrique|Afrika
+s0910|l'âge|yaş
+s0911|agréable|hoş
+s0912|l'agriculture|tarım
+s0914|l'Algérie|Cezayir
+s0915|l'Allemagne|Almanya
+s0916|allemand(e)|Alman
+s0917|un aller simple|tek yön bilet
+s0918|alors|o zaman / bu durumda
+s0920|améliorer|iyileştirmek
+s0921|s'améliorer|gelişmek / iyileşmek
+s0922|américain(e)|Amerikalı
+s0923|l'Amérique|Amerika
+s0924|l'ami(e)|arkadaş
+s0925|analyser|analiz etmek
+s0926|anglais(e)|İngiliz
+s0927|l'Angleterre|İngiltere
+s0928|l'animal|hayvan
+s0929|l'année|yıl
+s0931|l'anniversaire|doğum günü / yıldönümü
+s0932|août|ağustos
+s0933|l'appartement|daire
+s0934|appartenir à|-e ait olmak
+s0935|appeler|aramak / çağırmak
+s0936|s'appeler|adı ... olmak
+s0937|l'application|uygulama
+s0938|apprécier|takdir etmek / beğenmek
+s0941|l'après-midi|öğleden sonra
+s0942|l'arbre|ağaç
+s0943|un architecte|mimar
+s0944|l'argent|para
+s0945|l'argent de poche|harçlık
+s0946|l'Argentine|Arjantin
+s0947|l'argument|argüman
+s0948|l'armoire|gardırop / dolap
+s0949|l'arrêt de bus|otobüs durağı
+s0950|un artiste|sanatçı
+s0951|l'ascenseur|asansör
+s0952|l'Asie|Asya
+s0953|assez|yeterince
+s0954|l'athlétisme|atletizm
+s0955|atteindre|ulaşmak
+s0958|au contraire|tam tersine
+s0963|au moins / du moins|en azından
+s0968|augmenter / diminuer|artmak / azalmak
+s0969|aujourd'hui|bugün
+s0970|aussi|de / ayrıca
+s0971|l'Australie|Avustralya
+s0973|l'automne|sonbahar
+s0975|autre|başka / diğer
+s0976|autrefois|eskiden
+s0977|l'Autriche|Avusturya
+s0980|l'avantage / l'inconvénient|avantaj / dezavantaj
+s0982|l'avion|uçak
+s0996|avril|nisan
+s0997|le balcon|balkon
+s0998|la banque|banka
+s0999|la barbe|sakal
+s1000|le basket|basketbol
+s1001|le bateau|gemi / tekne
+s1002|beau / belle|güzel / yakışıklı
+s1003|le beau-frère|enişte / kayınbirader
+s1004|le beau-père|üvey baba / kayınpeder
+s1005|beaucoup|çok
+s1007|le bébé|bebek
+s1008|belge|Belçikalı
+s1009|la Belgique|Belçika
+s1010|la belle-mère|üvey anne / kayınvalide
+s1011|la belle-sœur|yenge / baldız
+s1012|bénéficier de|-den yararlanmak
+s1013|le besoin|ihtiyaç
+s1014|bête|aptal / salak
+s1015|la bibliothèque|kütüphane
+s1016|bien / mal|iyi / kötü (zarf)
+s1019|bientôt|yakında
+s1020|la bière|bira
+s1021|le billet|bilet
+s1022|bizarre / étrange|garip / tuhaf
+s1023|blanc / blanche|beyaz
+s1024|bleu(e)|mavi
+s1025|blond(e)|sarışın
+s1026|le bœuf|sığır eti
+s1027|une boîte de|bir kutu ...
+s1028|bon / bonne|iyi
+s1029|bon marché|ucuz
+s1030|le bonbon|şeker (tatlı)
+s1031|le bonheur / le malheur|mutluluk / talihsizlik
+s1036|la bouche|ağız
+s1037|la boucherie|kasap
+s1038|bouilli(e)|haşlanmış
+s1039|la boulangerie|fırın / pastane
+s1040|le boulevard|bulvar
+s1041|la bourse|burs / borsa
+s1042|la bouteille|şişe
+s1043|la boxe|boks
+s1044|le bras|kol
+s1045|le Brésil|Brezilya
+s1046|se brosser les dents|dişlerini fırçalamak
+s1047|brun(e)|esmer / kumral
+s1048|le bureau|ofis / çalışma masası
+s1049|le bus / l'autobus|otobüs
+s1050|le but / l'objectif|amaç / hedef
+s1058|le cadeau|hediye
+s1059|le cahier|defter
+s1060|le caissier / la caissière|kasiyer
+s1061|calme|sakin
+s1062|la campagne|kırsal / köy
+s1063|le Canada|Kanada
+s1064|le canapé|kanepe / koltuk
+s1065|capable|yetenekli / -ebilen
+s1066|la capitale|başkent
+s1068|le carrefour|kavşak
+s1069|la carte bancaire|banka kartı
+s1070|les cartes|kartlar / kağıt oyunu
+s1071|la cause|neden
+s1072|ce / cet / ces|bu / şu (eril, ünlüyle başlayan, çoğul)
+s1075|le centre commercial|alışveriş merkezi
+s1076|le centre-ville|şehir merkezi
+s1078|la cerise|kiraz
+s1079|certain(e)|kesin / bazı
+s1080|certainement|kesinlikle
+s1081|cette|bu (dişil)
+s1082|la chaise|sandalye
+s1083|la chambre|yatak odası
+s1084|le chapeau|şapka
+s1085|chaque|her bir
+s1086|le chat|kedi
+s1087|le château|şato / kale
+s1088|chaud(e)|sıcak
+s1089|le chauffeur / la chauffeuse|şoför
+s1090|les chaussettes|çorap
+s1091|les chaussures|ayakkabı
+s1092|chauve|kel
+s1093|la chemise|gömlek
+s1094|cher / chère|sevgili / pahalı
+s1095|le cheval|at
+s1096|les cheveux|saç
+s1098|le chien|köpek
+s1099|la chimie|kimya
+s1100|la Chine|Çin
+s1101|chinois(e)|Çinli
+s1102|le chômage|işsizlik
+s1103|le chômeur|işsiz
+s1104|la chose|şey
+s1105|le ciel|gök
+s1106|le cinéma|sinema
+s1109|la classe|sınıf
+s1110|le clavier|klavye
+s1111|la clé|anahtar
+s1112|le cœur|kalp
+s1113|la colère|öfke
+s1114|le collègue / la collègue|iş arkadaşı
+s1115|combien (de)|kaç / ne kadar
+s1117|comment|nasıl
+s1118|le commerce|ticaret
+s1119|le commissariat|karakol
+s1120|comparer|karşılaştırmak
+s1121|la compétence|yetkinlik / beceri
+s1122|complet / complète|tam / dolu
+s1123|le comptable / la comptable|muhasebeci
+s1124|le compte|hesap
+s1125|le concert|konser
+s1126|le concombre|salatalık
+s1127|la confiance|güven
+s1128|conscient(e)|bilinçli / farkında
+s1129|conseiller|tavsiye etmek
+s1130|la conséquence|sonuç / etki
+s1131|construire / détruire|inşa etmek / yıkmak
+s1132|content(e)|memnun / sevinçli
+s1134|convenir à|-e uygun olmak
+s1135|le copain / la copine|arkadaş / sevgili (konuşma dili)
+s1136|la Corée du Sud|Güney Kore
+s1137|le costume|takım elbise
+s1138|le cou|boyun
+s1139|le couloir|koridor
+s1140|le courage / la patience|cesaret / sabır
+s1141|le cours|ders
+s1142|les courses|alışveriş (market vb.)
+s1143|court(e)|kısa
+s1144|le cousin|kuzen (erkek)
+s1145|la cousine|kuzen (kız)
+s1146|le couteau|bıçak
+s1147|le crayon|kurşun kalem
+s1148|créer|yaratmak / oluşturmak
+s1149|la crêpe|krep
+s1150|la crise|kriz
+s1151|critiquer|eleştirmek
+s1152|la croissance|büyüme
+s1153|cru(e)|çiğ
+s1154|la cuisine|mutfak
+s1155|cuisiner|yemek pişirmek
+s1156|cuit(e)|pişmiş
+s1157|la culture|kültür
+s1158|culturel(le)|kültürel
+s1159|curieux / curieuse|meraklı
+s1160|le cyclisme|bisiklet sporu
+s1161|d'abord|önce / ilk olarak
+s1164|d'habitude|genellikle
+s1166|le Danemark|Danimarka
+s1167|le danger|tehlike
+s1168|dangereux / dangereuse|tehlikeli
+s1170|la danse|dans
+s1171|danser|dans etmek
+s1172|le danseur / la danseuse|dansçı
+s1173|la date|tarih
+s1175|de moins en moins|gitgide daha az
+s1176|de plus en plus|gitgide daha fazla
+s1179|le débat|tartışma / münazara
+s1180|se débrouiller|idare etmek / başının çaresine bakmak
+s1181|décembre|aralık
+s1182|les déchets|atıklar
+s1183|dedans / dehors|içinde / dışarıda
+s1184|défendre|savunmak
+s1185|déjà|zaten / çoktan
+s1186|déjeuner|öğle yemeği yemek
+s1187|délicieux / délicieuse|nefis
+s1188|demain|yarın
+s1189|le demi-frère|üvey kardeş (erkek)
+s1190|la demi-sœur|üvey kardeş (kız)
+s1191|la démocratie|demokrasi
+s1192|la dent|diş
+s1193|un dentiste|diş hekimi
+s1194|dépendre de|-e bağlı olmak
+s1196|dernier / dernière|son / geçen
+s1198|désormais|bundan böyle
+s1199|le dessin|çizim / resim
+s1200|détester|nefret etmek
+s1201|la dette|borç
+s1204|le développement|gelişme / kalkınma
+s1205|développer|geliştirmek
+s1206|le devoir / les devoirs|ödev
+s1207|le dictionnaire|sözlük
+s1208|différent(e)|farklı
+s1209|difficile|zor
+s1210|la difficulté|zorluk
+s1211|dimanche|pazar
+s1212|dîner|akşam yemeği yemek
+s1213|le diplôme|diploma
+s1214|discret / discrète|ağırbaşlı / dikkat çekmeyen
+s1215|discuter|tartışmak / sohbet etmek
+s1216|disponible|müsait
+s1217|se disputer|kavga etmek / tartışmak
+s1222|le doigt|parmak
+s1224|le dos|sırt
+s1225|la douleur|ağrı / acı
+s1227|le droit|hak / hukuk
+s1229|l'e-mail / le mail|e-posta
+s1230|l'écharpe|atkı / eşarp
+s1231|les échecs|satranç
+s1232|l'école|okul
+s1233|l'école primaire|ilkokul
+s1234|l'écran|ekran
+s1235|l'éducation|eğitim / terbiye
+s1236|efficace|etkili
+s1237|l'église|kilise
+s1238|l'Égypte|Mısır
+s1239|l'électricien / l'électricienne|elektrikçi
+s1240|l'élève|öğrenci (okul)
+s1241|l'emploi|iş / istihdam
+s1242|emprunter / prêter|ödünç almak / ödünç vermek
+s1249|en général|genel olarak
+s1250|en même temps|aynı zamanda
+s1252|en particulier|özellikle
+s1256|en tout cas / de toute façon|her halükârda
+s1258|encore|hâlâ / yine
+s1259|l'énergie|enerji
+s1260|l'enfant|çocuk
+s1261|enfin|nihayet / son olarak
+s1262|énorme|devasa
+s1263|ensemble|birlikte
+s1264|ensoleillé(e)|güneşli
+s1265|ensuite|sonra / ardından
+s1266|s'entendre avec|geçinmek
+s1267|entier / entière|bütün / tam
+s1269|l'entreprise|şirket
+s1270|environ|yaklaşık
+s1271|l'environnement|çevre
+s1272|envisager|düşünmek / göz önünde bulundurmak
+s1273|l'épaule|omuz
+s1274|l'épicerie|bakkal
+s1275|éprouver / ressentir|hissetmek
+s1276|l'équipe|takım
+s1277|l'équitation|binicilik
+s1278|l'escalade|tırmanış
+s1279|l'escalier|merdiven
+s1280|l'escrime|eskrim
+s1281|l'Espagne|İspanya
+s1282|espagnol(e)|İspanyol
+s1283|essentiel(le)|temel / vazgeçilmez
+s1284|l'est|doğu
+s1287|l'étage|kat
+s1288|les États-Unis|Amerika Birleşik Devletleri
+s1289|l'été|yaz
+s1290|étonnant(e) / surprenant(e)|şaşırtıcı
+s1291|l'étranger|yabancı / yurt dışı
+s1292|étranger / étrangère|yabancı
+s1294|être passionné(e) par|-e tutkuyla bağlı olmak
+s1296|l'étudiant / l'étudiante|üniversite öğrencisi
+s1297|étudier|çalışmak (ders) / okumak
+s1298|l'euro|avro
+s1299|l'Europe|Avrupa
+s1300|évident(e)|apaçık / aşikâr
+s1301|éviter|kaçınmak
+s1302|évoquer|anmak / değinmek
+s1303|l'examen|sınav
+s1305|l'exercice|alıştırma
+s1306|exiger|talep etmek / şart koşmak
+s1307|l'expérience|deneyim / deney
+s1308|l'exposé|sunum / ödev sunumu
+s1309|se fâcher|kızmak / küsmek
+s1310|facile|kolay
+s1311|le facteur|postacı
+s1312|la faculté|fakülte
+s1313|faible|zayıf / güçsüz
+s1315|faire des courses|alışveriş yapmak
+s1318|faire la vaisselle|bulaşık yıkamak
+s1320|la famille|aile
+s1321|la farine|un
+s1322|fascinant(e)|büyüleyici
+s1323|la fatigue|yorgunluk
+s1324|fatigué(e)|yorgun
+s1325|faux / fausse|yanlış
+s1326|la femme|kadın / eş
+s1327|la fenêtre|pencere
+s1328|la fête|parti / bayram
+s1329|le feu rouge|trafik ışığı
+s1330|la feuille|yaprak / sayfa
+s1331|février|şubat
+s1332|la fièvre|ateş
+s1333|la fille|kız / kız çocuk
+s1334|le film|film
+s1335|le fils|oğul
+s1336|finalement|sonunda / nihayetinde
+s1337|la Finlande|Finlandiya
+s1338|la fleur|çiçek
+s1339|le fleuriste|çiçekçi
+s1340|le fleuve|büyük nehir
+s1341|le football|futbol
+s1342|la forêt|orman
+s1343|la formation|eğitim / yetiştirme
+s1344|formidable|muhteşem / harika
+s1345|fort(e)|güçlü / kuvvetli
+s1346|franc / franche|dürüst / açık sözlü
+s1347|le français / l'anglais / le turc|Fransızca / İngilizce / Türkçe (dil)
+s1348|français(e)|Fransız
+s1349|la France|Fransa
+s1350|fréquent(e) / rare|sık / nadir
+s1351|le frère|erkek kardeş
+s1352|le frigo|buzdolabı
+s1353|frisé(e) / bouclé(e)|kıvırcık
+s1354|froid(e)|soğuk
+s1355|les gants|eldiven
+s1356|le garçon|erkek çocuk
+s1357|le gâteau|pasta / kek
+s1358|gêné(e)|mahcup / rahatsız
+s1359|génial(e)|harika
+s1360|le genou|diz
+s1361|les gens|insanlar
+s1362|la géographie|coğrafya
+s1363|la gomme|silgi
+s1364|le gouvernement|hükûmet
+s1366|la grammaire|dilbilgisi
+s1367|la grand-mère|büyükanne / nine
+s1368|le grand-père|büyükbaba / dede
+s1369|les grands-parents|büyükanne ve büyükbaba
+s1370|la Grèce|Yunanistan
+s1371|le grenier|tavan arası
+s1372|gris(e)|gri
+s1373|gros(se)|şişman / büyük
+s1374|la guitare|gitar
+s1375|la gymnastique|jimnastik
+s1376|habiter|yaşamak / ikamet etmek
+s1377|habituel(le)|alışılmış
+s1378|le handball|hentbol
+s1379|l'heure|saat
+s1380|hier|dün
+s1381|l'histoire|tarih / hikâye
+s1382|l'hiver|kış
+s1383|l'homme|adam / insan
+s1384|l'homme d'affaires / la femme d'affaires|iş insanı
+s1385|honnête / sincère|dürüst / samimi
+s1386|l'hôpital|hastane
+s1387|l'hôtel|otel
+s1389|ici|burada
+s1390|l'idée|fikir
+s1391|l'identité|kimlik
+s1404|l'île|ada
+s1406|imaginer|hayal etmek / tahmin etmek
+s1407|l'immeuble|apartman / bina
+s1408|important(e)|önemli
+s1409|l'impôt|vergi
+s1410|l'Inde|Hindistan
+s1411|indispensable|vazgeçilmez
+s1412|l'industrie|sanayi
+s1413|l'information|bilgi / haber
+s1414|l'informatique|bilişim / bilgisayar bilimi
+s1415|s'inquiéter|endişelenmek
+s1416|s'inscrire|kaydolmak
+s1417|intelligent(e)|zeki
+s1418|intéressant(e)|ilginç
+s1419|s'intéresser à|-e ilgi duymak
+s1420|l'internet|internet
+s1421|inventer|icat etmek
+s1422|l'Italie|İtalya
+s1423|italien(ne)|İtalyan
+s1424|jamais|asla / hiç
+s1425|la jambe|bacak
+s1426|le jambon|jambon
+s1427|janvier|ocak
+s1428|le Japon|Japonya
+s1429|japonais(e)|Japon (sıfat)
+s1430|le jardin|bahçe
+s1431|jaune|sarı
+s1436|le jean|kot pantolon
+s1437|jeudi|perşembe
+s1438|jeune|genç
+s1439|la jeunesse|gençlik
+s1440|les jeux vidéos|video oyunları
+s1441|le jogging|koşu / jogging
+s1442|la joie / la tristesse|sevinç / hüzün
+s1443|joli(e)|sevimli / hoş
+s1444|le jour|gün
+s1445|le journal|gazete
+s1446|la journée|gün (süre olarak)
+s1447|le judo|judo
+s1448|un juge|hakim
+s1449|juillet|temmuz
+s1450|juin|haziran
+s1451|la jupe|etek
+s1452|le jus|meyve suyu
+s1455|la justice|adalet
+s1456|le karaté|karate
+s1457|le kick-boxing|kick boks
+s1458|un kilo de|bir kilo ...
+s1459|là / là-bas|orada / şurada
+s1460|le lac|göl
+s1461|la lampe|lamba
+s1462|la langue|dil / dil (organ)
+s1463|large / étroit(e)|geniş / dar
+s1464|le lave-vaisselle|bulaşık makinesi
+s1465|laver|yıkamak
+s1467|la leçon|ders konusu / ders
+s1468|léger / légère|hafif
+s1469|le lendemain|ertesi gün
+s1470|leur / leurs|onların
+s1471|la liberté|özgürlük
+s1472|la librairie|kitabevi
+s1473|libre|boş / özgür
+s1474|le lit|yatak
+s1475|un litre de|bir litre ...
+s1476|le livre|kitap
+s1477|la loi|yasa
+s1479|le loisir|boş zaman etkinliği / hobi
+s1480|long / longue|uzun
+s1481|longtemps|uzun süre
+s1483|lourd(e)|ağır
+s1484|le loyer|kira
+s1485|lundi|pazartesi
+s1486|les lunettes|gözlük
+s1487|la lutte|güreş
+s1488|le lycée|lise
+s1489|la machine à laver|çamaşır makinesi
+s1490|le maçon|duvar ustası
+s1491|le magasin|dükkân / mağaza
+s1492|magnifique|muhteşem
+s1493|mai|mayıs
+s1494|maigre|zayıf
+s1495|la main|el
+s1496|maintenant|şimdi
+s1497|la mairie|belediye
+s1499|la maison|ev
+s1500|malade|hasta
+s1501|la maladie|hastalık
+s1503|manquer|kaçırmak / özlemek / eksik olmak
+s1504|le manteau|palto / mont
+s1505|le marché|pazar / market
+s1506|mardi|salı
+s1507|le Maroc|Fas
+s1508|marron|kahverengi
+s1509|mars|mart
+s1510|le match|maç
+s1511|les mathématiques / les maths|matematik
+s1512|le matin|sabah
+s1513|la matinée|sabah (süre)
+s1514|mauvais(e)|kötü
+s1515|le mécanicien / la mécanicienne|tamirci / mekaniker
+s1516|mécontent(e)|memnun olmayan
+s1517|le médecin|doktor
+s1518|les médias|medya
+s1519|le médicament|ilaç
+s1520|même|aynı
+s1521|le mémoire|tez / bitirme çalışması
+s1522|la mémoire / le souvenir|hafıza / anı
+s1523|le menu|menü
+s1524|la mer|deniz
+s1526|mercredi|çarşamba
+s1527|la mère|anne
+s1528|le message|mesaj
+s1529|le métier / la profession|meslek
+s1531|le métro|metro
+s1533|le meuble|mobilya
+s1534|le Mexique|Meksika
+s1535|midi|öğle (12:00)
+s1536|le miel|bal
+s1537|mieux|daha iyi
+s1540|mince|ince / zayıf
+s1541|minuit|gece yarısı
+s1542|la minute|dakika
+s1543|le miroir|ayna
+s1544|moderne|modern
+s1545|modeste|alçakgönüllü
+s1547|le mois|ay
+s1548|mon / ma / mes|benim
+s1549|le monde|dünya
+s1550|mondial(e)|dünya çapında
+s1551|la mondialisation|küreselleşme
+s1552|la montagne|dağ
+s1553|la mosquée|cami
+s1554|le mot|kelime
+s1555|le mot de passe|şifre
+s1556|la moto|motosiklet
+s1557|la moustache|bıyık
+s1558|le Mozambique|Mozambik
+s1559|le mur|duvar
+s1560|musclé / musclée|kaslı
+s1561|le musée|müze

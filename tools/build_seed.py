@@ -532,6 +532,7 @@ from grammar import apply as apply_gender
 from add_flelex import add as add_flelex
 add_flelex(cards, order)
 print("sans genre:", apply_gender(cards.values()))
+for c in cards.values(): c["tags"] = [t for t in c.get("tags", []) if not t.startswith("Defter")]
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps({"version": 1, "cards": [cards[i] for i in order]}, ensure_ascii=False, separators=(",", ":")),
                encoding="utf-8")

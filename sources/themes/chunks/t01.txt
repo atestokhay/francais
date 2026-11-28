@@ -1,0 +1,600 @@
+s0001|être|olmak
+s0002|avoir|sahip olmak
+s0003|faire|yapmak
+s0004|dire|söylemek / demek
+s0005|aller|gitmek
+s0006|voir|görmek
+s0007|savoir|bilmek
+s0008|pouvoir|-ebilmek / -abilmek
+s0009|vouloir|istemek
+s0010|devoir|zorunda olmak, -meli / -malı (zorunluluk
+s0011|prendre|almak / binmek
+s0012|venir|gelmek
+s0013|partir|ayrılmak, yola çıkmak, ayrılmak / yola ç
+s0014|arriver|varmak, ulaşmak, varmak, gelmek
+s0015|donner|vermek
+s0016|parler|konuşmak
+s0017|aimer|sevmek, hoşlanmak
+s0018|croire|inanmak
+s0019|connaître|tanımak, bilmek, tanımak / bilmek
+s0020|vivre|yaşamak
+s0021|écrire|yazmak
+s0022|lire|okumak
+s0023|attendre|beklemek
+s0024|entendre|duymak
+s0025|changer|değiştirmek / değişmek
+s0026|penser|düşünmek
+s0027|trouver|bulmak / -dığını düşünmek
+s0028|passer|geçmek, geçirmek
+s0029|rester|kalmak
+s0030|mettre|koymak / giymek
+s0031|tenir|tutmak
+s0032|porter|taşımak, giymek, taşımak / giymek
+s0033|demander|istemek, sormak, sormak / istemek
+s0034|répondre|cevap vermek
+s0035|ouvrir|açmak
+s0036|fermer|kapatmak
+s0037|entrer|girmek
+s0038|sortir|dışarı çıkmak
+s0039|monter|çıkmak, binmek, çıkmak / binmek
+s0040|descendre|inmek
+s0041|tomber|düşmek
+s0042|marcher|yürümek, çalışmak, yürümek / çalışmak (c
+s0043|courir|koşmak
+s0044|manger|yemek yemek
+s0045|boire|içmek
+s0046|dormir|uyumak
+s0047|acheter|satın almak
+s0048|vendre|satmak
+s0049|payer|ödemek
+s0050|coûter|mal olmak, (fiyatı) olmak
+s0051|gagner|kazanmak
+s0052|perdre|kaybetmek
+s0053|commencer|başlamak
+s0054|finir|bitirmek
+s0055|continuer|devam etmek
+s0056|arrêter|durdurmak
+s0057|choisir|seçmek
+s0058|décider|karar vermek
+s0059|expliquer|açıklamak
+s0060|comprendre|anlamak
+s0061|apprendre|öğrenmek
+s0062|oublier|unutmak
+s0063|se souvenir|hatırlamak
+s0064|chercher|aramak
+s0065|essayer|denemek
+s0066|utiliser|kullanmak
+s0067|aider|yardım etmek
+s0068|travailler|çalışmak
+s0069|jouer|oynamak, çalmak, oynamak / çalmak
+s0070|chanter|şarkı söylemek
+s0071|regarder|bakmak, izlemek, bakmak / izlemek
+s0072|écouter|dinlemek
+s0073|sentir|hissetmek, koklamak, koklamak / hissetme
+s0074|rire|gülmek
+s0075|pleurer|ağlamak
+s0076|craindre|korkmak, çekinmek
+s0077|espérer|ummak
+s0078|souhaiter|dilemek
+s0079|accepter|kabul etmek
+s0080|refuser|reddetmek
+s0081|envoyer|göndermek
+s0082|recevoir|almak, teslim almak, almak (gelen) / ağı
+s0083|garder|saklamak, korumak
+s0084|laisser|bırakmak
+s0085|préparer|hazırlamak
+s0086|nettoyer|temizlemek
+s0087|casser|kırmak
+s0088|construire|inşa etmek
+s0089|produire|üretmek
+s0090|conduire|sürmek, yönetmek, araba sürmek
+s0091|suivre|takip etmek / izlemek
+s0093|offrir|hediye etmek, sunmak
+s0094|montrer|göstermek
+s0095|cacher|saklamak
+s0096|protéger|korumak
+s0097|sauver|kurtarmak
+s0098|guérir|iyileşmek, iyileştirmek
+s0099|grandir|büyümek
+s0100|vieillir|yaşlanmak
+s0101|ranger|toplamak, düzenlemek, toplamak / düzenle
+s0102|balayer|süpürmek
+s0103|aspirer|süpürgeyle çekmek / içine çekmek
+s0104|repasser|ütü yapmak / tekrar geçmek
+s0105|sécher|kurutmak, kurumak
+s0106|plier|katlamak
+s0107|arroser|sulamak
+s0108|réparer|tamir etmek
+s0109|jeter|atmak, çöpe atmak
+s0110|trier|ayırmak, sınıflandırmak
+s0111|se réveiller|uyanmak
+s0112|se lever|kalkmak
+s0113|se laver|yıkanmak
+s0114|se doucher|duş almak
+s0115|se brosser|fırçalamak
+s0116|se peigner / se coiffer|taranmak / saçını yapmak
+s0117|se raser|tıraş olmak
+s0118|se maquiller|makyaj yapmak
+s0119|s'habiller|giyinmek
+s0120|se chausser|ayakkabı giymek
+s0121|se dépêcher|acele etmek
+s0122|se promener|gezmek, yürüyüş yapmak, gezmek / yürüyüş
+s0123|se reposer|dinlenmek
+s0124|s'allonger|uzanmak
+s0125|s'asseoir|oturmak
+s0126|se garer|park etmek
+s0127|traverser|karşıdan karşıya geçmek
+s0128|ralentir|yavaşlamak
+s0129|accélérer|hızlanmak
+s0130|se coucher|yatmak
+s0131|pleuvoir|yağmur yağmak
+s0132|neiger|kar yağmak
+s0133|geler|donmak
+s0134|briller|parlamak
+s0135|souffler|esmek, üflemek
+s0136|pousser|büyümek [bitki], itmek
+s0137|planter|dikmek, ekmek
+s0138|polluer|kirletmek
+s0139|recycler|geri dönüştürmek
+s0140|dépenser|harcamak
+s0141|économiser|tasarruf etmek
+s0142|emprunter|ödünç almak
+s0143|prêter|ödünç vermek
+s0144|rembourser|geri ödemek, iade etmek
+s0145|commander|sipariş vermek
+s0146|livrer|teslim etmek
+s0147|réserver|rezervasyon yapmak, ayırmak
+s0148|annuler|iptal etmek
+s0149|signer|imzalamak
+s0150|inviter|davet etmek
+s0151|remercier|teşekkür etmek
+s0152|s'excuser|özür dilemek
+s0153|féliciter|tebrik etmek
+s0154|présenter|tanıştırmak, sunmak, tanıştırmak / sunma
+s0155|saluer|selamlamak
+s0156|déménager|taşınmak
+s0157|se marier|evlenmek
+s0158|divorcer|boşanmak
+s0159|naître|doğmak
+s0160|mourir|ölmek
+s0161|s'ennuyer|sıkılmak
+s0162|s'amuser|eğlenmek
+s0163|se tromper|yanılmak, hata yapmak
+s0164|convaincre|ikna etmek
+s0165|l'être|varlık
+s0166|le bien-être|esenlik, refah
+s0167|l'avoir|mal varlığı / alacak
+s0168|le fait|gerçek, olgu
+s0169|la fabrication|üretim
+s0170|faisable|yapılabilir
+s0171|parfait(e)|mükemmel
+s0172|refaire|yeniden yapmak
+s0173|défaire|bozmak, sökmek
+s0174|le dicton|atasözü, deyiş
+s0175|la diction|diksiyon
+s0176|interdire|yasaklamak
+s0177|prédire|tahmin etmek
+s0178|l'aller|gidiş
+s0179|l'allée|yol, geçit
+s0180|l'aller-retour|gidiş-dönüş bilet
+s0181|la vue|görüş, manzara
+s0182|la vision|vizyon, görme
+s0183|visible|görünür
+s0184|invisible|görünmez
+s0185|revoir|tekrar görmek
+s0186|prévoir|öngörmek / planlamak
+s0187|le savoir|bilgi, birikim
+s0188|la science|bilim
+s0189|savant(e)|bilgin, alim
+s0190|le savoir-faire|uzmanlık, beceri
+s0191|le savoir-vivre|görgü kuralları
+s0192|le pouvoir|güç, iktidar
+s0193|la possibilité|olasılık
+s0194|possible|mümkün
+s0195|puissant(e)|güçlü
+s0196|la puissance|güç, kudret
+s0197|la volonté|irade, istek
+s0198|volontaire|gönüllü, kasıtlı
+s0199|involontaire|istemsiz
+s0200|le / la volontaire|gönüllü kişi
+s0201|le devoir|görev, ödev
+s0202|les devoirs|ev ödevleri
+s0203|la prise|priz, ele geçirme
+s0205|la compréhension|anlayış, kavrayış
+s0206|l'apprentissage|öğrenim, çıraklık
+s0207|la venue|geliş
+s0208|l'avenir|gelecek
+s0209|devenir|olmak, dönüşmek, olmak / dönüşmek
+s0210|le souvenir|anı, hatıra
+s0211|le départ|kalkış, ayrılış, hareket / kalkış
+s0212|la partie|parça, bölüm
+s0213|partiel(le)|kısmi
+s0215|le partage|paylaşım
+s0216|l'arrivée|varış
+s0217|le don|bağış, yetenek
+s0218|la donnée|veri
+s0219|pardonner|affetmek
+s0220|le pardon|af, bağışlama
+s0221|abandonner|terk etmek
+s0222|la parole|söz, konuşma
+s0224|le haut-parleur|hoparlör
+s0225|l'amour|aşk / sevgi
+s0226|l'amitié|dostluk
+s0227|amoureux / amoureuse|aşık
+s0228|aimable|nazik, sevimli
+s0229|l'amant(e)|sevgili
+s0230|la croyance|inanç
+s0231|croyable|inanılır
+s0232|incroyable|inanılmaz
+s0233|le / la croyant(e)|inançlı kişi
+s0234|la connaissance|bilgi, tanıdık, bilgi / tanıdık
+s0235|connu(e)|tanınmış, ünlü
+s0236|inconnu(e)|bilinmeyen
+s0237|reconnaître|tanımak, kabul etmek
+s0238|la reconnaissance|tanıma; minnettarlık
+s0239|la vie|hayat, yaşam
+s0240|vivant(e)|canlı
+s0241|vital(e)|hayati
+s0242|survivre|hayatta kalmak
+s0243|la survie|hayatta kalma
+s0244|l'écriture|yazı
+s0245|l'écrivain(e)|yazar
+s0246|écrit(e)|yazılı
+s0247|décrire|tasvir etmek, tarif etmek
+s0248|la description|tasvir, betimleme
+s0249|inscrire|kaydetmek
+s0250|l'inscription|kayıt
+s0251|la lecture|okuma
+s0252|le lecteur / la lectrice|okuyucu
+s0253|lisible|okunaklı
+s0254|illisible|okunaksız
+s0255|relire|tekrar okumak
+s0256|l'attente|bekleyiş, beklenti
+s0257|inattendu(e)|beklenmedik
+s0258|s'attendre à|beklemek, ummak
+s0259|l'entente|anlaşma, uyum
+s0260|s'entendre|anlaşmak
+s0261|le malentendu|yanlış anlaşılma
+s0262|le changement|değişiklik
+s0263|changeant(e)|değişken
+s0264|échanger|takas etmek
+s0265|l'échange|takas, değişim
+s0266|la pensée|düşünce
+s0267|pensif / pensive|düşünceli
+s0268|le penseur|düşünür
+s0269|la trouvaille|buluş, kelepir
+s0270|introuvable|bulunamaz
+s0271|retrouver|tekrar bulmak / buluşmak
+s0272|le passage|geçit
+s0273|le passé|geçmiş
+s0274|passager / passagère|geçici
+s0275|dépasser|aşmak, sollamak
+s0276|le reste|geri kalan
+s0277|restant(e)|kalan
+s0278|les restes|artıklar
+s0279|la mise|koyma, bahis
+s0280|permettre|izin vermek / olanak tanımak
+s0281|la permission|izin
+s0282|promettre|söz vermek
+s0283|la promesse|söz, vaat
+s0284|la tenue|kıyafet, duruş
+s0285|obtenir|elde etmek
+s0286|retenir|akılda tutmak
+s0287|le port|liman / taşıma
+s0288|portable|taşınabilir, cep telefonu
+s0289|apporter|getirmek
+s0290|emporter|götürmek
+s0291|la demande|talep, istek
+s0292|le demandeur|talep eden
+s0293|la réponse|cevap
+s0294|responsable|sorumlu
+s0295|la responsabilité|sorumluluk
+s0296|l'ouverture|açılış
+s0297|ouvert(e)|açık
+s0298|découvrir|keşfetmek
+s0299|la découverte|keşif
+s0300|la fermeture|kapanış
+s0301|fermé(e)|kapalı
+s0302|enfermer|kilitlemek, hapsetmek
+s0303|l'entrée|giriş
+s0304|rentrer|eve dönmek
+s0305|la rentrée|okul açılışı
+s0306|la sortie|çıkış
+s0307|ressortir|tekrar çıkmak / öne çıkmak
+s0308|la montée|yokuş, yükseliş
+s0309|montant(e)|yükselen
+s0310|démonter|sökmek
+s0311|remonter|tekrar çıkmak
+s0312|la descente|iniş
+s0313|les descendants|torunlar, soy
+s0314|la tombe|mezar
+s0315|retomber|tekrar düşmek
+s0316|la tombée de la nuit|gece çökmesi
+s0317|la marche|yürüyüş, basamak
+s0318|le marcheur|yürüyüşçü
+s0319|la course|koşu, yarış, koşu / yarış
+s0320|le coureur|koşucu
+s0321|parcourir|katetmek
+s0322|le parcours|güzergâh, parkur
+s0323|le repas|yemek, öğün, yemek / öğün
+s0324|mangeable|yenilebilir
+s0325|démanger|kaşınmak
+s0326|la boisson|içecek
+s0327|buvable|içilebilir
+s0328|le pourboire|bahşiş
+s0329|le sommeil|uyku
+s0330|endormi(e)|uyumuş
+s0331|s'endormir|uyuyakalmak, uykuya dalmak
+s0332|le dortoir|yatakhane
+s0333|l'achat|satın alma, alışveriş
+s0334|l'acheteur / l'acheteuse|alıcı
+s0335|racheter|geri satın almak
+s0336|la vente|satış
+s0337|invendable|satılamaz
+s0338|le vendeur / la vendeuse|satıcı
+s0339|le paiement|ödeme
+s0340|la paye|maaş
+s0341|payant(e)|ücretli
+s0342|impayé(e)|ödenmemiş
+s0343|le coût|maliyet
+s0344|coûteux / coûteuse|pahalı, masraflı
+s0345|le gain|kazanç
+s0346|gagnant(e)|kazanan
+s0347|la perte|kayıp
+s0348|perdu(e)|kayıp, şaşkın
+s0349|le perdant|kaybeden
+s0350|le commencement|başlangıç
+s0351|recommencer|yeniden başlamak
+s0352|la fin|son
+s0353|fini(e)|bitmiş
+s0354|infini(e)|sonsuz
+s0355|définir|tanımlamak
+s0356|la définition|tanım
+s0357|la continuation|devam
+s0358|la suite|devam, sonuç
+s0359|continu(e)|sürekli
+s0360|continuellement|sürekli olarak
+s0361|l'arrêt|durak, durma
+s0362|s'arrêter|durmak
+s0364|le choix|seçim
+s0365|choisi(e)|seçilmiş
+s0366|la décision|karar
+s0367|décidé(e)|kararlı
+s0368|indécis(e)|kararsız
+s0369|décisif / décisive|belirleyici
+s0370|l'explication|açıklama
+s0371|inexplicable|açıklanamaz
+s0372|compréhensible|anlaşılır
+s0373|compréhensif|anlayışlı
+s0374|l'incompréhension|anlayışsızlık
+s0375|l'apprenti(e)|çırak
+s0376|l'oubli|unutma, ihmal
+s0377|inoubliable|unutulmaz
+s0378|oublieux / oublieuse|unutkan
+s0379|les souvenirs|hediyelik eşyalar
+s0380|la recherche|araştırma
+s0381|recherché(e)|aranan, rağbet gören
+s0382|le chercheur / la chercheuse|araştırmacı
+s0383|l'essai|deneme
+s0384|la salle d'essayage|deneme kabini
+s0385|l'utilisation|kullanım
+s0386|utile|faydalı
+s0387|inutile|faydasız
+s0388|l'utilisateur / l'utilisatrice|kullanıcı
+s0389|l'aide|yardım
+s0390|l'aide-soignant(e)|hasta bakıcı
+s0391|le travail|iş, çalışma, iş / çalışma
+s0393|le / la travailleur(euse)|işçi, çalışan
+s0394|le jeu|oyun
+s0395|le jouet|oyuncak
+s0396|le joueur / la joueuse|oyuncu
+s0397|le chant|şan, şarkı söyleme
+s0398|la chanson|şarkı
+s0399|le chanteur / la chanteuse|şarkıcı
+s0400|le regard|bakış
+s0401|le téléspectateur|izleyici
+s0402|l'écoute|dinleme
+s0403|attentif|dikkatli, özenli
+s0405|le sentiment|duygu
+s0406|le sens|duyu, anlam
+s0408|sensuel(le)|duyusal
+s0409|la sensation|his, sansasyon
+s0410|le rire|gülüş, kahkaha
+s0411|ridicule|gülünç
+s0412|sourire|gülümsemek
+s0413|le sourire|gülümseme
+s0414|les pleurs|gözyaşları, ağlama
+s0415|pleurnicher|mızmızlanmak
+s0416|la crainte|korku, endişe
+s0417|craintif / craintive|ürkek
+s0419|l'espoir|umut
+s0420|l'espérance|beklenti, umut
+s0421|désespéré(e)|umutsuz
+s0422|le désespoir|umutsuzluk
+s0423|le souhait|dilek
+s0424|souhaitable|arzu edilir, uygun
+s0425|l'acceptation|kabul
+s0426|acceptable|kabul edilebilir
+s0427|inacceptable|kabul edilemez
+s0428|le refus|ret
+s0429|l'envoi|gönderi
+s0430|renvoyer|geri göndermek, kovmak
+s0431|la réception|resepsiyon, kabul
+s0432|le reçu|makbuz
+s0433|réceptif / réceptive|algısı açık
+s0434|la recette|tarif / hasılat
+s0435|la garde|nöbet, koruma
+s0436|le gardien / la gardienne|bekçi, kaleci
+s0437|le laisser-aller|boşvermişlik
+s0438|délaisser|ihmal etmek
+s0439|la préparation|hazırlık
+s0440|préparé(e)|hazırlıklı
+s0441|les préparatifs|hazırlıklar
+s0442|le nettoyage|temizlik
+s0443|net(te)|net, temiz
+s0444|le nettoyeur|temizleyici
+s0445|la casse|kırılma, hurda
+s0446|cassé(e)|kırık
+s0447|cassant(e)|kırılgan
+s0448|le casse-tête|bulmaca, baş belası
+s0449|la construction|inşaat, yapı
+s0450|constructif / constructive|yapıcı
+s0451|détruire|yıkmak
+s0452|la destruction|yıkım
+s0453|la production|üretim
+s0454|le produit|ürün
+s0455|productif / productive|üretken
+s0456|reproduire|çoğaltmak
+s0457|la reproduction|çoğaltma; üreme
+s0458|la conduite|sürüş, davranış
+s0459|le conducteur / la conductrice|sürücü
+s0460|suivant(e)|sonraki
+s0461|poursuivre|kovalamak, sürdürmek
+s0462|le service|hizmet, servis
+s0463|serviable|yardımsever
+s0464|le serveur / la serveuse|garson
+s0465|l'offre|teklif
+s0466|offert(e)|ikram, hediye
+s0467|la montre|kol saati
+s0468|démontrer|kanıtlamak
+s0469|la démonstration|kanıtlama, gösterim
+s0470|la cachette|saklanma yeri
+s0471|caché(e)|gizli
+s0473|la protection|koruma
+s0474|protecteur / protectrice|koruyucu
+s0475|le sauvetage|kurtarma
+s0476|sauf / sauve|sağ salim
+s0477|le sauveur|kurtarıcı
+s0478|la guérison|iyileşme
+s0479|guéri(e)|iyileşmiş
+s0480|inguérissable|iyileşmez
+s0481|la grandeur|büyüklük
+s0482|grand(e)|büyük / uzun
+s0483|agrandir|büyütmek
+s0484|l'agrandissement|büyütme, genişletme
+s0485|la vieillesse|yaşlılık
+s0486|le vieillissement|yaşlanma
+s0487|vieux / vieille|yaşlı, eski, yaşlı / eski
+s0488|le vieillard|yaşlı adam
+s0489|le rangement|düzenleme, depolama
+s0490|rangé(e)|toplu, düzenli
+s0491|déranger|rahatsız etmek, bozmak
+s0492|le dérangement|rahatsızlık
+s0493|le balai|süpürge
+s0494|le balayage|süpürme
+s0495|l'aspirateur|elektrikli süpürge
+s0496|l'aspiration|emme / arzu
+s0497|respirer|nefes almak
+s0498|la respiration|solunum, nefes
+s0499|le repassage|ütüleme
+s0500|repassé(e)|ütülü
+s0501|froissé(e)|buruşuk
+s0502|le fer à repasser|ütü
+s0503|le séchage|kurutma
+s0504|la sécheresse|kuraklık
+s0505|sec / sèche|kuru
+s0506|le sèche-cheveux|saç kurutma makinesi
+s0507|essuyer|silerek kurulamak
+s0508|le pli|kıvrım, kat izi
+s0509|le pliage|katlama
+s0510|pliable|katlanabilir
+s0511|déplier|açmak, yaymak
+s0512|l'arrosage|sulama
+s0513|l'arrosoir|sulama kabı
+s0514|la réparation|tamir, onarım
+s0515|réparable|tamir edilebilir
+s0516|irréparable|onarılamaz
+s0517|le réparateur|tamirci
+s0518|le jet|fırlatma, fıskiye
+s0519|jetable|tek kullanımlık
+s0520|rejeter|reddetmek, geri çevirmek
+s0521|le rejet|ret, geri çevirme
+s0522|le tri|ayrıştırma - le tri sélectif: geri dönüş
+s0523|le réveil|uyanma / çalar saat
+s0524|éveillé(e)|uyanık
+s0525|réveiller|uyandırmak
+s0526|le lever|kalkış / doğuş - le lever du soleil
+s0527|élever|yükseltmek, yetiştirmek
+s0528|l'élevage|hayvan yetiştiriciliği
+s0529|le lavage|yıkama
+s0530|lavable|yıkanabilir
+s0531|le lavabo|lavabo
+s0532|le lave-linge|çamaşır makinesi
+s0533|la douche|duş
+s0534|le gel douche|duş jeli
+s0535|la brosse|fırça
+s0536|le brossage|fırçalama
+s0537|la brosse à dents|diş fırçası
+s0538|le peigne|tarak
+s0539|la coiffure|saç modeli
+s0540|coiffé(e)|saçı yapılı
+s0541|décoiffé(e)|saçı dağınık
+s0542|le coiffeur / la coiffeuse|kuaför
+s0543|le rasage|tıraş
+s0544|le rasoir|tıraş bıçağı/makinesi
+s0545|le maquillage|makyaj
+s0546|maquillé(e)|makyajlı
+s0547|se démaquiller|makyajı silmek
+s0548|l'habit|kıyafet - genelde çoğul: les habits
+s0549|habillé(e)|giyinik
+s0550|se déshabiller|soyunmak
+s0551|l'habillement|giyim
+s0552|la chaussure|ayakkabı
+s0553|chaussé(e)|ayakkabılı
+s0554|se déchausser|ayakkabı çıkarmak
+s0555|les chaussons|terlik/panduf
+s0556|la dépêche|telgraf / acele haber
+s0557|pressé(e)|acelesi olan
+s0558|empêcher|engel olmak, engellemek
+s0559|la promenade|gezinti, yürüyüş
+s0560|le promeneur / la promeneuse|gezinen kişi
+s0561|le repos|dinlenme, istirahat
+s0562|reposant(e)|dinlendirici
+s0563|poser|koymak
+s0564|la pose|koyma, yerleştirme; poz
+s0565|allongé(e)|uzanmış, uzun
+s0566|allonger|uzatmak
+s0567|l'allongement|uzama, uzatma
+s0568|le siège|koltuk
+s0569|assis(e)|oturmuş
+s0570|la gare|tren garı, gar / tren istasyonu
+s0571|le garage|garaj
+s0572|la traversée|geçiş, yolculuk
+s0574|le ralentissement|yavaşlama
+s0575|lent(e)|yavaş
+s0576|le ralentisseur|hız kesici kasis
+s0577|l'accélération|hızlanma
+s0578|l'accélérateur|gaz pedalı
+s0579|le coucher|yatış / batış - le coucher du soleil
+s0580|couché(e)|yatmış
+s0581|coucher|yatırmak
+s0582|la pluie|yağmur
+s0583|pluvieux / pluvieuse|yağmurlu
+s0584|le parapluie|şemsiye
+s0585|la neige|kar
+s0586|enneigé(e)|karlı, karla kaplı
+s0587|le bonhomme de neige|kardan adam
+s0588|le gel|don, ayaz
+s0589|gelé(e)|donmuş
+s0590|glacial(e)|buz gibi
+s0591|dégeler|buzu çözülmek
+s0592|le congélateur|derin dondurucu
+s0593|la brillance|parlaklık
+s0594|brillant(e)|parlak / zeki
+s0595|le souffle|nefes, esinti
+s0596|essoufflé(e)|nefes nefese kalmış
+s0597|s'essouffler|nefesi kesilmek
+s0598|la pousse|filiz, büyüme
+s0599|repousser|geri itmek / ertelemek
+s0600|la plante|bitki
+s0601|la plantation|ekim, tarla
+s0602|se planter|çuvallamak, yanılmak
+s0603|la pollution|kirlilik
+s0604|pollué(e)|kirli
+s0605|polluant(e)|kirletici
+s0606|dépolluer|kirliliği temizlemek
+s0607|le recyclage|geri dönüşüm
+s0608|recyclable|geri dönüştürülebilir
+s0609|la dépense|harcama, masraf
+s0610|dépensier / dépensière|savurgan
+s0611|les dépenses|giderler

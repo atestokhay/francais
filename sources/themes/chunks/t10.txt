@@ -1,0 +1,600 @@
+fl-le-soda-nom|le soda|gazlı içecek
+fl-la-participation-nom|la participation|katılım
+fl-peniblement-adv|péniblement|güçlükle
+fl-l-intermediaire-nom|l'intermédiaire|aracı (par l'intermédiaire de: aracılığı
+fl-troublant-adj|troublant|kafa karıştırıcı, rahatsız edici
+fl-angoisser-ver|angoisser|kaygılandırmak
+fl-hautain-adj|hautain|kibirli
+fl-la-ration-nom|la ration|tayın, pay
+fl-imprevu-adj|imprévu|beklenmedik (l'imprévu: beklenmedik olay
+fl-courtois-adj|courtois|nazik, kibar
+fl-la-finesse-nom|la finesse|incelik, zarafet
+fl-l-egoisme-nom|l'égoïsme|bencillik
+fl-le-socialisme-nom|le socialisme|sosyalizm
+fl-la-multitude-nom|la multitude|kalabalık, çokluk
+fl-enivrer-ver|enivrer|sarhoş etmek
+fl-la-famine-nom|la famine|kıtlık
+fl-l-huitre-nom|l'huître|istiridye
+fl-invraisemblable-adj|invraisemblable|inanılmaz, akıl almaz
+fl-exigeant-adj|exigeant|titiz, zor beğenen
+fl-la-fatalite-nom|la fatalité|kader, kaçınılmazlık
+fl-le-protocole-nom|le protocole|protokol
+fl-privilegie-adj|privilégié|ayrıcalıklı
+fl-legendaire-adj|légendaire|efsanevi
+fl-survoler-ver|survoler|üzerinden uçmak; göz gezdirmek
+fl-la-tunique-nom|la tunique|tunik
+fl-le-gazon-nom|le gazon|çim
+fl-administrer-ver|administrer|yönetmek; vermek (ilaç)
+fl-ambigu-adj|ambigu|belirsiz, iki anlamlı
+fl-la-truite-nom|la truite|alabalık
+fl-regir-ver|régir|düzenlemek, yönetmek
+fl-le-repli-nom|le repli|kıvrım; geri çekilme
+fl-la-marraine-nom|la marraine|vaftiz annesi
+fl-le-cabaret-nom|le cabaret|kabare
+fl-l-interdit-nom|l'interdit|yasak
+fl-la-cime-nom|la cime|tepe, doruk
+fl-l-envoye-l-envoyee-nom|l'envoyé / l'envoyée|elçi; muhabir (envoyé spécial)
+fl-surnommer-ver|surnommer|lakap takmak
+fl-contradictoire-adj|contradictoire|çelişkili
+fl-le-vaccin-nom|le vaccin|aşı
+fl-l-eloge-nom|l'éloge|övgü
+fl-teinter-ver|teinter|boyamak, renk vermek
+fl-immuable-adj|immuable|değişmez
+fl-deceder-ver|décéder|vefat etmek
+fl-la-gym-nom|la gym|(konuşma dili) jimnastik, spor salonu
+fl-le-pion-nom|le pion|piyon; (konuşma dili) okul gözetmeni
+fl-fuser-ver|fuser|fışkırmak; yükselmek (kahkaha)
+fl-l-utilite-nom|l'utilité|yarar
+fl-le-lievre-nom|le lièvre|yaban tavşanı
+fl-superficiel-adj|superficiel|yüzeysel
+fl-timidement-adv|timidement|çekingence
+fl-la-trompe-nom|la trompe|hortum (fil)
+fl-l-atterrissage-nom|l'atterrissage|iniş (uçak)
+fl-le-formulaire-nom|le formulaire|form
+fl-livide-adj|livide|sapsarı, ölü gibi solgun
+fl-le-pare-brise-nom|le pare-brise|ön cam
+fl-incomparable-adj|incomparable|eşsiz
+fl-outre-adv|outre|ayrıca (en outre: üstelik; outre-mer: de
+fl-flagrant-adj|flagrant|apaçık (en flagrant délit: suçüstü)
+fl-l-escale-nom|l'escale|ara durak, aktarma
+fl-passif-adj|passif|edilgen, pasif
+fl-le-satin-nom|le satin|saten
+fl-la-celebrite-nom|la célébrité|şöhret; ünlü kişi
+fl-dupe-adj|dupe|aldatılmış, kandırılmış (être dupe)
+fl-paisiblement-adv|paisiblement|huzur içinde
+fl-circulaire-adj|circulaire|dairesel (la circulaire: genelge)
+fl-pleinement-adv|pleinement|tamamen
+fl-s-approprier-ver|s'approprier|sahiplenmek (approprié: uygun)
+fl-galant-adj|galant|kadınlara karşı kibar, centilmen
+fl-la-pochette-nom|la pochette|küçük çanta, zarf; mendil (ceket cebi)
+fl-l-autocar-nom|l'autocar|şehirlerarası otobüs
+fl-l-interrogation-nom|l'interrogation|soru; sınav (yazılı)
+fl-l-accessoire-nom|l'accessoire|aksesuar
+fl-le-grincement-nom|le grincement|gıcırtı
+fl-l-imprimerie-nom|l'imprimerie|matbaa
+fl-la-sexualite-nom|la sexualité|cinsellik
+fl-l-attrait-nom|l'attrait|cazibe, çekicilik
+fl-meubler-ver|meubler|döşemek
+fl-arborer-ver|arborer|takmak, taşımak (gösteriş için)
+fl-signe-adj|signé|imzalı
+fl-la-souplesse-nom|la souplesse|esneklik
+fl-la-gamme-nom|la gamme|gam; ürün yelpazesi (haut de gamme: üst 
+fl-le-dispositif-nom|le dispositif|düzenek, sistem
+fl-democratique-adj|démocratique|demokratik
+fl-la-parenthese-nom|la parenthèse|parantez (entre parenthèses)
+fl-le-mulet-nom|le mulet|katır
+fl-romanesque-adj|romanesque|romantik, roman gibi
+fl-la-seve-nom|la sève|özsu
+fl-vertigineux-adj|vertigineux|baş döndürücü
+fl-demasquer-ver|démasquer|maskesini düşürmek
+fl-l-exploitation-nom|l'exploitation|işletme; sömürü
+fl-le-boulet-nom|le boulet|gülle; (konuşma dili) ayak bağı
+fl-chavirer-ver|chavirer|alabora olmak
+fl-la-fraternite-nom|la fraternité|kardeşlik
+fl-rocheux-adj|rocheux|kayalık
+fl-le-tarif-nom|le tarif|tarife, fiyat
+fl-osseux-adj|osseux|kemikli, kemiğe ait
+fl-ecorcher-ver|écorcher|sıyırmak; derisini yüzmek; (kelimeyi) ya
+fl-le-chauffage-nom|le chauffage|ısıtma, kalorifer
+fl-coter-ver|coter|değer biçmek (coté: itibarlı)
+fl-orgueilleux-adj|orgueilleux|kibirli
+fl-la-vegetation-nom|la végétation|bitki örtüsü
+fl-distant-adj|distant|uzak; mesafeli
+fl-necessairement-adv|nécessairement|zorunlu olarak
+fl-la-brasserie-nom|la brasserie|bira fabrikası; restoran-kafe
+fl-ephemere-adj|éphémère|geçici, kısa ömürlü
+fl-dechirant-adj|déchirant|yürek parçalayıcı
+fl-le-lancement-nom|le lancement|lansman; fırlatma
+fl-la-resignation-nom|la résignation|tevekkül, boyun eğme
+fl-le-pelerinage-nom|le pèlerinage|hac, ziyaret
+fl-assembler-ver|assembler|birleştirmek, monte etmek
+fl-temporaire-adj|temporaire|geçici
+fl-combiner-ver|combiner|birleştirmek
+fl-la-fissure-nom|la fissure|çatlak
+fl-jucher-ver|jucher|yükseğe tüneme (juché: tünemiş)
+fl-la-location-nom|la location|kiralama
+fl-bronzer-ver|bronzer|bronzlaşmak
+fl-camoufler-ver|camoufler|kamufle etmek
+fl-sobre-adj|sobre|sade; ölçülü
+fl-le-cambriolage-nom|le cambriolage|ev soygunu
+fl-satisfaisant-adj|satisfaisant|tatmin edici
+fl-fixement-adv|fixement|gözünü dikerek
+fl-aise-adj|aisé|varlıklı; kolay
+fl-l-admirateur-l-admiratrice-nom|l'admirateur / l'admiratrice|hayran
+fl-la-requete-nom|la requête|istek, dilekçe
+fl-le-visa-nom|le visa|vize
+fl-la-posture-nom|la posture|duruş; tutum
+fl-la-maladresse-nom|la maladresse|beceriksizlik
+fl-l-orientation-nom|l'orientation|yön; yönlendirme (orientation profession
+fl-le-pommier-nom|le pommier|elma ağacı
+fl-poetique-adj|poétique|şiirsel
+fl-prompt-adj|prompt|çabuk, seri
+fl-communal-adj|communal|belediyeye ait
+fl-l-offense-nom|l'offense|hakaret, gücendirme
+fl-l-aire-nom|l'aire|alan (aire de repos: dinlenme tesisi)
+fl-l-emballage-nom|l'emballage|ambalaj
+fl-le-store-nom|le store|stor perde
+fl-merveilleusement-adv|merveilleusement|harika bir şekilde
+fl-le-distributeur-nom|le distributeur|otomat (distributeur de billets: ATM); d
+fl-le-manager-nom|le manager|yönetici, menajer
+fl-simplifier-ver|simplifier|basitleştirmek
+fl-le-diagnostic-nom|le diagnostic|teşhis
+fl-le-redacteur-la-redactrice-nom|le rédacteur / la rédactrice|editör, yazar (rédacteur en chef: genel 
+fl-l-intonation-nom|l'intonation|tonlama
+fl-crouler-ver|crouler|çökmek (crouler sous: altında ezilmek)
+fl-leguer-ver|léguer|miras bırakmak
+fl-la-meteo-nom|la météo|hava durumu
+fl-sillonner-ver|sillonner|baştan başa dolaşmak
+fl-deplorer-ver|déplorer|üzüntüyle karşılamak
+fl-follement-adv|follement|delicesine
+fl-l-hospitalite-nom|l'hospitalité|konukseverlik
+fl-l-ancre-nom|l'ancre|çapa
+fl-suedois-adj|suédois|İsveçli
+fl-le-caviar-nom|le caviar|havyar
+fl-competent-adj|compétent|yetkin
+fl-alleger-ver|alléger|hafifletmek
+fl-le-poussin-nom|le poussin|civciv
+fl-se-devouer-ver|se dévouer|kendini adamak (dévoué: özverili)
+fl-inepuisable-adj|inépuisable|tükenmez
+fl-le-flux-nom|le flux|akış
+fl-la-justesse-nom|la justesse|doğruluk, isabet (de justesse: kıl payı)
+fl-meprisant-adj|méprisant|küçümseyici
+fl-la-malchance-nom|la malchance|şanssızlık
+fl-la-jetee-nom|la jetée|iskele, dalgakıran
+fl-exceder-ver|excéder|aşmak; bıktırmak (excédé: bıkkın)
+fl-la-fracture-nom|la fracture|kırık (kemik)
+fl-le-preparatif-nom|le préparatif|hazırlık (les préparatifs)
+fl-le-calvaire-nom|le calvaire|çile, ıstırap
+fl-la-laideur-nom|la laideur|çirkinlik
+fl-maltraiter-ver|maltraiter|kötü davranmak
+fl-la-paie-nom|la paie|maaş (fiche de paie: maaş bordrosu)
+fl-colossal-adj|colossal|devasa
+fl-la-samba-nom|la samba|samba
+fl-le-gentilhomme-nom|le gentilhomme|soylu adam
+fl-indulgent-adj|indulgent|hoşgörülü
+fl-l-injection-nom|l'injection|enjeksiyon
+fl-le-parlement-nom|le parlement|parlamento
+fl-la-croisade-nom|la croisade|haçlı seferi
+fl-l-iris-nom|l'iris|iris (göz; çiçek)
+fl-affamer-ver|affamer|aç bırakmak (affamé: aç)
+fl-bannir-ver|bannir|sürgün etmek, yasaklamak
+fl-incredule-adj|incrédule|inanmayan, kuşkulu
+fl-la-broche-nom|la broche|broş; şiş
+fl-liberal-adj|libéral|liberal; serbest (profession libérale)
+fl-le-banquet-nom|le banquet|ziyafet
+fl-amplifier-ver|amplifier|büyütmek, yükseltmek
+fl-la-mention-nom|la mention|söz etme; derece (bac mention très bien)
+fl-le-vautour-nom|le vautour|akbaba
+fl-l-atout-nom|l'atout|koz; avantaj
+fl-l-effectif-nom|l'effectif|mevcut (kişi sayısı) (sıfat: etkili, ger
+fl-rigoureux-adj|rigoureux|titiz; sert
+fl-saillant-adj|saillant|çıkıntılı; dikkat çekici
+fl-friser-ver|friser|kıvırmak; yaklaşmak (friser le ridicule)
+fl-l-ouragan-nom|l'ouragan|kasırga
+fl-le-sida-nom|le sida|AIDS
+fl-l-elu-l-elue-nom|l'élu / l'élue|seçilmiş kişi
+fl-flaner-ver|flâner|aylak aylak gezmek
+fl-metamorphoser-ver|métamorphoser|başkalaştırmak
+fl-bricoler-ver|bricoler|tamir-tadilat işleri yapmak
+fl-la-rayure-nom|la rayure|çizgi; çizik
+fl-la-corruption-nom|la corruption|yolsuzluk, rüşvet
+fl-la-halle-nom|la halle|kapalı çarşı, hal
+fl-l-investissement-nom|l'investissement|yatırım
+fl-l-aquarium-nom|l'aquarium|akvaryum
+fl-la-faience-nom|la faïence|fayans, çini
+fl-capricieux-adj|capricieux|kaprisli
+fl-le-western-nom|le western|kovboy filmi
+fl-alterer-ver|altérer|bozmak, değiştirmek
+fl-l-attribution-nom|l'attribution|verme, tahsis; yetki
+fl-convier-ver|convier|davet etmek
+fl-l-attache-nom|l'attache|bağ; ataş
+fl-le-caniveau-nom|le caniveau|yol kenarı oluğu
+fl-flirter-ver|flirter|flört etmek
+fl-rigolo-adj|rigolo|(konuşma dili) komik
+fl-initial-adj|initial|ilk, başlangıç
+fl-la-coupole-nom|la coupole|kubbe
+fl-la-semence-nom|la semence|tohum
+fl-le-deguisement-nom|le déguisement|kostüm, kılık
+fl-l-hypocrisie-nom|l'hypocrisie|ikiyüzlülük
+fl-luxueux-adj|luxueux|lüks, şatafatlı
+fl-le-chuchotement-nom|le chuchotement|fısıltı
+fl-le-format-nom|le format|format, boyut
+fl-la-pagaille-nom|la pagaille|karmaşa, darmadağınıklık
+fl-le-paradoxe-nom|le paradoxe|paradoks
+fl-soustraire-ver|soustraire|çıkarmak (matematik); kaçırmak (se soust
+fl-l-atteinte-nom|l'atteinte|zarar, ihlal (hors d'atteinte: erişileme
+fl-tombant-adj|tombant|sarkık, düşük (épaules tombantes)
+fl-froidement-adv|froidement|soğukça; soğukkanlılıkla
+fl-aiguiser-ver|aiguiser|bilemek
+fl-l-immensite-nom|l'immensité|enginlik
+fl-la-sacoche-nom|la sacoche|çanta (omuz/heybe)
+fl-l-ampleur-nom|l'ampleur|boyut, kapsam
+fl-visuel-adj|visuel|görsel
+fl-le-conduit-nom|le conduit|boru, kanal
+fl-la-defaillance-nom|la défaillance|arıza; baygınlık
+fl-la-fresque-nom|la fresque|fresk
+fl-injecter-ver|injecter|enjekte etmek
+fl-moqueur-adj|moqueur|alaycı
+fl-instable-adj|instable|dengesiz, kararsız
+fl-clamer-ver|clamer|haykırmak
+fl-tropical-adj|tropical|tropikal
+fl-infect-adj|infect|iğrenç, berbat
+fl-le-concurrent-la-concurrente-nom|le concurrent / la concurrente|rakip
+fl-l-interdiction-nom|l'interdiction|yasak
+fl-le-moniteur-la-monitrice-nom|le moniteur / la monitrice|eğitmen (kayak, sürüş); monitör
+fl-septieme-adj|septième|yedinci
+fl-cotoyer-ver|côtoyer|yanından geçmek; sık görüşmek
+fl-entonner-ver|entonner|şarkıya başlamak
+fl-la-mutation-nom|la mutation|tayin; mutasyon
+fl-la-fragilite-nom|la fragilité|kırılganlık
+fl-pomper-ver|pomper|pompalamak; (konuşma dili) kopya çekmek
+fl-la-detention-nom|la détention|tutukluluk; bulundurma
+fl-surcharger-ver|surcharger|aşırı yüklemek
+fl-la-guepe-nom|la guêpe|eşek arısı
+fl-le-sachet-nom|le sachet|poşet (sachet de thé: poşet çay)
+fl-la-derision-nom|la dérision|alay
+fl-epouvanter-ver|épouvanter|dehşete düşürmek
+fl-barbu-adj|barbu|sakallı
+fl-le-tirage-nom|le tirage|baskı (adedi); çekiliş
+fl-la-frenesie-nom|la frénésie|çılgınlık, taşkınlık
+fl-le-successeur-nom|le successeur|halef
+fl-la-rubrique-nom|la rubrique|bölüm, köşe (gazete)
+fl-theatral-adj|théâtral|teatral; tiyatroya ait
+fl-assimiler-ver|assimiler|özümsemek; benzetmek
+fl-surfer-ver|surfer|sörf yapmak; (internette) gezinmek
+fl-se-specialiser-ver|se spécialiser|uzmanlaşmak
+fl-instantanement-adv|instantanément|anında
+fl-languir-ver|languir|özlemle beklemek; sönükleşmek
+fl-recopier-ver|recopier|temize çekmek, kopyalamak
+fl-biologique-adj|biologique|biyolojik; organik (bio)
+fl-la-derive-nom|la dérive|sürüklenme (à la dérive: sürüklenerek)
+fl-le-divertissement-nom|le divertissement|eğlence
+fl-l-evacuation-nom|l'évacuation|tahliye
+fl-ferre-adj|ferré|demirli (voie ferrée: demiryolu)
+fl-lie-adj|lié|bağlı, ilişkili (lié à)
+fl-faiblir-ver|faiblir|zayıflamak
+fl-le-perimetre-nom|le périmètre|çevre, sınır
+fl-l-heresie-nom|l'hérésie|sapkınlık
+fl-la-bienveillance-nom|la bienveillance|iyilikseverlik, hoşgörü
+fl-forestier-adj|forestier|ormana ait (garde forestier: orman bekçi
+fl-ecarquiller-ver|écarquiller|(gözlerini) faltaşı gibi açmak
+fl-surnaturel-adj|surnaturel|doğaüstü
+fl-le-parterre-nom|le parterre|çiçek tarhı; (tiyatro) parter
+fl-le-montage-nom|le montage|kurgu (film); montaj
+fl-l-operateur-l-operatrice-nom|l'opérateur / l'opératrice|operatör
+fl-apprehender-ver|appréhender|endişe etmek; yakalamak; kavramak
+fl-hautement-adv|hautement|son derece
+fl-le-vitrail-nom|le vitrail|vitray
+fl-la-fonte-nom|la fonte|dökme demir; erime (fonte des neiges)
+fl-retorquer-ver|rétorquer|karşılık vermek
+fl-la-traction-nom|la traction|çekme, çekiş
+fl-embraser-ver|embraser|tutuşturmak, alevlendirmek
+fl-le-fleau-nom|le fléau|bela, afet
+fl-fraichement-adv|fraîchement|yeni; serince
+fl-l-antichambre-nom|l'antichambre|bekleme odası
+fl-renouer-ver|renouer|yeniden kurmak (ilişki)
+fl-ouvertement-adv|ouvertement|açıkça
+fl-spontanement-adv|spontanément|kendiliğinden
+fl-le-chausson-nom|le chausson|ev terliği; (chausson aux pommes: elmalı
+fl-la-partition-nom|la partition|nota (müzik); bölünme
+fl-ponctuer-ver|ponctuer|noktalamak; vurgulamak
+fl-la-supposition-nom|la supposition|varsayım
+fl-sejourner-ver|séjourner|kalmak, konaklamak
+fl-l-avant-garde-nom|l'avant-garde|öncü (sanat), avangart
+fl-connecter-ver|connecter|bağlamak (se connecter: oturum açmak)
+fl-dementir-ver|démentir|yalanlamak
+fl-genetique-adj|génétique|genetik
+fl-frequemment-adv|fréquemment|sık sık
+fl-la-nounou-nom|la nounou|(konuşma dili) dadı
+fl-l-imperatrice-nom|l'impératrice|imparatoriçe
+fl-la-contribution-nom|la contribution|katkı; vergi
+fl-inseparable-adj|inséparable|ayrılmaz
+fl-provisoirement-adv|provisoirement|geçici olarak
+fl-la-fanfare-nom|la fanfare|bando
+fl-substituer-ver|substituer|yerine koymak (se substituer à)
+fl-l-hectare-nom|l'hectare|hektar
+fl-le-magistrat-nom|le magistrat|yargıç, savcı
+fl-gratuitement-adv|gratuitement|ücretsiz; sebepsiz yere
+fl-moralement-adv|moralement|ahlaken; manen
+fl-vigilant-adj|vigilant|uyanık, tetikte
+fl-approfondir-ver|approfondir|derinleştirmek
+fl-chiner-ver|chiner|eski eşya avına çıkmak
+fl-le-clown-nom|le clown|palyaço
+fl-l-eperon-nom|l'éperon|mahmuz
+fl-refouler-ver|refouler|geri püskürtmek; bastırmak (duygu)
+fl-replacer-ver|replacer|yerine koymak
+fl-la-traverse-nom|la traverse|travers; kestirme (chemin de traverse)
+fl-le-vice-president-la-vice-presidente-nom|le vice-président / la vice-présidente|başkan yardımcısı
+fl-l-enchantement-nom|l'enchantement|büyü; hayranlık
+fl-attester-ver|attester|tanıklık etmek, kanıtlamak
+fl-promouvoir-ver|promouvoir|terfi ettirmek; tanıtmak, desteklemek
+fl-l-emeraude-nom|l'émeraude|zümrüt
+fl-sommer-ver|sommer|ihtar etmek, emretmek
+fl-la-clochette-nom|la clochette|küçük çan
+fl-le-socle-nom|le socle|kaide, temel
+fl-affliger-ver|affliger|üzmek, kahretmek
+fl-l-embuscade-nom|l'embuscade|pusu
+fl-l-observateur-l-observatrice-nom|l'observateur / l'observatrice|gözlemci
+fl-l-echeance-nom|l'échéance|vade, son tarih (à court terme)
+fl-la-virilite-nom|la virilité|erkeklik
+fl-evanoui-adj|évanoui|baygın
+fl-la-compensation-nom|la compensation|tazminat, telafi
+fl-le-fournisseur-nom|le fournisseur|tedarikçi (fournisseur d'accès: internet
+fl-imprudent-adj|imprudent|tedbirsiz
+fl-la-dictature-nom|la dictature|diktatörlük
+fl-le-surveillant-la-surveillante-nom|le surveillant / la surveillante|gözetmen
+fl-proferer-ver|proférer|söylemek, savurmak (tehdit)
+fl-ecossais-adj|écossais|İskoç (tissu écossais: ekose kumaş)
+fl-faconner-ver|façonner|biçimlendirmek
+fl-se-moucher-ver|se moucher|sümkürmek
+fl-la-volaille-nom|la volaille|kümes hayvanı; tavuk eti
+fl-le-bandeau-nom|le bandeau|saç bandı; göz bağı
+fl-l-euphorie-nom|l'euphorie|coşku, öfori
+fl-le-proverbe-nom|le proverbe|atasözü
+fl-abreger-ver|abréger|kısaltmak
+fl-le-chaton-nom|le chaton|kedi yavrusu
+fl-l-oppression-nom|l'oppression|baskı, zulüm
+fl-l-insouciance-nom|l'insouciance|kaygısızlık
+fl-la-vigilance-nom|la vigilance|tetikte olma, dikkat
+fl-l-outrage-nom|l'outrage|hakaret
+fl-coincider-ver|coïncider|çakışmak, denk gelmek
+fl-le-campement-nom|le campement|kamp yeri
+fl-l-occurrence-nom|l'occurrence|durum (en l'occurrence: bu durumda)
+fl-la-provenance-nom|la provenance|köken, geliş yeri (en provenance de)
+fl-insuffisant-adj|insuffisant|yetersiz
+fl-bienveillant-adj|bienveillant|iyiliksever, hoşgörülü
+fl-l-identification-nom|l'identification|kimlik tespiti
+fl-le-bibelot-nom|le bibelot|biblo
+fl-desastreux-adj|désastreux|felaket, berbat
+fl-la-moutarde-nom|la moutarde|hardal
+fl-le-materiau-nom|le matériau|malzeme
+fl-l-agrement-nom|l'agrément|onay; hoşluk (voyage d'agrément: gezi am
+fl-venerable-adj|vénérable|saygıdeğer
+fl-la-performance-nom|la performance|performans
+fl-s-eprendre-ver|s'éprendre|âşık olmak (épris de)
+fl-allergique-adj|allergique|alerjik
+fl-desireux-adj|désireux|istekli (désireux de)
+fl-la-fougere-nom|la fougère|eğrelti otu
+fl-respectif-adj|respectif|her birinin kendi
+fl-le-brigand-nom|le brigand|eşkıya
+fl-humiliant-adj|humiliant|aşağılayıcı
+fl-vertueux-adj|vertueux|erdemli
+fl-la-bequille-nom|la béquille|koltuk değneği; (motosiklet) yan ayak
+fl-l-acharnement-nom|l'acharnement|ısrar, azim; hırs
+fl-le-sultan-nom|le sultan|sultan
+fl-sevir-ver|sévir|cezalandırmak; kol gezmek (salgın)
+fl-le-cortex-nom|le cortex|korteks
+fl-le-laser-nom|le laser|lazer
+fl-l-emerveillement-nom|l'émerveillement|hayranlık, büyülenme
+fl-extravagant-adj|extravagant|aşırı, tuhaf
+fl-le-gene-nom|le gène|gen
+fl-contraster-ver|contraster|tezat oluşturmak
+fl-inegal-adj|inégal|eşit olmayan; düzensiz
+fl-le-drogue-la-droguee-nom|le drogué / la droguée|uyuşturucu bağımlısı
+fl-grele-adj|grêle|ince, cılız (la grêle: dolu)
+fl-la-norme-nom|la norme|norm, standart
+fl-etourdir-ver|étourdir|sersemletmek (étourdi: dalgın)
+fl-affreusement-adv|affreusement|korkunç derecede
+fl-le-collant-nom|le collant|külotlu çorap
+fl-la-mentalite-nom|la mentalité|zihniyet
+fl-la-reticence-nom|la réticence|isteksizlik, çekince
+fl-alarmer-ver|alarmer|telaşlandırmak
+fl-la-particule-nom|la particule|parçacık
+fl-le-glacier-nom|le glacier|buzul; dondurmacı
+fl-singulierement-adv|singulièrement|özellikle; tuhaf şekilde
+fl-le-fonctionnement-nom|le fonctionnement|işleyiş
+fl-la-quille-nom|la quille|kuka (bowling); omurga (gemi)
+fl-defigurer-ver|défigurer|yüzünü bozmak, çirkinleştirmek
+fl-le-livret-nom|le livret|küçük kitapçık; libretto (livret de fami
+fl-delirant-adj|délirant|çılgınca
+fl-la-navigation-nom|la navigation|denizcilik, gezinti
+fl-infaillible-adj|infaillible|yanılmaz
+fl-le-sceau-nom|le sceau|mühür
+fl-stimuler-ver|stimuler|canlandırmak, teşvik etmek
+fl-la-restriction-nom|la restriction|kısıtlama
+fl-l-eloignement-nom|l'éloignement|uzaklık, uzaklaşma
+fl-enumerer-ver|énumérer|saymak, sıralamak
+fl-l-eventualite-nom|l'éventualité|olasılık
+fl-pedaler-ver|pédaler|pedal çevirmek
+fl-l-historien-l-historienne-nom|l'historien / l'historienne|tarihçi
+fl-la-cohue-nom|la cohue|izdiham
+fl-maritime-adj|maritime|denizcilik (sıfat), deniz
+fl-faussement-adv|faussement|yanlış biçimde; sahte
+fl-l-enchere-nom|l'enchère|açık artırma (vente aux enchères)
+fl-la-manchette-nom|la manchette|kol ağzı, manşet; (gazete) manşet
+fl-la-statistique-nom|la statistique|istatistik
+fl-le-coffre-fort-nom|le coffre-fort|kasa (çelik)
+fl-embellir-ver|embellir|güzelleştirmek
+fl-suave-adj|suave|tatlı, hoş
+fl-severement-adv|sévèrement|sertçe, ağır şekilde
+fl-le-val-nom|le val|vadi (par monts et par vaux)
+fl-irlandais-adj|irlandais|İrlandalı
+fl-deleguer-ver|déléguer|yetki devretmek
+fl-le-vinaigre-nom|le vinaigre|sirke
+fl-la-butte-nom|la butte|tepe, tümsek (la Butte Montmartre)
+fl-ambulant-adj|ambulant|seyyar (marchand ambulant)
+fl-l-interruption-nom|l'interruption|kesinti, ara
+fl-magnetique-adj|magnétique|manyetik
+fl-la-divinite-nom|la divinité|tanrısallık; tanrı
+fl-le-correspondant-la-correspondante-nom|le correspondant / la correspondante|muhabir; mektup arkadaşı
+fl-l-impossibilite-nom|l'impossibilité|imkânsızlık
+fl-le-descendant-la-descendante-nom|le descendant / la descendante|torun, soyundan gelen
+fl-le-cynisme-nom|le cynisme|kinizm, alaycılık
+fl-impur-adj|impur|saf olmayan; kirli
+fl-rectangulaire-adj|rectangulaire|dikdörtgen
+fl-raciste-adj|raciste|ırkçı
+fl-fulgurant-adj|fulgurant|şimşek gibi, çok hızlı
+fl-braver-ver|braver|meydan okumak, göğüslemek
+fl-le-decollage-nom|le décollage|kalkış
+fl-le-chiot-nom|le chiot|köpek yavrusu
+fl-communier-ver|communier|komünyon almak; ruhça birleşmek
+fl-le-parachute-nom|le parachute|paraşüt
+fl-la-progression-nom|la progression|ilerleme
+fl-l-annuaire-nom|l'annuaire|rehber (telefon)
+fl-originel-adj|originel|asıl, ilk
+fl-alterner-ver|alterner|dönüşümlü yapmak
+fl-la-furie-nom|la furie|öfke, gazap
+fl-l-arbuste-nom|l'arbuste|çalı, küçük ağaç
+fl-la-domination-nom|la domination|egemenlik
+fl-le-terminus-nom|le terminus|son durak
+fl-eventuellement-adv|éventuellement|gerekirse, olası durumda (dikkat: "event
+fl-la-finale-nom|la finale|final
+fl-se-profiler-ver|se profiler|belirmek, ana hatlarıyla görünmek
+fl-suppliant-adj|suppliant|yalvaran
+fl-la-galette-nom|la galette|yassı çörek; karabuğday krepi (galette d
+fl-necessiter-ver|nécessiter|gerektirmek
+fl-chuter-ver|chuter|düşmek
+fl-precoce-adj|précoce|erken; erken gelişmiş
+fl-le-comprime-nom|le comprimé|tablet (ilaç)
+fl-pacifique-adj|pacifique|barışçıl (le Pacifique: Büyük Okyanus)
+fl-unanime-adj|unanime|oybirliğiyle
+fl-le-filon-nom|le filon|maden damarı; (konuşma dili) kârlı iş
+fl-harmonieux-adj|harmonieux|uyumlu
+fl-le-porte-monnaie-nom|le porte-monnaie|bozuk para cüzdanı
+fl-distinctement-adv|distinctement|açıkça, net
+fl-pele-mele-adv|pêle-mêle|karmakarışık
+fl-la-friche-nom|la friche|nadas, boş arazi (en friche)
+fl-la-prosperite-nom|la prospérité|refah
+fl-le-desaccord-nom|le désaccord|anlaşmazlık
+fl-la-maternite-nom|la maternité|annelik; doğumevi
+fl-l-intestin-nom|l'intestin|bağırsak
+fl-l-optimisme-nom|l'optimisme|iyimserlik
+fl-sieger-ver|siéger|üye olmak, oturmak (meclis); bulunmak
+fl-l-affectation-nom|l'affectation|atama; yapmacıklık
+fl-essentiellement-adv|essentiellement|esas olarak
+fl-l-immortalite-nom|l'immortalité|ölümsüzlük
+fl-pittoresque-adj|pittoresque|pitoresk, resim gibi
+fl-perilleux-adj|périlleux|tehlikeli
+fl-l-equivalent-nom|l'équivalent|eşdeğer
+fl-la-contree-nom|la contrée|yöre, diyar
+fl-le-golfe-nom|le golfe|körfez
+fl-deconcerter-ver|déconcerter|şaşırtmak
+fl-rotir-ver|rôtir|kızartmak (fırında)
+fl-le-seminaire-nom|le séminaire|seminer; ilahiyat okulu
+fl-le-declin-nom|le déclin|çöküş, gerileme
+fl-degrader-ver|dégrader|bozmak, yıpratmak (se dégrader: kötüleşm
+fl-le-forgeron-nom|le forgeron|demirci
+fl-fiable-adj|fiable|güvenilir
+fl-l-alternative-nom|l'alternative|alternatif, seçenek
+fl-comparable-adj|comparable|karşılaştırılabilir
+fl-la-variation-nom|la variation|değişim
+fl-l-arsenal-nom|l'arsenal|cephanelik
+fl-adequat-adj|adéquat|uygun, yeterli
+fl-durable-adj|durable|kalıcı; sürdürülebilir
+fl-partage-adj|partagé|paylaşılan; bölünmüş (görüş)
+fl-la-vitamine-nom|la vitamine|vitamin
+fl-l-eveil-nom|l'éveil|uyanış
+fl-recharger-ver|recharger|yeniden doldurmak, şarj etmek
+fl-superposer-ver|superposer|üst üste koymak
+fl-epuisant-adj|épuisant|yorucu
+fl-s-attabler-ver|s'attabler|masaya oturmak
+fl-importuner-ver|importuner|rahatsız etmek
+fl-le-trimestre-nom|le trimestre|üç aylık dönem
+fl-l-oasis-nom|l'oasis|vaha
+fl-la-grisaille-nom|la grisaille|griliklik, kasvet
+fl-penal-adj|pénal|cezai (code pénal: ceza kanunu)
+fl-egrener-ver|égrener|tane tane ayırmak; (tesbih) çekmek
+fl-l-imposteur-nom|l'imposteur|sahtekâr
+fl-le-menuisier-nom|le menuisier|marangoz
+fl-originaire-adj|originaire|-li, -den gelen (originaire de)
+fl-continuel-adj|continuel|sürekli
+fl-le-glissement-nom|le glissement|kayma (glissement de terrain: heyelan)
+fl-dejouer-ver|déjouer|boşa çıkarmak
+fl-inimaginable-adj|inimaginable|hayal edilemez
+fl-la-rene-nom|la rêne|dizgin
+fl-le-tome-nom|le tome|cilt (kitap)
+fl-assortir-ver|assortir|uydurmak (assorti: uyumlu; çeşitli)
+fl-le-toutou-nom|le toutou|(çocuk dili) kuçu kuçu, köpek
+fl-l-avortement-nom|l'avortement|kürtaj; düşük
+fl-la-cigale-nom|la cigale|ağustos böceği
+fl-l-inconscience-nom|l'inconscience|bilinçsizlik; düşüncesizlik
+fl-solennellement-adv|solennellement|törenle, ciddiyetle
+fl-venitien-adj|vénitien|Venedikli (store vénitien: jaluzi)
+fl-tricolore-adj|tricolore|üç renkli (Fransız bayrağı)
+fl-la-demi-douzaine-nom|la demi-douzaine|yarım düzine
+fl-la-rebellion-nom|la rébellion|isyan
+fl-la-foulee-nom|la foulée|adım (koşu) (dans la foulée: arkasından 
+fl-saugrenu-adj|saugrenu|saçma, tuhaf
+fl-la-parente-nom|la parenté|akrabalık
+fl-renfermer-ver|renfermer|içermek (renfermé: içine kapanık)
+fl-l-abattoir-nom|l'abattoir|mezbaha
+fl-sensationnel-adj|sensationnel|olağanüstü
+fl-accessible-adj|accessible|erişilebilir
+fl-priser-ver|priser|değer vermek; enfiye çekmek (prisé: rağb
+fl-separement-adv|séparément|ayrı ayrı
+fl-l-agacement-nom|l'agacement|sinirlenme
+fl-chatier-ver|châtier|cezalandırmak
+fl-mutuel-adj|mutuel|karşılıklı
+fl-ruser-ver|ruser|hile yapmak
+fl-l-arrogance-nom|l'arrogance|kibir
+fl-la-revision-nom|la révision|tekrar, gözden geçirme; bakım
+fl-le-traumatisme-nom|le traumatisme|travma
+fl-le-bouleversement-nom|le bouleversement|altüst oluş
+fl-la-dependance-nom|la dépendance|bağımlılık; müştemilat
+fl-horriblement-adv|horriblement|korkunç şekilde
+fl-le-rayonnement-nom|le rayonnement|ışınım; etki alanı
+fl-sauvagement-adv|sauvagement|vahşice
+fl-esthetique-adj|esthétique|estetik
+fl-l-aboiement-nom|l'aboiement|havlama
+fl-adherer-ver|adhérer|yapışmak; üye olmak; katılmak (fikre)
+fl-le-villageois-la-villageoise-nom|le villageois / la villageoise|köylü
+fl-le-compositeur-la-compositrice-nom|le compositeur / la compositrice|besteci
+fl-juridique-adj|juridique|hukuki
+fl-le-ravage-nom|le ravage|tahribat (faire des ravages)
+fl-la-reduction-nom|la réduction|indirim; azaltma
+fl-trimer-ver|trimer|(konuşma dili) didinmek
+fl-la-delivrance-nom|la délivrance|kurtuluş; rahatlama
+fl-stresser-ver|stresser|strese sokmak (stressé: stresli)
+fl-le-kit-nom|le kit|set, kit
+fl-le-resume-nom|le résumé|özet
+fl-le-campus-nom|le campus|kampüs
+fl-scander-ver|scander|tempo tutarak haykırmak (slogan)
+fl-le-conservatoire-nom|le conservatoire|konservatuvar
+fl-prolonge-adj|prolongé|uzatılmış
+fl-la-radiation-nom|la radiation|radyasyon; kayıttan silinme
+fl-actionner-ver|actionner|çalıştırmak (mekanizma)
+fl-la-determination-nom|la détermination|kararlılık; belirleme
+fl-la-maturite-nom|la maturité|olgunluk
+fl-le-tapage-nom|le tapage|gürültü (tapage nocturne)
+fl-joliment-adv|joliment|güzelce; (konuşma dili) epey
+fl-ternir-ver|ternir|soldurmak, lekelemek
+fl-le-debit-nom|le débit|akış hızı; borç (hesap); konuşma hızı
+fl-inconcevable-adj|inconcevable|akıl almaz
+fl-teter-ver|téter|emmek (bebek)
+fl-convoiter-ver|convoiter|göz dikmek
+fl-le-pole-nom|le pôle|kutup; merkez
+fl-memorable-adj|mémorable|unutulmaz
+fl-la-vitalite-nom|la vitalité|canlılık
+fl-acclamer-ver|acclamer|alkışlamak, coşkuyla karşılamak
+fl-assouvir-ver|assouvir|gidermek, doyurmak
+fl-l-echelon-nom|l'échelon|basamak, kademe
+fl-le-gala-nom|le gala|gala
+fl-hospitaliser-ver|hospitaliser|hastaneye yatırmak
+fl-gothique-adj|gothique|gotik
+fl-la-peripetie-nom|la péripétie|beklenmedik olay, macera
+fl-conceder-ver|concéder|kabul etmek, teslim etmek
+fl-le-nouveau-ne-nom|le nouveau-né|yeni doğan bebek
+fl-la-verification-nom|la vérification|kontrol, doğrulama
+fl-rustique-adj|rustique|rustik, köy tarzı
+fl-l-acclamation-nom|l'acclamation|coşkulu alkış
+fl-diluer-ver|diluer|seyreltmek

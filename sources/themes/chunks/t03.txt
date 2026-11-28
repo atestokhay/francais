@@ -1,0 +1,600 @@
+s1562|le musicien / la musicienne|müzisyen
+s1563|la musique|müzik
+s1564|nager|yüzmek
+s1565|la natation|yüzme
+s1566|national(e) / international(e)|ulusal / uluslararası
+s1567|la nationalité|uyruk
+s1573|nécessaire|gerekli
+s1575|neuf / neuve|yepyeni
+s1576|le neveu|erkek yeğen
+s1577|le nez|burun
+s1578|la nièce|kız yeğen
+s1579|noir(e)|siyah
+s1580|le nom|isim / soyadı
+s1581|le nord|kuzey
+s1582|la Norvège|Norveç
+s1583|notamment|başta / özellikle
+s1584|la note|not
+s1585|notre / nos|bizim
+s1587|nouveau / nouvelle|yeni
+s1588|novembre|kasım
+s1589|le nuage|bulut
+s1590|nuageux / nuageuse|bulutlu
+s1591|la nuit|gece
+s1592|occupé(e)|meşgul
+s1593|s'occuper de|-le ilgilenmek
+s1594|octobre|ekim
+s1595|l'œil / les yeux|göz / gözler
+s1596|l'œuf|yumurta
+s1597|l'œuf poché|poşe yumurta
+s1598|l'oiseau|kuş
+s1600|l'oncle|amca / dayı
+s1602|l'opinion|görüş
+s1603|optimiste / pessimiste|iyimser / kötümser
+s1604|l'orage|fırtına / gök gürültülü sağanak
+s1605|l'ordinateur|bilgisayar
+s1606|l'ordonnance|reçete
+s1607|l'oreille|kulak
+s1609|où|nerede / nereye
+s1610|l'ouest|batı
+s1611|oui / non|evet / hayır
+s1612|la page|sayfa
+s1613|la paix / la guerre|barış / savaş
+s1614|le pantalon|pantolon
+s1615|la papeterie|kırtasiye
+s1621|le parc|park
+s1623|les parents|ebeveynler / anne-baba
+s1624|parfois|bazen
+s1625|participer à|-e katılmak
+s1626|partout|her yerde
+s1627|pas encore|henüz değil
+s1628|le passeport|pasaport
+s1629|se passer|olmak / geçmek (olay)
+s1630|passer devant|önünden geçmek
+s1631|passionnant(e)|heyecan verici
+s1632|patient(e) / impatient(e)|sabırlı / sabırsız
+s1633|le patinage|buz pateni
+s1634|la pâtisserie|pastane
+s1635|le patrimoine|miras / kültürel miras
+s1636|le patron / la patronne|patron
+s1637|le pays|ülke
+s1638|les Pays-Bas|Hollanda
+s1639|la peau|cilt / deri
+s1640|la pêche|balık avı / şeftali
+s1641|le peintre|ressam / boyacı
+s1642|la peinture|resim / boya
+s1644|le père|baba
+s1645|le Pérou|Peru
+s1646|la personne|kişi
+s1647|petit(e)|küçük / kısa
+s1648|le petit-déjeuner|kahvaltı
+s1649|le petit-fils / la petite-fille|erkek torun / kız torun
+s1650|peu|az
+s1651|peu à peu|yavaş yavaş
+s1653|peut-être|belki
+s1654|la pharmacie|eczane
+s1655|le photographe|fotoğrafçı
+s1656|la photographie / photo|fotoğraf
+s1657|la phrase|cümle
+s1658|la physique|fizik
+s1659|le piano|piyano
+s1660|le pied|ayak
+s1661|le pilote|pilot
+s1662|le ping-pong|masa tenisi
+s1663|la piscine|yüzme havuzu
+s1664|la place|meydan / yer
+s1665|la plage|plaj / sahil
+s1666|se plaindre|şikâyet etmek
+s1667|le plan|şehir planı / harita
+s1668|plein(e) / vide|dolu / boş
+s1669|le plombier|tesisatçı
+s1670|plus / moins|daha fazla / daha az
+s1671|plus tard|daha sonra
+s1672|plusieurs|birkaç / çeşitli
+s1673|le point de vue|bakış açısı
+s1674|la poire|armut
+s1675|la poissonnerie|balıkçı
+s1676|poli(e)|kibar / nazik
+s1677|la politique|siyaset / politika
+s1678|la Pologne|Polonya
+s1679|le pont|köprü
+s1680|la population|nüfus
+s1681|la porte|kapı
+s1682|le Portugal|Portekiz
+s1683|possible / impossible|mümkün / imkânsız
+s1684|la poste|postane
+s1687|pourquoi|neden
+s1690|précis(e) / exact(e)|kesin / tam doğru
+s1691|préférer|tercih etmek
+s1692|premier / première|birinci
+s1694|prendre son petit-déjeuner|kahvaltı yapmak
+s1696|prendre une douche|duş almak
+s1697|le prénom|ad (ilk isim)
+s1698|se préparer|hazırlanmak
+s1700|le président / la présidente|başkan / cumhurbaşkanı
+s1701|presque|neredeyse
+s1702|prêt(e)|hazır
+s1703|prétendre|iddia etmek
+s1704|principal(e)|ana
+s1705|le printemps|ilkbahar
+s1706|privé(e)|özel
+s1707|le prix|fiyat / ödül
+s1708|probablement|muhtemelen
+s1709|le problème|sorun / problem
+s1710|prochain(e)|gelecek / sıradaki
+s1711|profiter de|-den faydalanmak / tadını çıkarmak
+s1712|profond(e)|derin
+s1713|le programmeur / la programmeuse|programcı
+s1714|le progrès|ilerleme
+s1715|le projet|proje / plan
+s1716|proposer|önermek
+s1717|propre / sale|temiz / kirli
+s1718|public / publique|kamusal / halka açık
+s1719|puis|sonra / ardından
+s1720|le pull|kazak
+s1722|le quai|peron / rıhtım
+s1723|la qualité / le défaut|nitelik / kusur
+s1724|quand|ne zaman
+s1727|le quartier|mahalle
+s1733|quel / quelle|hangi / nasıl bir
+s1735|quelquefois|bazen
+s1736|quelques|birkaç
+s1737|la question|soru
+s1742|raconter|anlatmak
+s1743|raide|düz (saç) / sert
+s1744|la raison|neden / haklılık
+s1745|la randonnée|doğa yürüyüşü
+s1746|rapide|hızlı
+s1747|se rappeler / se souvenir de|hatırlamak
+s1748|rarement|nadiren
+s1749|réaliser|gerçekleştirmek / fark etmek
+s1750|récemment|yakın zamanda
+s1751|récent(e) / ancien(ne)|yeni / eski, önceki
+s1752|le réchauffement climatique|küresel ısınma
+s1753|recommander|tavsiye etmek
+s1754|rédiger|kaleme almak / yazmak
+s1755|réfléchir|düşünmek / üzerinde durmak
+s1756|le réfrigérateur|buzdolabı
+s1757|regarder la télé|televizyon izlemek
+s1758|la région|bölge
+s1759|la règle|cetvel / kural
+s1760|regretter|pişman olmak / üzülmek
+s1761|remplacer|yerine koymak / değiştirmek
+s1762|remplir|doldurmak
+s1763|rencontrer|tanışmak / karşılaşmak
+s1764|le rendez-vous|randevu / buluşma
+s1765|se rendre compte de|fark etmek
+s1767|répéter|tekrar etmek
+s1768|reprocher|sitem etmek / suçlamak
+s1769|le respect|saygı
+s1770|la ressource|kaynak
+s1771|le restaurant|restoran
+s1772|le résultat|sonuç
+s1773|résumer|özetlemek
+s1774|le retard|gecikme
+s1775|retirer|geri çekmek / para çekmek
+s1776|le retraité / la retraitée|emekli
+s1777|réussir|başarmak
+s1778|le revenu|gelir
+s1779|rêver|rüya görmek / hayal etmek
+s1780|le rez-de-chaussée|zemin kat
+s1781|le rhume|nezle
+s1782|riche / pauvre|zengin / fakir
+s1783|le rideau|perde
+s1785|le risque|risk
+s1786|risquer de|-me riski taşımak
+s1787|la rivière|nehir / çay
+s1788|la robe|elbise
+s1789|le roller|paten
+s1790|le rond-point|dönel kavşak
+s1791|rose|pembe
+s1792|rouge|kırmızı
+s1793|roux / rousse|kızıl
+s1794|la rue|sokak / cadde
+s1795|russe|Rus
+s1796|la Russie|Rusya
+s1798|le sac|çanta
+s1799|la saison|mevsim
+s1800|le salaire|maaş
+s1801|salé(e)|tuzlu
+s1802|la salle à manger|yemek odası
+s1803|la salle de bains|banyo
+s1804|le salon|oturma odası
+s1805|le Salvador|El Salvador
+s1806|samedi|cumartesi
+s1807|le sandwich|sandviç
+s1809|sans doute|muhtemelen / kuşkusuz
+s1810|la santé|sağlık
+s1811|satisfait(e)|tatmin olmuş
+s1812|la saucisse|sosis
+s1813|la seconde|saniye
+s1814|la secrétaire|sekreter
+s1815|la sécurité|güvenlik
+s1818|la semaine|hafta
+s1820|semblable / pareil(le)|benzer / aynı
+s1821|le Sénégal|Senegal
+s1822|le sentiment / l'émotion|duygu / heyecan
+s1824|septembre|eylül
+s1825|la série|dizi
+s1826|seul(e)|yalnız / tek
+s1827|seulement|sadece
+s1828|le short|şort
+s1829|si|(olumsuz soruya) evet / eğer
+s1831|le site web|web sitesi
+s1833|le ski|kayak
+s1834|social(e)|toplumsal / sosyal
+s1835|la société|toplum / şirket
+s1836|la sœur|kız kardeş
+s1837|le soir|akşam
+s1838|la soirée|akşam (süre) / parti
+s1841|le sol|zemin / yer
+s1842|le soldat|asker
+s1843|le soleil|güneş
+s1844|la solution|çözüm
+s1845|son / sa / ses|onun
+s1846|soudain / tout à coup|birden / aniden
+s1847|souligner|vurgulamak / altını çizmek
+s1849|souvent|sık sık
+s1850|le sport|spor
+s1851|le stade|stadyum
+s1852|la station|durak / istasyon
+s1853|le stress|stres
+s1854|le stylo|tükenmez kalem
+s1855|le sucre|şeker
+s1856|sucré(e)|tatlı / şekerli
+s1857|le sud|güney
+s1858|la Suède|İsveç
+s1859|suggérer|ima etmek / önermek
+s1860|la Suisse|İsviçreli
+s1861|le sujet|konu / özne
+s1862|le supermarché|süpermarket
+s1863|supposer|varsaymak
+s1865|sur place|yerinde / olay yerinde
+s1866|sûr(e)|emin / güvenli
+s1867|surtout|özellikle / en çok
+s1868|sympathique / sympa|sevimli / cana yakın
+s1869|le t-shirt|tişört
+s1870|la table|masa
+s1871|le tableau|tahta / tablo
+s1872|des taches de rousseur|çiller
+s1875|la tante|teyze / hala
+s1876|le tapis|halı
+s1877|tard|geç
+s1878|la tasse|fincan
+s1879|une tasse de|bir fincan ...
+s1880|le taxi|taksi
+s1881|la technologie|teknoloji
+s1882|la télé|televizyon
+s1883|le téléphone|telefon
+s1884|téléphoner|telefon etmek
+s1885|la température|sıcaklık
+s1886|le temps|zaman / hava
+s1887|le tennis|tenis
+s1888|terrible|korkunç / müthiş
+s1889|la tête|baş
+s1890|le texte|metin
+s1891|le théâtre|tiyatro
+s1892|le tir à l'arc|okçuluk
+s1893|les toilettes|tuvalet
+s1894|le toit|çatı
+s1896|ton / ta / tes|senin
+s1897|tôt|erken
+s1898|toujours|her zaman
+s1899|le tourisme|turizm
+s1900|tourner|dönmek
+s1902|tout / tous / toute / toutes|bütün / hepsi
+s1903|tout de suite|hemen
+s1904|tout droit|dosdoğru
+s1907|la toux|öksürük
+s1908|la tradition|gelenek
+s1909|traditionnel(le)|geleneksel
+s1910|le traducteur / la traductrice|çevirmen
+s1911|le train|tren
+s1912|le tramway|tramvay
+s1913|une tranche de|bir dilim ...
+s1916|très|çok
+s1918|trop|fazla / çok fazla
+s1919|le trottoir|kaldırım
+s1920|la trousse|kalemlik
+s1922|la Tunisie|Tunus
+s1923|turc / turque|Türk
+s1924|la Turquie|Türkiye
+s1927|l'université|üniversite
+s1928|utile / inutile|faydalı / gereksiz
+s1929|les vacances|tatil
+s1930|la vache|inek
+s1931|la valise|valiz
+s1932|la veille|bir önceki gün / arife
+s1933|le vélo|bisiklet
+s1934|vendredi|cuma
+s1935|le Venezuela|Venezuela
+s1937|le vent|rüzgâr
+s1938|le ventre|karın
+s1939|un verre de|bir bardak ...
+s1941|vert(e)|yeşil
+s1942|la veste|ceket
+s1943|un vétérinaire|veteriner
+s1944|le vieil homme|yaşlı adam
+s1945|le village|köy
+s1946|la ville|şehir
+s1947|la ville natale|memleket / doğduğu şehir
+s1948|le vin|şarap
+s1950|violet(te)|mor
+s1951|le visage|yüz
+s1952|visiter|gezmek (yer)
+s1953|vite|çabuk / hızlı
+s1954|le voisin / la voisine|komşu
+s1955|la voiture|araba
+s1956|le volley|voleybol
+s1957|le volleyball|voleybol
+s1958|votre / vos|sizin
+s1960|le voyage|seyahat
+s1961|voyager|seyahat etmek
+s1962|le week-end|hafta sonu
+s1963|le yaourt|yoğurt
+s1964|le yoga|yoga
+fl-ne-adv|ne|olumsuzluk eki (ne … pas ile: değil, -me
+fl-pas-adv|pas|değil (ne … pas olumsuzluğunda)
+fl-falloir-ver|falloir|gerekmek, lazım olmak (il faut)
+fl-l-an-nom|l'an|yıl (yaş ve süre için)
+fl-le-coup-nom|le coup|vuruş, darbe; (un coup de …) bir … (coup
+fl-le-dieu-nom|le dieu|tanrı; (Dieu) Allah, Tanrı
+fl-vraiment-adv|vraiment|gerçekten
+fl-l-air-nom|l'air|hava; görünüş, tavır (avoir l'air: … gib
+fl-le-moment-nom|le moment|an, zaman (en ce moment: şu sıralar)
+fl-revenir-ver|revenir|geri gelmek, dönmek
+fl-le-monsieur-nom|le monsieur|bay, beyefendi
+fl-rendre-ver|rendre|geri vermek; (rendre + sıfat) yapmak, kı
+fl-la-peur-nom|la peur|korku (avoir peur de: -den korkmak)
+fl-le-cote-nom|le côté|yan, taraf (à côté de: -in yanında)
+fl-tant-adv|tant|o kadar, öyle çok (tant pis: olsun, boş 
+fl-juste-adj|juste|adil; doğru; tam (juste à temps: tam zam
+fl-sembler-ver|sembler|gibi görünmek, gözükmek
+fl-tirer-ver|tirer|çekmek; ateş etmek
+fl-la-terre-nom|la terre|toprak, yer; (la Terre) Dünya
+fl-plaire-ver|plaire|hoşa gitmek (s'il vous plaît: lütfen)
+fl-la-voix-nom|la voix|ses; oy
+fl-loin-adv|loin|uzak, uzakta (loin de: -den uzak)
+fl-la-maman-nom|la maman|anne (çocuk dili)
+fl-l-affaire-nom|l'affaire|iş, mesele; (les affaires) eşyalar; iş d
+fl-la-part-nom|la part|pay, parça (à part: hariç; quelque part:
+fl-la-peine-nom|la peine|acı, üzüntü; zahmet (ce n'est pas la pei
+fl-quitter-ver|quitter|terk etmek, ayrılmak
+fl-occuper-ver|occuper|meşgul etmek; işgal etmek (s'occuper de:
+fl-retourner-ver|retourner|geri dönmek; ters çevirmek
+fl-le-bout-nom|le bout|uç, son (au bout de: sonunda)
+fl-le-type-nom|le type|tip, tür; (konuşma dili) adam, herif
+fl-la-madame-nom|la madame|hanımefendi, bayan
+fl-la-facon-nom|la façon|biçim, tarz (de toute façon: her hâlükâr
+fl-le-tour-nom|le tour|tur, sıra, dolaşma (c'est ton tour: sıra
+fl-le-cas-nom|le cas|durum, vaka (en tout cas: her durumda)
+fl-la-chance-nom|la chance|şans (bonne chance: iyi şanslar)
+fl-plutot-adv|plutôt|daha çok, -den ziyade; oldukça
+fl-fou-adj|fou|deli, çılgın
+fl-l-envie-nom|l'envie|istek, arzu (avoir envie de: canı isteme
+fl-le-feu-nom|le feu|ateş; trafik ışığı
+fl-reprendre-ver|reprendre|yeniden almak; yeniden başlamak, devam e
+fl-toucher-ver|toucher|dokunmak
+fl-la-route-nom|la route|yol, karayolu (en route: yolda)
+fl-l-ordre-nom|l'ordre|düzen, sıra; emir
+fl-le-lieu-nom|le lieu|yer, mekân (avoir lieu: gerçekleşmek)
+fl-autour-adv|autour|etrafında (autour de: -in çevresinde)
+fl-le-silence-nom|le silence|sessizlik
+fl-compter-ver|compter|saymak; güvenmek (compter sur: -e güvenm
+fl-la-piece-nom|la pièce|oda; parça; madeni para; tiyatro oyunu
+fl-le-plaisir-nom|le plaisir|zevk, keyif (avec plaisir: memnuniyetle)
+fl-prier-ver|prier|dua etmek; rica etmek (je vous en prie: 
+fl-le-bois-nom|le bois|tahta, odun; koru, küçük orman
+fl-la-lettre-nom|la lettre|mektup; harf
+fl-la-lumiere-nom|la lumière|ışık
+fl-le-mec-nom|le mec|(argo) adam, herif; erkek arkadaş
+fl-la-face-nom|la face|yüz, cephe (en face de: karşısında)
+fl-le-cheveu-nom|le cheveu|saç teli (les cheveux: saç)
+fl-emmener-ver|emmener|(birini) götürmek
+fl-le-bruit-nom|le bruit|gürültü, ses
+fl-la-police-nom|la police|polis (teşkilatı)
+fl-crier-ver|crier|bağırmak
+fl-le-chemin-nom|le chemin|yol, patika
+fl-l-endroit-nom|l'endroit|yer, mekân
+fl-tellement-adv|tellement|o kadar, çok
+fl-disparaitre-ver|disparaître|kaybolmak, yok olmak
+fl-le-papa-nom|le papa|baba (çocuk dili)
+fl-dur-adj|dur|sert, katı; zor
+fl-la-verite-nom|la vérité|gerçek, doğruluk
+fl-la-salle-nom|la salle|salon, oda (salle de bains: banyo; salle
+fl-l-arme-nom|l'arme|silah
+fl-frapper-ver|frapper|vurmak; (kapıyı) çalmak
+fl-voler-ver|voler|uçmak; çalmak (hırsızlık)
+fl-le-milieu-nom|le milieu|orta (au milieu de: ortasında); çevre, o
+fl-approcher-ver|approcher|yaklaşmak, yaklaştırmak (s'approcher de:
+fl-etre-desole-ver|être désolé|üzgün olmak (désolé: özür dilerim)
+fl-l-effet-nom|l'effet|etki, sonuç (en effet: gerçekten de)
+fl-le-bord-nom|le bord|kenar, kıyı (au bord de la mer: deniz ke
+fl-meilleur-adj|meilleur|daha iyi; (le meilleur) en iyi
+fl-ressembler-ver|ressembler|benzemek (ressembler à: -e benzemek)
+fl-le-coin-nom|le coin|köşe; civar (dans le coin: buralarda)
+fl-le-retour-nom|le retour|dönüş
+fl-avancer-ver|avancer|ilerlemek; öne almak; (saat) ileri gitme
+fl-le-reve-nom|le rêve|rüya; hayal
+fl-simple-adj|simple|basit, sade
+fl-exister-ver|exister|var olmak
+fl-l-attention-nom|l'attention|dikkat (faire attention: dikkat etmek)
+fl-la-couleur-nom|la couleur|renk
+fl-le-maitre-nom|le maître|usta, efendi; (ilkokul) öğretmen
+fl-clair-adj|clair|açık, aydınlık; net, anlaşılır
+fl-l-ombre-nom|l'ombre|gölge
+fl-embrasser-ver|embrasser|öpmek; kucaklamak
+fl-le-roi-nom|le roi|kral
+fl-bas-adj|bas|alçak, aşağı (en bas: aşağıda)
+fl-l-image-nom|l'image|resim, görüntü, imaj
+fl-la-forme-nom|la forme|şekil, biçim (en forme: formda, zinde)
+fl-apercevoir-ver|apercevoir|(uzaktan) görmek, fark etmek (s'apercevo
+fl-la-dame-nom|la dame|hanım, bayan
+fl-interesser-ver|intéresser|ilgilendirmek (s'intéresser à: -e ilgi d
+fl-la-pierre-nom|la pierre|taş
+fl-la-carte-nom|la carte|harita; kart; menü (carte postale: kartp
+fl-le-debut-nom|le début|başlangıç (au début: başta)
+fl-l-habitude-nom|l'habitude|alışkanlık (d'habitude: genellikle)
+fl-l-odeur-nom|l'odeur|koku
+fl-le-numero-nom|le numéro|numara
+fl-terminer-ver|terminer|bitirmek, sona erdirmek
+fl-exactement-adv|exactement|tam olarak, aynen
+fl-pres-adv|près|yakın, yakında (près de: -e yakın)
+fl-grave-adj|grave|ciddi, ağır (ce n'est pas grave: önemli 
+fl-doux-adj|doux|yumuşak; tatlı; ılık
+fl-installer-ver|installer|yerleştirmek, kurmak (s'installer: yerle
+fl-doucement-adv|doucement|yavaşça, usulca
+fl-la-maniere-nom|la manière|biçim, tarz, yol
+fl-l-honneur-nom|l'honneur|onur, şeref
+fl-le-groupe-nom|le groupe|grup; müzik grubu
+fl-l-interieur-nom|l'intérieur|iç, iç kısım (à l'intérieur: içeride)
+fl-rouler-ver|rouler|yuvarlanmak; (araç) gitmek, sürmek
+fl-la-boite-nom|la boîte|kutu; (konuşma dili) şirket; (boîte de n
+fl-remarquer-ver|remarquer|fark etmek
+fl-la-cour-nom|la cour|avlu, bahçe; saray; mahkeme
+fl-couvrir-ver|couvrir|örtmek, kaplamak
+fl-au-dessus-adv|au-dessus|üstünde, yukarısında (au-dessus de: -in 
+fl-la-prison-nom|la prison|hapishane
+fl-l-exemple-nom|l'exemple|örnek (par exemple: örneğin)
+fl-humain-adj|humain|insani, insan (être humain: insan)
+fl-accompagner-ver|accompagner|eşlik etmek, refakat etmek
+fl-la-situation-nom|la situation|durum, vaziyet
+fl-tranquille-adj|tranquille|sakin, rahat (laisse-moi tranquille: ben
+fl-surement-adv|sûrement|kesinlikle; büyük ihtimalle
+fl-l-epoque-nom|l'époque|dönem, devir (à l'époque: o zamanlar)
+fl-la-gauche-nom|la gauche|sol taraf (à gauche: solda); (politika) 
+fl-l-avis-nom|l'avis|fikir, görüş (à mon avis: bence)
+fl-la-faim-nom|la faim|açlık (avoir faim: acıkmak)
+fl-aussitot-adv|aussitôt|hemen, derhal
+fl-apparaitre-ver|apparaître|görünmek, ortaya çıkmak
+fl-le-cri-nom|le cri|çığlık, bağırış
+fl-le-prince-nom|le prince|prens
+fl-le-gout-nom|le goût|tat; zevk
+fl-le-secret-nom|le secret|sır
+fl-la-visite-nom|la visite|ziyaret
+fl-le-client-la-cliente-nom|le client / la cliente|müşteri
+fl-le-moyen-nom|le moyen|araç, yol, çare (moyen de transport: ula
+fl-normal-adj|normal|normal
+fl-annoncer-ver|annoncer|duyurmak, bildirmek
+fl-lentement-adv|lentement|yavaşça
+fl-fumer-ver|fumer|sigara içmek; tütmek
+fl-le-siecle-nom|le siècle|yüzyıl
+fl-epouser-ver|épouser|(biriyle) evlenmek
+fl-l-erreur-nom|l'erreur|hata, yanlışlık
+fl-durer-ver|durer|sürmek, devam etmek
+fl-le-metre-nom|le mètre|metre
+fl-surprendre-ver|surprendre|şaşırtmak; (birini) yakalamak
+fl-le-conseil-nom|le conseil|tavsiye, öğüt; konsey
+fl-allumer-ver|allumer|yakmak, açmak (ışık, cihaz)
+fl-la-compagnie-nom|la compagnie|şirket; arkadaşlık, eşlik (compagnie aér
+fl-l-objet-nom|l'objet|nesne, eşya
+fl-le-role-nom|le rôle|rol
+fl-sonner-ver|sonner|çalmak (zil, telefon)
+fl-l-art-nom|l'art|sanat
+fl-le-morceau-nom|le morceau|parça, lokma
+fl-super-adj|super|(konuşma dili) süper, harika
+fl-diriger-ver|diriger|yönetmek; yöneltmek
+fl-la-surprise-nom|la surprise|sürpriz, şaşkınlık
+fl-observer-ver|observer|gözlemlemek
+fl-profiter-ver|profiter|yararlanmak, tadını çıkarmak (profiter d
+fl-le-bain-nom|le bain|banyo (yıkanma); (salle de bains) banyo 
+fl-pire-adj|pire|daha kötü; (le pire) en kötü
+fl-la-nature-nom|la nature|doğa; yaradılış
+fl-l-herbe-nom|l'herbe|ot, çimen
+fl-la-direction-nom|la direction|yön; yönetim
+fl-l-accident-nom|l'accident|kaza
+fl-le-vetement-nom|le vêtement|giysi (les vêtements: kıyafetler)
+fl-la-bande-nom|la bande|şerit, bant; çete, grup (bande dessinée:
+fl-former-ver|former|oluşturmak; eğitmek, yetiştirmek
+fl-la-cote-nom|la côte|kıyı, sahil; kaburga; yokuş
+fl-le-detail-nom|le détail|ayrıntı, detay
+fl-repartir-ver|repartir|yeniden yola çıkmak, geri gitmek
+fl-marquer-ver|marquer|işaretlemek; (gol) atmak; iz bırakmak
+fl-le-centre-nom|le centre|merkez (centre-ville: şehir merkezi)
+fl-justement-adv|justement|tam da, işte; haklı olarak
+fl-regler-ver|régler|ayarlamak; çözmek; ödemek
+fl-l-enfance-nom|l'enfance|çocukluk
+fl-general-adj|général|genel (en général: genellikle)
+fl-la-realite-nom|la réalité|gerçeklik (en réalité: aslında)
+fl-l-etoile-nom|l'étoile|yıldız
+fl-la-mademoiselle-nom|la mademoiselle|bayan, küçükhanım (genç, evlenmemiş kadı
+fl-l-uvre-nom|l'œuvre|eser, yapıt
+fl-le-paquet-nom|le paquet|paket
+fl-eteindre-ver|éteindre|söndürmek, kapatmak (ışık, cihaz)
+fl-l-espace-nom|l'espace|alan, yer; uzay
+fl-l-operation-nom|l'opération|işlem; ameliyat; operasyon
+fl-haut-adv|haut|yukarıda, yüksek sesle (en haut: yukarıd
+fl-le-vol-nom|le vol|uçuş; hırsızlık
+fl-considerer-ver|considérer|saymak, kabul etmek; göz önüne almak
+fl-le-spectacle-nom|le spectacle|gösteri, oyun
+fl-le-bar-nom|le bar|bar
+fl-desirer-ver|désirer|arzulamak, istemek
+fl-fatiguer-ver|fatiguer|yormak (être fatigué: yorgun olmak)
+fl-posseder-ver|posséder|sahip olmak
+fl-presser-ver|presser|sıkmak (meyve); acele ettirmek (être pre
+fl-la-passion-nom|la passion|tutku
+fl-la-taille-nom|la taille|boy; beden; bel
+fl-merveilleux-adj|merveilleux|harika, muhteşem
+fl-le-personnage-nom|le personnage|karakter, kişi (roman, film)
+fl-le-nombre-nom|le nombre|sayı, miktar
+fl-la-rencontre-nom|la rencontre|karşılaşma, buluşma
+fl-attacher-ver|attacher|bağlamak (attachez vos ceintures: kemerl
+fl-interroger-ver|interroger|sorgulamak, soru sormak
+fl-evidemment-adv|évidemment|elbette, tabii ki
+fl-l-horreur-nom|l'horreur|dehşet, korku (film d'horreur: korku fil
+fl-special-adj|spécial|özel; tuhaf
+fl-l-aventure-nom|l'aventure|macera
+fl-le-couple-nom|le couple|çift
+fl-excellent-adj|excellent|mükemmel, harika
+fl-dessiner-ver|dessiner|resim çizmek
+fl-la-toilette-nom|la toilette|temizlik, yıkanma; (les toilettes) tuval
+fl-la-caisse-nom|la caisse|kasa; sandık
+fl-l-etude-nom|l'étude|çalışma, inceleme; (les études) öğrenim
+fl-nombreux-adj|nombreux|çok sayıda, kalabalık
+fl-le-sort-nom|le sort|kader, talih; büyü
+fl-le-fruit-nom|le fruit|meyve
+fl-egalement-adv|également|de, dahi, aynı şekilde
+fl-transformer-ver|transformer|dönüştürmek, değiştirmek
+fl-commun-adj|commun|ortak; sıradan (en commun: ortak olarak)
+fl-pendre-ver|pendre|asmak, sarkmak
+fl-admirer-ver|admirer|hayran olmak, takdir etmek
+fl-la-difference-nom|la différence|fark
+fl-le-quart-nom|le quart|çeyrek (et quart: çeyrek geçiyor)
+fl-immediatement-adv|immédiatement|hemen, derhal
+fl-reunir-ver|réunir|bir araya getirmek, toplamak
+fl-le-roman-nom|le roman|roman
+fl-la-zone-nom|la zone|bölge, alan
+fl-l-appareil-nom|l'appareil|cihaz, alet (appareil photo: fotoğraf ma
+fl-le-parfum-nom|le parfum|parfüm; koku; (dondurma) çeşit
+fl-charmant-adj|charmant|sevimli, çekici, hoş
+fl-la-blague-nom|la blague|şaka, fıkra
+fl-organiser-ver|organiser|düzenlemek, organize etmek
+fl-l-usine-nom|l'usine|fabrika
+fl-l-aile-nom|l'aile|kanat
+fl-le-succes-nom|le succès|başarı
+fl-la-piste-nom|la piste|pist; iz (piste cyclable: bisiklet yolu)
+fl-la-reine-nom|la reine|kraliçe
+fl-assister-ver|assister|katılmak, hazır bulunmak (assister à); y
+fl-horrible-adj|horrible|korkunç, berbat
+fl-la-grace-nom|la grâce|zarafet; lütuf (grâce à: sayesinde)
+fl-la-boule-nom|la boule|top, küre (boule de neige: kartopu)
+fl-le-plat-nom|le plat|yemek (tabak hâlinde); tabak, servis tab
+fl-heureusement-adv|heureusement|neyse ki, çok şükür
+fl-indiquer-ver|indiquer|göstermek, belirtmek
+fl-l-humeur-nom|l'humeur|ruh hâli (de bonne humeur: keyfi yerinde
+fl-rapidement-adv|rapidement|hızla, çabucak
+fl-le-club-nom|le club|kulüp
+fl-le-palais-nom|le palais|saray; damak
+fl-fabriquer-ver|fabriquer|üretmek, imal etmek
+fl-le-kilometre-nom|le kilomètre|kilometre
+fl-la-corde-nom|la corde|ip, halat; (müzik) tel
+fl-accueillir-ver|accueillir|karşılamak, ağırlamak
+fl-le-controle-nom|le contrôle|kontrol, denetim; yazılı sınav
+fl-joyeux-adj|joyeux|neşeli (Joyeux anniversaire: İyi ki doğd
+fl-veritable-adj|véritable|gerçek, hakiki
+fl-la-reunion-nom|la réunion|toplantı
+fl-la-terrasse-nom|la terrasse|teras; (kafe) dış masa
+fl-la-mode-nom|la mode|moda (à la mode: modaya uygun); (le mode
+fl-particulier-adj|particulier|özel, kendine özgü (en particulier: özel
+fl-le-paysage-nom|le paysage|manzara
+fl-superbe-adj|superbe|muhteşem, şahane
