@@ -529,6 +529,8 @@ print(Counter(c["type"] for c in cards.values()))
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from grammar import apply as apply_gender
+from add_flelex import add as add_flelex
+add_flelex(cards, order)
 print("sans genre:", apply_gender(cards.values()))
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps({"version": 1, "cards": [cards[i] for i in order]}, ensure_ascii=False, separators=(",", ":")),

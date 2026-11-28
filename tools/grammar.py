@@ -28,6 +28,12 @@ MANUAL = {
  "l'œil / les yeux":M,"l'œuf":M,"l'œuf poché":M,"l'oiseau":M,"l'oncle":M,"l'opinion":F,"l'orage":M,"l'ordinateur":M,"l'ordonnance":F,
  "l'oreille":F,"l'ouest":M,"les parents":MPL,"les Pays-Bas":MPL,"samedi":M,"septembre":M,"des taches de rousseur":FPL,"les toilettes":FPL,
  "l'université":F,"les vacances":FPL,"vendredi":M,
+"l'adulte":MF,"l'office":M,"les soldes":MPL,"l'auteur / l'autrice":MF,"les spaghettis":MPL,"les mathématiques":FPL,"les céréales":FPL,"les beaux-arts":MPL,"l'archéologue":MF,"l'esclave":MF,"le / la maire":MF,
+"l'amateur":MF,
+"l'imbécile":MF,"l'auto":F,"l'aveugle":MF,"l'ancêtre":MF,"l'aîné / l'aînée":MF,
+ "l'interprète":MF, "l'interprete":MF,
+ "l'adepte":MF, "l'automobiliste":MF,
+ "l'ombre":F,"l'œuvre":F,"l'espace":M,
  "le sentiment / l'émotion":MF,"le courage / la patience":MF,"la mémoire / le souvenir":MF,"la qualité / le défaut":MF,"la paix / la guerre":F,
  "le métier / la profession":MF,"le but / l'objectif":M,"le bus / l'autobus":M,"le devoir / les devoirs":M,"le français / l'anglais / le turc":M,
 }
@@ -39,13 +45,15 @@ def gender(fr):
         p = part.strip()
         if re.match(r"(le|un)\b", p): gs.add("m")
         elif re.match(r"(la|une)\b", p): gs.add("f")
-    if not gs: return None
+    if not gs:
+        return MF if re.match(r"(l'|l’)[^/]+/\s*(l'|l’)", s) else None
+    if " / " in s and re.match(r"(l'|l’)", s): return MF
     if gs == {"m"} and re.search(r"\((e|ne|euse|rice|ère|le)\)", s): return MF
     return MF if len(gs) == 2 else gs.pop()
 def apply(cards):
     miss = []
     for c in cards:
-        if c.get("type") != "nom": continue
+        if c.get("type") != "nom" or c.get("g"): continue
         g = gender(c["fr"])
         if g: c["g"] = g
         else: miss.append(c["fr"])

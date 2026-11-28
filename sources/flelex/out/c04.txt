@@ -1,0 +1,300 @@
+laitier|=|sütlü, süt ürünü (produits laitiers: süt ürünleri)|lait|Les produits laitiers.|Süt ürünleri.
+rabat|-|||
+linguistique|=|dilbilimsel, dille ilgili|langue|Un séjour linguistique.|Dil eğitimi amaçlı bir konaklama.
+créole|le créole|Kreol dili||On parle créole en Martinique.|Martinik'te Kreolce konuşulur.
+pétanque|la pétanque|petank (bilye oyunu)||Les retraités jouent à la pétanque.|Emekliler petank oynuyor.
+créole|=|Kreol'e ait||La cuisine créole.|Kreol mutfağı.
+muser|-|||
+margot|-|||
+bowling|le bowling|bovling||On va au bowling samedi.|Cumartesi bovlinge gidiyoruz.
+pat|-|||
+hypermarché|l'hypermarché|büyük süpermarket, hipermarket|marché|On fait les courses à l'hypermarché.|Alışverişi hipermarkette yapıyoruz.
+québécois|=|Quebec'li, Quebec'e ait|Québec|L'accent québécois.|Quebec aksanı.
+ajoute|-|||
+francophonie|la francophonie|Fransızca konuşan ülkeler topluluğu, frankofoni|francophone|La journée de la francophonie.|Frankofoni günü.
+bof|=|(konuşma dili) eh işte, pek değil||Le film ? Bof…|Film mi? Eh işte…
+ceci|=|bu (yakındaki şey)|cela|Prends ceci.|Bunu al.
+chut|=|şşş!, sus!||Chut ! Le bébé dort.|Şşş! Bebek uyuyor.
+dès|=|-den itibaren (dès que: … -ir -ez, -dığı anda)||Dès demain.|Yarından itibaren.
+hein|=|(konuşma dili) değil mi?, ha?||C'est bien, hein ?|Güzel, değil mi?
+hum|=|hımm||Hum, je ne suis pas sûr.|Hımm, emin değilim.
+hé|=|hey!||Hé, attends-moi !|Hey, beni bekle!
+lequel|=|hangisi; ki o (laquelle, lesquels)||Lequel préfères-tu ?|Hangisini tercih edersin?
+lui-même|=|kendisi (elle-même, moi-même…)||Il l'a fait lui-même.|Kendisi yaptı.
+ouf|=|oh be!, oh!||Ouf, c'est fini !|Oh be, bitti!
+parmi|=|arasında||Parmi mes amis, il y a un médecin.|Arkadaşlarım arasında bir doktor var.
+tchao|=|(konuşma dili) hoşça kal, çav||Tchao, à demain !|Çav, yarın görüşürüz!
+tel|=|öyle, böyle, bu tür (tel que: … gibi)||Je n'ai jamais vu une telle chose.|Böyle bir şey hiç görmedim.
+paraître|=|görünmek; yayımlanmak (il paraît que: söylenenlere göre)||Il paraît qu'il va pleuvoir.|Söylenene göre yağmur yağacakmış.
+importer|=|önemli olmak (n'importe quoi: herhangi bir şey, saçmalık); ithal etmek|importance|Peu importe.|Fark etmez.
+sorte|la sorte|tür, çeşit (de sorte que: öyle ki)||Quelle sorte de film ?|Ne tür bir film?
+valoir|=|değerinde olmak (il vaut mieux: … daha iyi olur)|valeur|Il vaut mieux partir tôt.|Erken çıkmak daha iyi olur.
+chef|le / la chef|şef, başkan, patron||Le chef cuisinier.|Baş aşçı.
+esprit|l'esprit|zihin, akıl; ruh; espri||Il a l'esprit ouvert.|Açık fikirli.
+bouger|=|kıpırdamak, hareket etmek||Ne bouge pas !|Kıpırdama!
+état|l'état|durum, hâl; (l'État) devlet||La voiture est en bon état.|Arabanın durumu iyi.
+gars|le gars|(konuşma dili) adam, delikanlı||Salut les gars !|Selam çocuklar!
+remettre|=|geri koymak; teslim etmek; ertelemek|mettre|Remets ton manteau.|Paltonu tekrar giy.
+docteur|le docteur|doktor||Il faut appeler le docteur.|Doktoru çağırmak lazım.
+travers|le travers|(à travers: içinden, arasından; de travers: yamuk, ters)||Il regarde à travers la fenêtre.|Pencereden bakıyor.
+geste|le geste|el hareketi, jest||Un geste de la main.|Bir el hareketi.
+âme|l'âme|ruh, can||Il n'y a pas âme qui vive.|Ortalıkta kimsecikler yok.
+amener|=|getirmek (birini), yol açmak|mener|Amène ton frère à la fête.|Kardeşini partiye getir.
+rapport|le rapport|rapor; ilişki, bağlantı (par rapport à: -e göre)|rapporter|Ça n'a aucun rapport !|Bunun hiçbir ilgisi yok!
+faute|la faute|hata; kusur, suç (c'est ma faute: benim suçum)||Ce n'est pas ma faute.|Benim suçum değil.
+lèvre|la lèvre|dudak||Elle a les lèvres rouges.|Dudakları kırmızı.
+serrer|=|sıkmak, sıkıca tutmak (serrer la main: el sıkışmak)||Il me serre la main.|Elimi sıkıyor.
+espèce|l'espèce|tür (biyoloji); çeşit (en espèces: nakit)||Une espèce en danger.|Nesli tükenmekte olan bir tür.
+ligne|la ligne|çizgi; satır; hat||La ligne 2 du métro.|Metronun 2 numaralı hattı.
+debout|=|ayakta||Je suis debout depuis six heures.|Saat altıdan beri ayaktayım.
+armée|l'armée|ordu|arme|Il est dans l'armée.|Orduda.
+cesser|=|kesmek, son vermek, durmak (sans cesse: durmadan)||Il a cessé de pleuvoir.|Yağmur dindi.
+oser|=|cesaret etmek, -meye cüret etmek||Je n'ose pas lui parler.|Onunla konuşmaya cesaret edemiyorum.
+capitaine|le capitaine|kaptan; yüzbaşı||Le capitaine de l'équipe.|Takımın kaptanı.
+tendre|=|germek; uzatmak (tendre la main: elini uzatmak)||Il me tend la main.|Bana elini uzatıyor.
+boulot|le boulot|(konuşma dili) iş||Je vais au boulot.|İşe gidiyorum.
+assurer|=|sağlamak, temin etmek; garanti etmek (s'assurer: emin olmak)|assurance|Je t'assure que c'est vrai.|Sana temin ederim ki doğru.
+souffrir|=|acı çekmek|souffrance|Il souffre beaucoup.|Çok acı çekiyor.
+rejoindre|=|katılmak, buluşmak, yetişmek|joindre|Je te rejoins au café.|Kafede seninle buluşuyorum.
+jurer|=|yemin etmek; küfretmek||Je te jure que c'est vrai !|Yemin ederim doğru!
+échapper|=|kaçmak, kurtulmak (s'échapper: kaçmak)||Le chien s'est échappé.|Köpek kaçtı.
+mouvement|le mouvement|hareket|mouvoir|Un mouvement rapide.|Hızlı bir hareket.
+propos|le propos|söz, laf (à propos: bu arada; à propos de: hakkında)||À propos, tu viens ce soir ?|Bu arada, bu akşam geliyor musun?
+maintenir|=|sürdürmek, korumak; tutmak|tenir|Il faut maintenir le contact.|İletişimi sürdürmek lazım.
+peuple|le peuple|halk, millet|populaire|Le peuple français.|Fransız halkı.
+charger|=|yüklemek; şarj etmek; görevlendirmek|charge|Je charge mon téléphone.|Telefonumu şarj ediyorum.
+seigneur|le seigneur|bey, efendi; (le Seigneur) Rab||Le seigneur du château.|Şatonun beyi.
+calmer|=|sakinleştirmek (se calmer: sakinleşmek)|calme|Calme-toi !|Sakin ol!
+camp|le camp|kamp; taraf||Un camp de vacances.|Bir tatil kampı.
+tenter|=|denemek; cezbetmek|tentative|Je vais tenter ma chance.|Şansımı deneyeceğim.
+ennemi|l'ennemi / l'ennemie|düşman||C'est mon pire ennemi.|En büyük düşmanım.
+prévenir|=|haber vermek, uyarmak; önlemek|prévention|Préviens-moi si tu es en retard.|Geç kalırsan bana haber ver.
+haut|le haut|üst, tepe (de haut en bas: yukarıdan aşağıya)|haut|Le haut de la montagne.|Dağın tepesi.
+front|le front|alın; cephe||Il a de la fièvre, touche son front.|Ateşi var, alnına dokun.
+risquer|=|riske atmak; -me tehlikesi olmak|risque|Tu risques de rater le train.|Treni kaçırabilirsin.
+trou|le trou|delik, çukur||Il y a un trou dans ma chaussette.|Çorabımda delik var.
+poche|la poche|cep||Mets les clés dans ta poche.|Anahtarları cebine koy.
+arranger|=|düzenlemek; halletmek; işine gelmek|rang|Ça m'arrange.|Bu işime gelir.
+bas|le bas|alt, dip; (les bas) kadın çorabı|bas|Le bas de la page.|Sayfanın altı.
+courant|le courant|akıntı; (elektrik) akım (être au courant: haberdar olmak)|courir|Tu es au courant ?|Haberin var mı?
+traîner|=|sürüklemek; oyalanmak, sürünmek||Ne traîne pas, on est en retard !|Oyalanma, geç kaldık!
+contraire|le contraire|zıt, karşıt (au contraire: aksine)||C'est le contraire !|Tam tersi!
+honte|la honte|utanç (avoir honte: utanmak)|honteux|J'ai honte de moi.|Kendimden utanıyorum.
+complètement|=|tamamen|complet|J'ai complètement oublié.|Tamamen unuttum.
+deviner|=|tahmin etmek||Devine qui est là !|Bil bakalım kim burada!
+présence|la présence|varlık, mevcudiyet, katılım|présent|Merci de votre présence.|Katılımınız için teşekkürler.
+cigarette|la cigarette|sigara||Il fume une cigarette.|Bir sigara içiyor.
+effort|l'effort|çaba||Fais un effort !|Biraz çaba göster!
+parvenir|=|ulaşmak, varmak; başarmak (parvenir à)|venir|Il est parvenu à finir.|Bitirmeyi başardı.
+baisser|=|indirmek, alçaltmak; düşmek|bas|Baisse le son, s'il te plaît.|Sesi kıs lütfen.
+intérêt|l'intérêt|ilgi; çıkar; faiz|intéresser|Ça n'a aucun intérêt.|Bunun hiçbir anlamı yok.
+éloigner|=|uzaklaştırmak (s'éloigner: uzaklaşmak)|loin|Ne t'éloigne pas !|Uzaklaşma!
+traiter|=|davranmak; işlemek; tedavi etmek|traitement|Il traite bien ses employés.|Çalışanlarına iyi davranıyor.
+appel|l'appel|çağrı; arama (telefon); yoklama|appeler|J'ai reçu un appel.|Bir arama aldım.
+preuve|la preuve|kanıt|prouver|Tu as des preuves ?|Kanıtın var mı?
+pencher|=|eğmek, eğilmek (se pencher: eğilmek)|penchant|Ne te penche pas par la fenêtre.|Pencereden sarkma.
+saisir|=|yakalamak, kavramak; (bilgisayar) girmek||Saisissez votre mot de passe.|Şifrenizi girin.
+hasard|le hasard|tesadüf (par hasard: tesadüfen)||Je l'ai rencontré par hasard.|Onunla tesadüfen karşılaştım.
+dessus|=|üstünde, üstüne (au-dessus: yukarısında)||Mets le livre dessus.|Kitabı üstüne koy.
+couler|=|akmak; batmak||La rivière coule vers la mer.|Nehir denize akıyor.
+supporter|=|katlanmak, dayanmak; (takım) desteklemek|insupportable|Je ne supporte pas le bruit.|Gürültüye dayanamıyorum.
+mêler|=|karıştırmak (se mêler de: -e karışmak)|mélanger|Ne te mêle pas de ça !|Buna karışma!
+douter|=|şüphe etmek (se douter: sezmek)|doute|Je doute qu'il vienne.|Geleceğinden şüpheliyim.
+mesure|la mesure|ölçü; önlem (sur mesure: ısmarlama)|mesurer|Prendre des mesures.|Önlem almak.
+fil|le fil|iplik, tel (coup de fil: telefon)||Passe-moi un coup de fil.|Bana bir telefon aç.
+relever|=|kaldırmak, yeniden kaldırmak; fark etmek|lever|Relève la tête.|Başını kaldır.
+désir|le désir|arzu, istek|désirer|Un désir de liberté.|Özgürlük arzusu.
+dégager|=|açmak, temizlemek; yaymak; (argo) defolmak||Dégage le passage !|Yolu aç!
+sombre|=|karanlık, koyu; kasvetli||Une pièce sombre.|Karanlık bir oda.
+agent|l'agent|memur, ajan, temsilci (agent de police: polis memuru)||Un agent de police.|Bir polis memuru.
+action|l'action|eylem, hareket; hisse senedi (film d'action: aksiyon filmi)|agir|Passons à l'action.|Harekete geçelim.
+chaleur|la chaleur|sıcaklık|chaud|Quelle chaleur aujourd'hui !|Bugün ne sıcak!
+joue|la joue|yanak||Elle a les joues rouges.|Yanakları kırmızı.
+absolument|=|kesinlikle, mutlaka|absolu|Tu dois absolument voir ce film.|Bu filmi mutlaka izlemelisin.
+fuir|=|kaçmak; sızdırmak|fuite|Le robinet fuit.|Musluk damlatıyor.
+juger|=|yargılamak; değerlendirmek|jugement|Ne juge pas les autres.|Başkalarını yargılama.
+machine|la machine|makine (machine à laver: çamaşır makinesi)||La machine à café est en panne.|Kahve makinesi bozuk.
+victime|la victime|kurban, mağdur||Il y a eu trois victimes.|Üç kişi hayatını kaybetti.
+mériter|=|hak etmek|mérite|Tu mérites des vacances.|Tatili hak ediyorsun.
+avance|l'avance|ilerleme; avans (en avance: erken)|avancer|Je suis en avance.|Erken geldim.
+accrocher|=|asmak, takmak|crochet|Accroche ton manteau.|Paltonu as.
+dollar|le dollar|dolar||Ça coûte dix dollars.|On dolar.
+colonel|le colonel|albay||Le colonel commande le régiment.|Albay alayı komuta ediyor.
+crime|le crime|suç, cinayet|criminel|Un crime a été commis.|Bir cinayet işlendi.
+tas|le tas|yığın (des tas de: bir sürü)||Il y a des tas de livres.|Bir sürü kitap var.
+arrière|l'arrière|arka (en arrière: geriye)||Assieds-toi à l'arrière.|Arkaya otur.
+blesser|=|yaralamak; incitmek|blessure|Il s'est blessé au genou.|Dizinden yaralandı.
+secret|=|gizli|secret|Un code secret.|Gizli bir şifre.
+écraser|=|ezmek|écrasant|Écrase les pommes de terre.|Patatesleri ez.
+demeurer|=|kalmak; oturmak (resmî)|demeure|Il demeure à Paris.|Paris'te ikamet ediyor.
+éclater|=|patlamak; (savaş) çıkmak (éclater de rire: kahkahayı basmak)||Elle a éclaté de rire.|Kahkahayı bastı.
+trace|la trace|iz|tracer|Des traces de pas dans la neige.|Karda ayak izleri.
+soin|le soin|özen; (les soins) bakım, tedavi (prendre soin de: bakmak)|soigner|Prends soin de toi.|Kendine iyi bak.
+foule|la foule|kalabalık||Il y a une foule devant le stade.|Stadın önünde kalabalık var.
+forcer|=|zorlamak|force|Ne force pas !|Zorlama!
+militaire|=|askerî|militaire|Le service militaire.|Askerlik hizmeti.
+soulever|=|kaldırmak; (soru) ortaya atmak|lever|Il soulève une lourde valise.|Ağır bir bavul kaldırıyor.
+troupe|la troupe|birlik, asker; (tiyatro) topluluk||Une troupe de théâtre.|Bir tiyatro topluluğu.
+entourer|=|çevrelemek, kuşatmak|autour|Entourez la bonne réponse.|Doğru cevabı daire içine alın.
+secouer|=|sallamak, silkelemek||Secoue la bouteille.|Şişeyi çalkala.
+ferme|la ferme|çiftlik|fermier|Ils habitent dans une ferme.|Bir çiftlikte yaşıyorlar.
+pitié|la pitié|acıma, merhamet||Aie pitié de moi !|Bana acı!
+officier|l'officier|subay||Un officier de marine.|Bir deniz subayı.
+mission|la mission|görev, misyon||Mission accomplie !|Görev tamamlandı!
+causer|=|sebep olmak; (konuşma dili) sohbet etmek|cause|La tempête a causé des dégâts.|Fırtına hasara yol açtı.
+importance|l'importance|önem|important|Ça n'a pas d'importance.|Önemi yok.
+poitrine|la poitrine|göğüs||J'ai mal à la poitrine.|Göğsüm ağrıyor.
+murmurer|=|mırıldanmak, fısıldamak|murmure|Il murmure quelque chose.|Bir şey mırıldanıyor.
+attirer|=|çekmek, cezbetmek|attirant|Cette ville attire les touristes.|Bu şehir turistleri çekiyor.
+songer|=|düşünmek, hayal etmek (songer à)|songe|Je songe à partir.|Gitmeyi düşünüyorum.
+taper|=|vurmak; (klavyede) yazmak||Tape ton mot de passe.|Şifreni yaz.
+sein|le sein|göğüs, meme (au sein de: içinde, bünyesinde)||Au sein de l'entreprise.|Şirket bünyesinde.
+gêner|=|rahatsız etmek; engellemek|gêne|Est-ce que je vous gêne ?|Sizi rahatsız ediyor muyum?
+adresser|=|yöneltmek; göndermek (s'adresser à: -e başvurmak)|adresse|Adressez-vous à l'accueil.|Danışmaya başvurun.
+trembler|=|titremek|tremblement|Il tremble de froid.|Soğuktan titriyor.
+dossier|le dossier|dosya; (sandalye) arkalık||Mon dossier d'inscription.|Kayıt dosyam.
+davantage|=|daha fazla||Je voudrais en savoir davantage.|Daha fazlasını öğrenmek isterim.
+conscience|la conscience|bilinç; vicdan (prendre conscience: farkına varmak)|conscient|J'ai la conscience tranquille.|Vicdanım rahat.
+voie|la voie|yol; hat, şerit (en voie de: … yolunda)||Le train part de la voie 3.|Tren 3. perondan kalkıyor.
+toile|la toile|bez, kumaş; tuval; (la Toile) internet||Une toile de Monet.|Bir Monet tablosu.
+immobile|=|hareketsiz|bouger|Reste immobile !|Kıpırdama!
+système|le système|sistem||Le système scolaire.|Eğitim sistemi.
+poids|le poids|ağırlık, kilo|peser|Quel est ton poids ?|Kaç kilosun?
+tort|le tort|haksızlık (avoir tort: haksız olmak)||Tu as tort.|Haksızsın.
+chasser|=|avlamak; kovmak|chasse|Il chasse le lapin.|Tavşan avlıyor.
+ministre|le / la ministre|bakan|ministère|Le Premier ministre.|Başbakan.
+existence|l'existence|varlık, varoluş; hayat|exister|Une existence tranquille.|Sakin bir hayat.
+hurler|=|bağırmak, uluyarak bağırmak|hurlement|Il hurle de douleur.|Acıyla bağırıyor.
+fauteuil|le fauteuil|koltuk||Assieds-toi dans le fauteuil.|Koltuğa otur.
+reculer|=|geri çekilmek, gerilemek||Recule un peu.|Biraz geri çekil.
+membre|le membre|üye; uzuv||Il est membre du club.|Kulübün üyesi.
+témoin|le témoin|tanık||Il est témoin de l'accident.|Kazanın tanığı.
+figure|la figure|yüz; şekil, figür||Il a reçu le ballon en pleine figure.|Top tam yüzüne geldi.
+destin|le destin|kader|destinée|C'est le destin.|Kader bu.
+accorder|=|vermek, tanımak; uyumlu kılmak (s'accorder: anlaşmak)|accord|Accordez-moi une minute.|Bana bir dakika verin.
+intention|l'intention|niyet (avoir l'intention de: niyetinde olmak)||J'ai l'intention de partir.|Gitmek niyetindeyim.
+patte|la patte|(hayvan) ayak, pati||Le chien donne la patte.|Köpek pati veriyor.
+rapporter|=|geri getirmek; kazandırmak; anlatmak|rapport|Ça rapporte beaucoup d'argent.|Çok para kazandırıyor.
+dresser|=|dikmek, kurmak; (hayvan) eğitmek; (liste) çıkarmak||Dresser une liste.|Liste çıkarmak.
+gorge|la gorge|boğaz||J'ai mal à la gorge.|Boğazım ağrıyor.
+nourrir|=|beslemek, yemek vermek|nourriture|Il nourrit son chat.|Kedisini besliyor.
+briser|=|kırmak, parçalamak||Il a brisé le silence.|Sessizliği bozdu.
+parfaitement|=|mükemmel şekilde, tamamen|parfait|Il parle parfaitement français.|Mükemmel Fransızca konuşuyor.
+brusquement|=|aniden, birdenbire|brusque|La voiture s'est arrêtée brusquement.|Araba aniden durdu.
+unique|=|tek, eşsiz|uniquement|Fils unique.|Tek çocuk (oğul).
+poil|le poil|kıl, tüy||Le chat perd ses poils.|Kedi tüy döküyor.
+signifier|=|anlamına gelmek|signification|Que signifie ce mot ?|Bu kelime ne anlama geliyor?
+piquer|=|batırmak, sokmak; (konuşma dili) aşırmak||Une abeille m'a piqué.|Beni bir arı soktu.
+somme|la somme|toplam, miktar (para); (le somme) şekerleme, kısa uyku||Une grosse somme d'argent.|Büyük bir miktar para.
+acte|l'acte|eylem, hareket; (tiyatro) perde||Le premier acte.|Birinci perde.
+mine|la mine|yüz ifadesi, görünüş (avoir bonne mine: iyi görünmek); maden||Tu as bonne mine.|İyi görünüyorsun.
+événement|l'événement|olay||Un événement important.|Önemli bir olay.
+folie|la folie|delilik, çılgınlık|fou|C'est de la folie !|Bu çılgınlık!
+convenir|=|uygun olmak; kararlaştırmak|venir|Ça te convient ?|Sana uyar mı?
+idiot|l'idiot / l'idiote|aptal, ahmak||Ne fais pas l'idiot !|Aptallık etme!
+époux|l'époux / l'épouse|eş, koca / karı|épouser|Les époux sont heureux.|Eşler mutlu.
+ange|l'ange|melek||Tu es un ange !|Sen bir meleksin!
+prononcer|=|telaffuz etmek; söylemek|prononciation|Comment on prononce ce mot ?|Bu kelime nasıl okunuyor?
+confier|=|emanet etmek; sır vermek (se confier: içini dökmek)|confiance|Je te confie mes clés.|Anahtarlarımı sana emanet ediyorum.
+secours|le secours|yardım, kurtarma (au secours: imdat; premiers secours: ilk yardım)||Au secours !|İmdat!
+débarrasser|=|temizlemek, toplamak (se débarrasser de: -den kurtulmak)||Débarrasse la table.|Masayı topla.
+là-haut|=|orada yukarıda||Regarde là-haut !|Yukarıya bak!
+autorité|l'autorité|otorite, yetki|autoriser|Les autorités locales.|Yerel yetkililer.
+bataille|la bataille|savaş, muharebe|battre|Une bataille célèbre.|Ünlü bir muharebe.
+admettre|=|kabul etmek|admission|J'admets que j'ai eu tort.|Haksız olduğumu kabul ediyorum.
+nommer|=|adlandırmak; atamak|nom|Il a été nommé directeur.|Müdür olarak atandı.
+récupérer|=|geri almak; toparlanmak||Je récupère mon vélo.|Bisikletimi geri alıyorum.
+chasse|la chasse|av, avcılık (chasse d'eau: sifon)|chasser|La chasse est interdite ici.|Burada avlanmak yasak.
+idiot|=|aptal, aptalca||Quelle question idiote !|Ne aptalca bir soru!
+baiser|le baiser|öpücük||Un baiser sur la joue.|Yanağa bir öpücük.
+pénétrer|=|girmek, nüfuz etmek||Le voleur a pénétré dans la maison.|Hırsız eve girdi.
+renoncer|=|vazgeçmek (renoncer à)||Il a renoncé à son projet.|Projesinden vazgeçti.
+lors|lors de|sırasında||Lors de mon voyage, j'ai vu Rome.|Yolculuğum sırasında Roma'yı gördüm.
+croiser|=|karşılaşmak; kesişmek (croiser les bras: kollarını kavuşturmak)|croix|Je l'ai croisé dans la rue.|Onunla sokakta karşılaştım.
+sexe|le sexe|cinsiyet; cinsellik||Le sexe de l'enfant.|Çocuğun cinsiyeti.
+fusil|le fusil|tüfek||Un fusil de chasse.|Bir av tüfeği.
+éclairer|=|aydınlatmak|éclairage|Cette lampe éclaire bien.|Bu lamba iyi aydınlatıyor.
+agiter|=|sallamak, çalkalamak (s'agiter: kıpırdanmak)|agitation|Agiter avant emploi.|Kullanmadan önce çalkalayın.
+refermer|=|tekrar kapatmak|fermer|Referme la porte.|Kapıyı tekrar kapat.
+branche|la branche|dal; alan, kol||Un oiseau sur une branche.|Dalda bir kuş.
+défense|la défense|savunma (défense de fumer: sigara içmek yasak)|défendre|Défense d'entrer.|Girmek yasaktır.
+rater|=|kaçırmak; başaramamak||J'ai raté le bus.|Otobüsü kaçırdım.
+autrement|=|başka türlü; yoksa|autre|On peut faire autrement.|Başka türlü de yapabiliriz.
+enfuir|s'enfuir|kaçmak|fuir|Le voleur s'est enfui.|Hırsız kaçtı.
+compagnon|le compagnon / la compagne|arkadaş, yoldaş; hayat arkadaşı|compagnie|Mon compagnon de voyage.|Yol arkadaşım.
+menacer|=|tehdit etmek|menace|Il m'a menacé.|Beni tehdit etti.
+sacré|=|kutsal; (konuşma dili) müthiş, amma|sacrifice|Un lieu sacré.|Kutsal bir yer.
+imposer|=|dayatmak, zorunlu kılmak|impôt|Il impose ses idées.|Fikirlerini dayatıyor.
+épais|=|kalın, yoğun|épaisseur|Un livre épais.|Kalın bir kitap.
+croix|la croix|haç; çarpı işareti|croiser|La Croix-Rouge.|Kızılhaç.
+pâle|=|solgun, soluk||Tu es tout pâle !|Bembeyaz olmuşsun!
+caresser|=|okşamak|caresse|Il caresse le chat.|Kediyi okşuyor.
+effacer|=|silmek|gomme|Efface le tableau.|Tahtayı sil.
+absence|l'absence|yokluk, bulunmama, devamsızlık|absent|Pendant mon absence.|Yokluğumda.
+miracle|le miracle|mucize|miraculeux|C'est un miracle !|Bu bir mucize!
+flamme|la flamme|alev||La flamme de la bougie.|Mumun alevi.
+victoire|la victoire|zafer|vaincre|Une belle victoire.|Güzel bir zafer.
+vitesse|la vitesse|hız (à toute vitesse: son hızla)|vite|Attention à la vitesse !|Hıza dikkat!
+violence|la violence|şiddet|violent|Non à la violence !|Şiddete hayır!
+hauteur|la hauteur|yükseklik|haut|La hauteur de la tour.|Kulenin yüksekliği.
+là-dedans|=|bunun içinde, orada içeride||Qu'est-ce qu'il y a là-dedans ?|İçinde ne var?
+parier|=|bahse girmek|pari|Je parie qu'il va gagner.|Bahse girerim kazanacak.
+pointe|la pointe|uç, sivri uç (heures de pointe: yoğun saatler)|point|Aux heures de pointe.|Yoğun saatlerde.
+prêtre|le prêtre|papaz, rahip||Le prêtre célèbre la messe.|Papaz ayini yönetiyor.
+attaque|l'attaque|saldırı; (hastalık) kriz|attaquer|Une crise cardiaque, une attaque.|Bir kalp krizi.
+masse|la masse|kütle, yığın; kitle (en masse: toplu hâlde)||Les gens arrivent en masse.|İnsanlar akın akın geliyor.
+mensonge|le mensonge|yalan|mentir|C'est un mensonge !|Bu bir yalan!
+couverture|la couverture|battaniye; kapak; kapsam|couvrir|J'ai froid, donne-moi une couverture.|Üşüyorum, bana bir battaniye ver.
+expression|l'expression|ifade, deyim|exprimer|C'est une expression française.|Bu bir Fransız deyimi.
+source|la source|kaynak, pınar||Quelle est ta source ?|Kaynağın ne?
+vague|la vague|dalga; (le vague) belirsizlik||Les vagues sont hautes.|Dalgalar yüksek.
+peser|=|tartmak; ağırlığında olmak|poids|Je pèse soixante kilos.|Altmış kiloyum.
+distance|la distance|mesafe, uzaklık|distant|Quelle est la distance ?|Mesafe ne kadar?
+poing|le poing|yumruk||Il serre les poings.|Yumruklarını sıkıyor.
+drap|le drap|çarşaf||Change les draps.|Çarşafları değiştir.
+mordre|=|ısırmak|morsure|Le chien m'a mordu.|Köpek beni ısırdı.
+révéler|=|açığa çıkarmak, ifşa etmek|révélation|Il a révélé un secret.|Bir sırrı açığa çıkardı.
+naturellement|=|doğal olarak; elbette|naturel|Naturellement, il a accepté.|Elbette kabul etti.
+accuser|=|suçlamak|accusation|On l'accuse de vol.|Hırsızlıkla suçlanıyor.
+vitre|la vitre|cam (pencere camı)||Baisse la vitre.|Camı indir.
+cerveau|le cerveau|beyin||Le cerveau humain.|İnsan beyni.
+goutte|la goutte|damla||Une goutte de pluie.|Bir yağmur damlası.
+enterrer|=|gömmek|terre|Le chien enterre un os.|Köpek bir kemik gömüyor.
+interrompre|=|kesmek, yarıda bırakmak; sözünü kesmek|interruption|Ne m'interromps pas !|Sözümü kesme!
+dommage|le dommage|zarar (c'est dommage: yazık)||C'est dommage !|Yazık!
+haïr|=|nefret etmek|haine|Je hais le mensonge.|Yalandan nefret ederim.
+résister|=|direnmek, dayanmak|résistance|Je ne peux pas résister au chocolat.|Çikolataya dayanamam.
+obéir|=|itaat etmek, söz dinlemek (obéir à)|obéissance|Le chien obéit à son maître.|Köpek sahibinin sözünü dinliyor.
+attitude|l'attitude|tavır, tutum||Je n'aime pas son attitude.|Tavrını sevmiyorum.
+soigner|=|tedavi etmek; bakmak, özen göstermek|soin|Le médecin soigne les malades.|Doktor hastaları tedavi ediyor.
+os|l'os|kemik||Le chien ronge un os.|Köpek bir kemik kemiriyor.
+contenter|=|memnun etmek (se contenter de: -le yetinmek)|content|Je me contente de peu.|Azla yetinirim.
+monstre|le monstre|canavar|monstrueux|Un monstre sous le lit.|Yatağın altında bir canavar.
+creuser|=|kazmak|creux|Il creuse un trou.|Bir çukur kazıyor.
+contenir|=|içermek, kapsamak|contenu|Cette boîte contient des bonbons.|Bu kutuda şekerler var.
+condamner|=|mahkûm etmek; kınamak|condamnation|Il a été condamné à deux ans de prison.|İki yıl hapse mahkûm edildi.
+supplier|=|yalvarmak||Je t'en supplie, aide-moi !|Yalvarırım, bana yardım et!
+étouffer|=|boğmak, boğulmak (havasızlıktan)||On étouffe ici !|Burada boğuluyoruz!
+faillir|=|az kalsın … -mek (j'ai failli tomber: az kalsın düşüyordum)||J'ai failli rater le train.|Az kalsın treni kaçırıyordum.
+fumée|la fumée|duman|fumer|Il y a de la fumée.|Duman var.
+examiner|=|incelemek, muayene etmek|examen|Le médecin examine le patient.|Doktor hastayı muayene ediyor.
+distinguer|=|ayırt etmek; seçmek (görmek)|distinction|Je ne distingue rien.|Hiçbir şey seçemiyorum.
+douceur|la douceur|yumuşaklık, tatlılık|doux|Il parle avec douceur.|Yumuşak bir sesle konuşuyor.
+silencieux|=|sessiz|silence|Une rue silencieuse.|Sessiz bir sokak.
+haine|la haine|nefret|haïr|La haine est un sentiment terrible.|Nefret korkunç bir duygu.
+déplacer|=|yerini değiştirmek (se déplacer: yer değiştirmek, gitmek)|place|Aide-moi à déplacer la table.|Masayı taşımama yardım et.
+aise|l'aise|rahatlık (à l'aise: rahat)||Mets-toi à l'aise.|Rahatına bak.
+détacher|=|çözmek, ayırmak|attacher|Détache ta ceinture.|Kemerini çöz.
+fortune|la fortune|servet; talih||Il a fait fortune.|Servet yaptı.
+trésor|le trésor|hazine||Un trésor caché.|Gizli bir hazine.
+certes|=|elbette, gerçi||Certes, c'est cher, mais c'est beau.|Gerçi pahalı ama güzel.
+établir|=|kurmak, oluşturmak; tespit etmek|établissement|Établir des règles.|Kurallar koymak.
+fantôme|le fantôme|hayalet||Tu crois aux fantômes ?|Hayaletlere inanır mısın?
+planète|la planète|gezegen||Protégeons la planète.|Gezegeni koruyalım.
+franchir|=|aşmak, geçmek||Franchir la frontière.|Sınırı geçmek.
+lier|=|bağlamak|lien|Ils sont liés par l'amitié.|Arkadaşlıkla bağlılar.
+provoquer|=|neden olmak; kışkırtmak|provocation|L'accident a provoqué des embouteillages.|Kaza trafik sıkışıklığına yol açtı.
+empire|l'empire|imparatorluk|empereur|L'Empire ottoman.|Osmanlı İmparatorluğu.
+tendre|=|yumuşak; şefkatli|tendresse|Une viande tendre.|Yumuşak bir et.
+rayon|le rayon|ışın; (mağaza) reyon; yarıçap||Le rayon des fruits.|Meyve reyonu.
+abri|l'abri|sığınak (à l'abri: korunaklı)|abriter|Mettez-vous à l'abri.|Korunaklı bir yere geçin.

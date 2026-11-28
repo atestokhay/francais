@@ -1,0 +1,300 @@
+auteur|l'auteur / l'autrice|yazar; fail||Qui est l'auteur de ce livre ?|Bu kitabın yazarı kim?
+précieux|=|değerli, kıymetli|prix|Une pierre précieuse.|Değerli bir taş.
+innocent|=|masum, suçsuz|innocence|Il est innocent.|O masum.
+confirmer|=|onaylamak, doğrulamak|confirmation|Je confirme ma réservation.|Rezervasyonumu onaylıyorum.
+exposer|=|sergilemek; açıklamak, anlatmak|exposition|Il expose ses tableaux.|Tablolarını sergiliyor.
+chiffre|le chiffre|rakam; sayı, veri||Écris le chiffre en lettres.|Rakamı yazıyla yaz.
+divers|=|çeşitli, farklı farklı|diversité|Pour des raisons diverses.|Çeşitli sebeplerle.
+foyer|le foyer|ev, yuva; yurt (foyer d'étudiants)||Il habite dans un foyer d'étudiants.|Bir öğrenci yurdunda kalıyor.
+esclave|l'esclave|köle|esclavage|L'abolition de l'esclavage.|Köleliğin kaldırılması.
+religion|la religion|din|religieux|La liberté de religion.|Din özgürlüğü.
+métal|le métal|metal|métallique|Une boîte en métal.|Metal bir kutu.
+épée|l'épée|kılıç||Le chevalier tire son épée.|Şövalye kılıcını çekiyor.
+dévorer|=|yutmak, silip süpürmek; (kitap) bir solukta okumak||Il a dévoré ce roman.|Bu romanı bir solukta okudu.
+discussion|la discussion|tartışma, görüşme|discuter|Nous avons eu une longue discussion.|Uzun bir görüşme yaptık.
+consacrer|=|adamak, ayırmak (zaman)||Il consacre sa vie à la musique.|Hayatını müziğe adıyor.
+malheureusement|=|maalesef, ne yazık ki|malheureux|Malheureusement, je ne peux pas venir.|Maalesef gelemiyorum.
+monnaie|la monnaie|para birimi; bozuk para; para üstü||Vous avez de la monnaie ?|Bozuk paranız var mı?
+électrique|=|elektrikli|électricité|Une voiture électrique.|Elektrikli bir araba.
+concours|le concours|yarışma; sınav (giriş sınavı)||Il a réussi le concours.|Sınavı kazandı.
+porc|le porc|domuz; domuz eti||Je ne mange pas de porc.|Domuz eti yemem.
+poupée|la poupée|oyuncak bebek||La petite fille joue avec sa poupée.|Küçük kız bebeğiyle oynuyor.
+décevoir|=|hayal kırıklığına uğratmak|déception|Ce film m'a déçu.|Bu film beni hayal kırıklığına uğrattı.
+cérémonie|la cérémonie|tören||La cérémonie de mariage.|Düğün töreni.
+merveille|la merveille|harika, mucize (à merveille: mükemmel şekilde)|merveilleux|Les sept merveilles du monde.|Dünyanın yedi harikası.
+ballon|le ballon|top (büyük); balon||Les enfants jouent au ballon.|Çocuklar top oynuyor.
+pré|le pré|çayır||Les vaches sont dans le pré.|İnekler çayırda.
+rive|la rive|kıyı (nehir) (rive gauche: sol yaka)||Sur la rive gauche de la Seine.|Seine'in sol yakasında.
+décor|le décor|dekor; çevre, ortam|décorer|Le décor du film est magnifique.|Filmin dekoru muhteşem.
+océan|l'océan|okyanus||L'océan Atlantique.|Atlas Okyanusu.
+libération|la libération|kurtuluş, serbest bırakılma|libérer|La libération de Paris en 1944.|1944'te Paris'in kurtuluşu.
+luire|=|parlamak, ışıldamak|lumière|La lune luit dans le ciel.|Ay gökyüzünde parlıyor.
+royal|=|kraliyet, krala ait; muhteşem|roi|Le palais royal.|Kraliyet sarayı.
+comédie|la comédie|komedi (comédie musicale: müzikal)|comique|J'aime les comédies.|Komedileri severim.
+voyageur|le voyageur / la voyageuse|yolcu, gezgin|voyager|Les voyageurs attendent le train.|Yolcular treni bekliyor.
+particulièrement|=|özellikle|particulier|J'aime particulièrement ce tableau.|Bu tabloyu özellikle seviyorum.
+autoriser|=|izin vermek|autorisation|Il est autorisé à sortir.|Çıkmasına izin verildi.
+fonder|=|kurmak, temellendirmek|fondation|Il a fondé une entreprise.|Bir şirket kurdu.
+populaire|=|popüler, sevilen; halka ait|peuple|C'est un chanteur très populaire.|Çok sevilen bir şarkıcı.
+champion|le champion / la championne|şampiyon||Il est champion du monde.|Dünya şampiyonu.
+voeu|le vœu|dilek; yemin (meilleurs vœux: en iyi dileklerle)||Meilleurs vœux pour la nouvelle année !|Yeni yılın kutlu olsun!
+féminin|=|kadınsı, dişil; kadın (sport féminin: kadın sporu)|femme|« Table » est un mot féminin.|"Table" dişil bir kelime.
+exagérer|=|abartmak|exagération|Tu exagères !|Abartıyorsun!
+degré|le degré|derece||Il fait trente degrés.|Hava otuz derece.
+union|l'union|birlik; evlilik|unir|L'Union européenne.|Avrupa Birliği.
+blé|le blé|buğday||Les champs de blé.|Buğday tarlaları.
+royaume|le royaume|krallık|roi|Le Royaume-Uni.|Birleşik Krallık.
+assistant|l'assistant / l'assistante|asistan, yardımcı|assister|Demandez à mon assistante.|Asistanıma sorun.
+visiteur|le visiteur / la visiteuse|ziyaretçi|visiter|Le musée accueille beaucoup de visiteurs.|Müze çok ziyaretçi ağırlıyor.
+marrant|=|(konuşma dili) komik, eğlenceli||C'est un film marrant.|Komik bir film.
+galerie|la galerie|galeri; pasaj||Une galerie d'art.|Bir sanat galerisi.
+motif|le motif|sebep, gerekçe; motif, desen||Pour quel motif ?|Hangi sebeple?
+quotidien|=|günlük, gündelik|quotidiennement|La vie quotidienne.|Gündelik hayat.
+secteur|le secteur|sektör; bölge||Il travaille dans le secteur du tourisme.|Turizm sektöründe çalışıyor.
+bouquet|le bouquet|buket||Un bouquet de roses.|Bir gül buketi.
+mouton|le mouton|koyun||Les moutons sont dans le pré.|Koyunlar çayırda.
+soulier|le soulier|ayakkabı (eski)||Il met ses souliers.|Ayakkabılarını giyiyor.
+canne|la canne|baston; kamış (canne à pêche: olta)||Mon grand-père marche avec une canne.|Dedem bastonla yürüyor.
+crème|la crème|krema; krem||Un café crème.|Sütlü kahve.
+outil|l'outil|alet, araç||Une boîte à outils.|Alet çantası.
+carnet|le carnet|küçük defter, not defteri||Note ça dans ton carnet.|Bunu defterine not et.
+renseigner|=|bilgi vermek (se renseigner: bilgi almak)|renseignement|Je me renseigne sur les horaires.|Saatler hakkında bilgi alıyorum.
+casque|le casque|kask; kulaklık||Mets ton casque à vélo.|Bisiklet kaskını tak.
+citer|=|alıntı yapmak, anmak|citation|Il cite Victor Hugo.|Victor Hugo'dan alıntı yapıyor.
+véhicule|le véhicule|araç, taşıt||Garez votre véhicule ici.|Aracınızı buraya park edin.
+émission|l'émission|(TV, radyo) program, yayın; salınım|émettre|Une émission de télé.|Bir televizyon programı.
+nocturne|=|gece (gece olan, gece açık)|nuit|Une promenade nocturne.|Bir gece yürüyüşü.
+transport|le transport|taşıma, ulaşım (transports en commun: toplu taşıma)|transporter|Je prends les transports en commun.|Toplu taşıma kullanıyorum.
+congé|le congé|izin, tatil (congé maternité: doğum izni)||Je suis en congé cette semaine.|Bu hafta izindeyim.
+cuire|=|pişirmek, pişmek|cuisine|Faites cuire les pâtes dix minutes.|Makarnayı on dakika pişirin.
+maire|le / la maire|belediye başkanı|mairie|Le maire de la ville.|Şehrin belediye başkanı.
+foie|le foie|karaciğer (foie gras: kaz ciğeri)||Le foie gras est une spécialité française.|Kaz ciğeri bir Fransız spesiyalitesi.
+contacter|=|iletişime geçmek, ulaşmak|contact|Contactez-nous par e-mail.|Bize e-postayla ulaşın.
+poésie|la poésie|şiir; şiir sanatı|poète|J'aime la poésie de Baudelaire.|Baudelaire'in şiirlerini severim.
+bavarder|=|çene çalmak, sohbet etmek|bavard|Les élèves bavardent en classe.|Öğrenciler sınıfta konuşuyor.
+tranquillement|=|sakince, rahatça|tranquille|On se promène tranquillement.|Sakin sakin geziniyoruz.
+animer|=|canlandırmak; sunmak, yönetmek (program)|animation|Il anime une émission de radio.|Bir radyo programı sunuyor.
+opéra|l'opéra|opera||On va à l'opéra ce soir.|Bu akşam operaya gidiyoruz.
+panneau|le panneau|levha, tabela||Regarde le panneau !|Tabelaya bak!
+sévère|=|sert, katı, sıkı||Le professeur est sévère.|Öğretmen sert.
+effondrer|s'effondrer|çökmek, yıkılmak||Le pont s'est effondré.|Köprü çöktü.
+élégant|=|zarif, şık|élégance|Elle est très élégante.|Çok şık.
+futur|le futur|gelecek; (dilbilgisi) gelecek zaman||Le futur simple.|Basit gelecek zaman.
+admirable|=|takdire değer, hayranlık uyandıran|admirer|Son courage est admirable.|Cesareti takdire değer.
+enchanter|=|büyülemek, çok memnun etmek (enchanté: memnun oldum)||Enchanté de vous connaître.|Tanıştığımıza memnun oldum.
+célébrer|=|kutlamak|célébration|Ils célèbrent leur mariage.|Evliliklerini kutluyorlar.
+insupportable|=|çekilmez, dayanılmaz|supporter|Ce bruit est insupportable.|Bu gürültü dayanılmaz.
+classique|=|klasik||J'écoute de la musique classique.|Klasik müzik dinliyorum.
+communauté|la communauté|topluluk|commun|La communauté turque en France.|Fransa'daki Türk topluluğu.
+médecine|la médecine|tıp|médecin|Elle fait des études de médecine.|Tıp okuyor.
+dialogue|le dialogue|diyalog, karşılıklı konuşma||Lisez le dialogue.|Diyaloğu okuyun.
+épisode|l'épisode|bölüm (dizi)||J'ai vu le dernier épisode.|Son bölümü izledim.
+coutume|la coutume|gelenek, âdet||C'est une vieille coutume.|Eski bir gelenek.
+richesse|la richesse|zenginlik|riche|La richesse culturelle du pays.|Ülkenin kültürel zenginliği.
+musical|=|müzikal, müzikle ilgili|musique|Une comédie musicale.|Bir müzikal.
+commentaire|le commentaire|yorum|commenter|Laisse un commentaire.|Bir yorum bırak.
+chèvre|la chèvre|keçi; (le chèvre) keçi peyniri||Un fromage de chèvre.|Keçi peyniri.
+perle|la perle|inci||Un collier de perles.|İnci kolye.
+abriter|=|barındırmak, korumak (s'abriter: sığınmak)|abri|On s'abrite sous un arbre.|Bir ağacın altına sığınıyoruz.
+humour|l'humour|mizah||Il a beaucoup d'humour.|Çok esprili biri.
+dater|=|tarih atmak; (dater de) -den kalma olmak|date|Ce château date du XVe siècle.|Bu şato 15. yüzyıldan kalma.
+chic|=|şık||Un restaurant chic.|Şık bir restoran.
+symbole|le symbole|sembol, simge|symboliser|La colombe est le symbole de la paix.|Güvercin barışın simgesidir.
+sympathie|la sympathie|sempati, yakınlık|sympathique|J'ai beaucoup de sympathie pour lui.|Ona çok sempati duyuyorum.
+applaudir|=|alkışlamak|applaudissement|Le public applaudit.|Seyirci alkışlıyor.
+parisien|=|Paris'e ait, Parisli|Paris|La vie parisienne.|Paris hayatı.
+version|la version|versiyon, sürüm (en version originale: orijinal dilde)||Le film est en version originale.|Film orijinal dilinde.
+romain|=|Roma'ya ait, Romalı|Rome|L'Empire romain.|Roma İmparatorluğu.
+fontaine|la fontaine|çeşme, fıskiye||Une fontaine sur la place.|Meydanda bir çeşme.
+adolescent|l'adolescent / l'adolescente|ergen, genç|adolescence|Les adolescents aiment les réseaux sociaux.|Gençler sosyal medyayı sever.
+fac|la fac|(konuşma dili) üniversite, fakülte|faculté|Je vais à la fac.|Üniversiteye gidiyorum.
+déguiser|=|kılık değiştirmek (se déguiser en: … kılığına girmek)|déguisement|Il s'est déguisé en pirate.|Korsan kılığına girdi.
+auberge|l'auberge|han, pansiyon (auberge de jeunesse: gençlik hosteli)||On dort dans une auberge de jeunesse.|Gençlik hostelinde kalıyoruz.
+indice|l'indice|ipucu; endeks||La police cherche des indices.|Polis ipucu arıyor.
+jumeau|le jumeau / la jumelle|ikiz||Ce sont des jumeaux.|Onlar ikiz.
+intense|=|yoğun, şiddetli|intensité|Une chaleur intense.|Yoğun bir sıcak.
+bistrot|le bistrot|bistro, küçük kafe-restoran||On mange dans un bistrot.|Bir bistroda yiyoruz.
+plastique|le plastique|plastik||Un sac en plastique.|Plastik poşet.
+spectateur|le spectateur / la spectatrice|seyirci|spectacle|Les spectateurs applaudissent.|Seyirciler alkışlıyor.
+pratique|=|pratik, kullanışlı|pratiquer|C'est très pratique.|Çok kullanışlı.
+bourgeois|=|burjuva, orta sınıf|bourgeoisie|Une famille bourgeoise.|Burjuva bir aile.
+autoroute|l'autoroute|otoyol|route|On prend l'autoroute.|Otoyoldan gidiyoruz.
+album|l'album|albüm||Un album photo.|Bir fotoğraf albümü.
+désespérer|=|umudunu yitirmek, umutsuzluğa düşmek|espoir|Ne désespère pas !|Umudunu yitirme!
+affiche|l'affiche|afiş, poster|afficher|Il y a une affiche du film.|Filmin afişi var.
+historique|=|tarihî, tarihsel|histoire|Un monument historique.|Tarihî bir anıt.
+confortable|=|rahat, konforlu|confort|Ce canapé est confortable.|Bu kanepe rahat.
+maternel|=|annelik, anneye ait (langue maternelle: ana dil; école maternelle: anaokulu)|mère|Ma langue maternelle est le turc.|Ana dilim Türkçe.
+laboratoire|le laboratoire|laboratuvar||Il travaille dans un laboratoire.|Bir laboratuvarda çalışıyor.
+fidélité|la fidélité|sadakat|fidèle|Une carte de fidélité.|Sadakat kartı.
+conte|le conte|masal (conte de fées: peri masalı)|raconter|Lis-moi un conte.|Bana bir masal oku.
+corriger|=|düzeltmek|correction|Le professeur corrige les copies.|Öğretmen kâğıtları okuyor.
+charité|la charité|hayırseverlik, sadaka||Une association de charité.|Bir yardım derneği.
+publicité|la publicité|reklam|public|Il y a trop de publicité à la télé.|Televizyonda çok fazla reklam var.
+amateur|l'amateur|amatör; meraklı, hayran||Il est amateur de jazz.|Caz meraklısı.
+colonie|la colonie|koloni, sömürge (colonie de vacances: yaz kampı)||Les enfants partent en colonie de vacances.|Çocuklar yaz kampına gidiyor.
+souriant|=|güler yüzlü|sourire|Elle est toujours souriante.|Hep güler yüzlü.
+vexer|=|gücendirmek, kırmak||Je ne voulais pas te vexer.|Seni kırmak istemedim.
+diviser|=|bölmek|division|Divise le gâteau en quatre.|Pastayı dörde böl.
+institution|l'institution|kurum|institut|Les institutions européennes.|Avrupa kurumları.
+affoler|=|telaşlandırmak (s'affoler: paniğe kapılmak)|fou|Ne t'affole pas !|Paniğe kapılma!
+illuminer|=|aydınlatmak|lumière|La ville est illuminée la nuit.|Şehir geceleri ışıl ışıl.
+bac|le bac|(Fransa) lise bitirme sınavı; kap, tekne||Il a eu son bac.|Lise bitirme sınavını geçti.
+invention|l'invention|icat, buluş|inventer|L'invention de l'imprimerie.|Matbaanın icadı.
+adapter|=|uyarlamak (s'adapter: uyum sağlamak)|adaptation|Il s'adapte vite.|Çabuk uyum sağlıyor.
+candidat|le candidat / la candidate|aday|candidature|Il y a trois candidats.|Üç aday var.
+pratique|la pratique|uygulama, pratik (en pratique: uygulamada)|pratiquer|La théorie et la pratique.|Teori ve pratik.
+ambassade|l'ambassade|büyükelçilik|ambassadeur|L'ambassade de France à Ankara.|Fransa'nın Ankara Büyükelçiliği.
+logement|le logement|konut, barınma|loger|Je cherche un logement.|Kalacak yer arıyorum.
+élire|=|seçmek (oyla)|élection|Il a été élu maire.|Belediye başkanı seçildi.
+héritage|l'héritage|miras|hériter|Un héritage culturel.|Kültürel miras.
+spécialement|=|özellikle, özel olarak|spécial|C'est spécialement pour toi.|Bu özellikle senin için.
+fan|le / la fan|hayran||Je suis fan de ce groupe.|Bu grubun hayranıyım.
+ambiance|l'ambiance|atmosfer, ortam, hava||Il y a une bonne ambiance ici.|Burada güzel bir hava var.
+oublie|-|||
+cultiver|=|yetiştirmek (bitki); geliştirmek|culture|Il cultive des tomates.|Domates yetiştiriyor.
+actif|=|etkin, aktif|activité|C'est une personne active.|Aktif biri.
+tarte|la tarte|tart (turta)||Une tarte aux pommes.|Elmalı tart.
+micro|le micro|mikrofon; (le micro-ordinateur) bilgisayar||Parle dans le micro.|Mikrofona konuş.
+polonais|=|Polonyalı, Lehçe|Pologne|Elle est polonaise.|O Polonyalı.
+indien|=|Hintli; Kızılderili|Inde|La cuisine indienne.|Hint mutfağı.
+commenter|=|yorumlamak|commentaire|Il commente le match.|Maçı yorumluyor.
+croissant|le croissant|kruvasan; hilal||Un café et un croissant.|Bir kahve ve bir kruvasan.
+évoluer|=|gelişmek, evrimleşmek|évolution|La situation évolue.|Durum gelişiyor.
+évolution|l'évolution|gelişme, evrim|évoluer|L'évolution de la technologie.|Teknolojinin gelişimi.
+cire|la cire|mum, balmumu||Une bougie en cire.|Balmumundan bir mum.
+équipement|l'équipement|donanım, ekipman|équiper|L'équipement de sport.|Spor ekipmanı.
+baguette|la baguette|baget ekmek; çubuk (baguette magique: sihirli değnek)||Une baguette, s'il vous plaît.|Bir baget lütfen.
+remporter|=|kazanmak (zafer); geri götürmek|porter|Il a remporté le match.|Maçı kazandı.
+écurie|l'écurie|ahır (at)||Les chevaux sont à l'écurie.|Atlar ahırda.
+grenouille|la grenouille|kurbağa||Une grenouille saute dans l'eau.|Bir kurbağa suya atlıyor.
+bisou|le bisou|(konuşma dili) öpücük||Gros bisous !|Kocaman öpücükler!
+installation|l'installation|kurulum, yerleşme; tesis|installer|L'installation du logiciel.|Yazılımın kurulumu.
+compléter|=|tamamlamak, doldurmak|complet|Complétez le formulaire.|Formu doldurun.
+exclamer|s'exclamer|haykırmak, ünlemek|exclamation|« Bravo ! » s'exclame-t-il.|"Bravo!" diye haykırıyor.
+rhum|le rhum|rom (içki)||Un gâteau au rhum.|Romlu kek.
+résidence|la résidence|ikametgâh, konut; site (résidence universitaire: yurt)|résider|Il habite dans une résidence universitaire.|Üniversite yurdunda kalıyor.
+consommer|=|tüketmek|consommation|Cette voiture consomme peu.|Bu araba az yakıyor.
+terrifiant|=|korkunç, dehşet verici|terreur|Un film terrifiant.|Dehşet verici bir film.
+zoo|le zoo|hayvanat bahçesi||On va au zoo dimanche.|Pazar günü hayvanat bahçesine gidiyoruz.
+proximité|la proximité|yakınlık (à proximité de: yakınında)|proche|Il y a une école à proximité.|Yakınlarda bir okul var.
+comique|=|komik|comédie|Une situation comique.|Komik bir durum.
+réalisateur|le réalisateur / la réalisatrice|yönetmen|réaliser|C'est un réalisateur célèbre.|Ünlü bir yönetmen.
+artifice|l'artifice|hile, yapaylık (feu d'artifice: havai fişek)|artificiel|Le feu d'artifice du 14 juillet.|14 Temmuz havai fişek gösterisi.
+hélicoptère|l'hélicoptère|helikopter||Un hélicoptère survole la ville.|Bir helikopter şehrin üstünde uçuyor.
+organisme|l'organisme|organizma; kuruluş|organiser|Un organisme public.|Bir kamu kuruluşu.
+chaleureux|=|sıcakkanlı, samimi|chaleur|Un accueil chaleureux.|Sıcak bir karşılama.
+comédien|le comédien / la comédienne|oyuncu, aktör|comédie|C'est un grand comédien.|Büyük bir oyuncu.
+latin|=|Latin; Latince||L'Amérique latine.|Latin Amerika.
+éclairage|l'éclairage|aydınlatma|éclairer|L'éclairage de la salle.|Salonun aydınlatması.
+horaire|l'horaire|saatler, tarife (horaires d'ouverture: açılış saatleri)|heure|Quels sont les horaires du musée ?|Müzenin saatleri neler?
+enseignement|l'enseignement|öğretim, eğitim|enseigner|L'enseignement supérieur.|Yükseköğretim.
+architecture|l'architecture|mimari, mimarlık|architecte|L'architecture gothique.|Gotik mimari.
+domestique|=|evcil; ev ile ilgili (animal domestique: evcil hayvan)||Le chat est un animal domestique.|Kedi evcil bir hayvandır.
+solaire|=|güneş (énergie solaire: güneş enerjisi; crème solaire: güneş kremi)|soleil|Mets de la crème solaire.|Güneş kremi sür.
+restaurer|=|restore etmek, onarmak|restauration|On restaure le vieux château.|Eski şatoyu restore ediyorlar.
+jazz|le jazz|caz||Un concert de jazz.|Bir caz konseri.
+escargot|l'escargot|salyangoz||En France, on mange des escargots.|Fransa'da salyangoz yenir.
+ciné|le ciné|(konuşma dili) sinema|cinéma|On va au ciné ?|Sinemaya gidelim mi?
+sculpture|la sculpture|heykel; heykelcilik|sculpter|Une sculpture de Rodin.|Rodin'in bir heykeli.
+déguster|=|tadına bakmak, tadını çıkararak yemek||On déguste des vins.|Şarap tadıyoruz.
+itinéraire|l'itinéraire|güzergâh, rota||Quel est le meilleur itinéraire ?|En iyi güzergâh hangisi?
+mi|-|||
+industriel|=|endüstriyel, sanayi|industrie|Une zone industrielle.|Bir sanayi bölgesi.
+administratif|=|idari, resmî|administration|Les papiers administratifs.|Resmî evraklar.
+olive|l'olive|zeytin (huile d'olive: zeytinyağı)||De l'huile d'olive.|Zeytinyağı.
+illustrer|=|resimlemek; örneklemek|illustration|Un livre illustré.|Resimli bir kitap.
+sirop|le sirop|şurup||Du sirop contre la toux.|Öksürük şurubu.
+tapisserie|la tapisserie|duvar halısı; duvar kâğıdı||Une tapisserie ancienne.|Eski bir duvar halısı.
+bulletin|le bulletin|bülten; karne (bulletin météo: hava durumu)||Le bulletin météo annonce de la pluie.|Hava durumu yağmur bekliyor.
+gendarmerie|la gendarmerie|jandarma|gendarme|Allez à la gendarmerie.|Jandarmaya gidin.
+monumental|=|anıtsal, devasa|monument|Une erreur monumentale.|Devasa bir hata.
+total|le total|toplam (au total: toplamda)||Au total, ça fait cinquante euros.|Toplam elli euro.
+renaissance|la renaissance|yeniden doğuş; (la Renaissance) Rönesans|naître|L'art de la Renaissance.|Rönesans sanatı.
+crèche|la crèche|kreş; (Noel) beşik sahnesi||Mon fils va à la crèche.|Oğlum kreşe gidiyor.
+exotique|=|egzotik||Des fruits exotiques.|Egzotik meyveler.
+minéral|=|mineral, maden (eau minérale: maden suyu)||Une bouteille d'eau minérale.|Bir şişe maden suyu.
+musulman|=|Müslüman|islam|Une famille musulmane.|Müslüman bir aile.
+fumé|=|tütsülenmiş, füme|fumer|Du saumon fumé.|Füme somon.
+fatigant|=|yorucu|fatigue|C'est un travail fatigant.|Yorucu bir iş.
+dinde|la dinde|hindi||On mange de la dinde à Noël.|Noel'de hindi yenir.
+sardine|la sardine|sardalye||Une boîte de sardines.|Bir kutu sardalye.
+resto|le resto|(konuşma dili) restoran|restaurant|On va au resto ce soir ?|Bu akşam restorana gidelim mi?
+actualité|l'actualité|güncel olaylar (les actualités: haberler)|actuel|Je suis l'actualité.|Güncel olayları takip ediyorum.
+solidarité|la solidarité|dayanışma|solidaire|La solidarité entre voisins.|Komşular arası dayanışma.
+métropole|la métropole|büyükşehir; anakara (Fransa)||Une grande métropole.|Büyük bir metropol.
+stage|le stage|staj, kurs|stagiaire|Je fais un stage dans une entreprise.|Bir şirkette staj yapıyorum.
+aliment|l'aliment|besin, yiyecek|alimentation|Des aliments sains.|Sağlıklı besinler.
+collectionner|=|biriktirmek, koleksiyon yapmak|collection|Il collectionne les timbres.|Pul biriktiriyor.
+hygiène|l'hygiène|hijyen, temizlik||L'hygiène est importante.|Hijyen önemlidir.
+gramme|le gramme|gram||Deux cents grammes de beurre.|İki yüz gram tereyağı.
+saumon|le saumon|somon||Du saumon grillé.|Izgara somon.
+colorer|=|renklendirmek, boyamak|couleur|Les feuilles se colorent en automne.|Yapraklar sonbaharda renkleniyor.
+saucisson|le saucisson|salam (kuru)||Un sandwich au saucisson.|Salamlı sandviç.
+spectaculaire|=|muhteşem, göz alıcı|spectacle|Une vue spectaculaire.|Göz alıcı bir manzara.
+institut|l'institut|enstitü|institution|L'Institut français.|Fransız Kültür Merkezi.
+spaghetti|les spaghettis|spagetti||Des spaghettis à la bolognaise.|Bolonez soslu spagetti.
+animation|l'animation|canlılık; etkinlik; animasyon|animer|Un film d'animation.|Bir animasyon filmi.
+alimentation|l'alimentation|beslenme; gıda|aliment|Une alimentation équilibrée.|Dengeli beslenme.
+épice|l'épice|baharat|épicé|Les épices orientales.|Doğu baharatları.
+répondeur|le répondeur|telesekreter|répondre|Laisse un message sur le répondeur.|Telesekretere mesaj bırak.
+illustration|l'illustration|resim, çizim; örnek|illustrer|Les illustrations du livre.|Kitabın resimleri.
+vestige|le vestige|kalıntı||Des vestiges romains.|Roma kalıntıları.
+cultivé|=|kültürlü; ekili|culture|C'est une personne très cultivée.|Çok kültürlü biri.
+dessinateur|le dessinateur / la dessinatrice|çizer, ressam|dessiner|Un dessinateur de BD.|Bir çizgi roman çizeri.
+feuilleton|le feuilleton|dizi (TV), tefrika||Elle regarde un feuilleton.|Bir dizi izliyor.
+comptabilité|la comptabilité|muhasebe|comptable|Il travaille à la comptabilité.|Muhasebede çalışıyor.
+mathématique|les mathématiques|matematik (les maths)||Il est fort en mathématiques.|Matematikte iyi.
+contemporain|=|çağdaş||L'art contemporain.|Çağdaş sanat.
+maquette|la maquette|maket||Une maquette d'avion.|Uçak maketi.
+symboliser|=|simgelemek|symbole|La colombe symbolise la paix.|Güvercin barışı simgeler.
+résistant|le résistant / la résistante|direnişçi (II. Dünya Savaşı)|résister|Un ancien résistant.|Eski bir direnişçi.
+universitaire|=|üniversiteye ait|université|Un restaurant universitaire.|Üniversite yemekhanesi.
+portugais|=|Portekizli; Portekizce|Portugal|Il parle portugais.|Portekizce konuşuyor.
+héler|=|seslenmek, çağırmak (taksi vb.)||Il hèle un taxi.|Bir taksi çağırıyor.
+archéologue|l'archéologue|arkeolog|archéologie|Les archéologues ont trouvé un trésor.|Arkeologlar bir hazine buldu.
+console|la console|(oyun) konsol||Il joue à la console.|Konsolda oynuyor.
+panorama|le panorama|panorama, manzara||Un panorama magnifique.|Muhteşem bir manzara.
+céréale|les céréales|tahıllar; (kahvaltılık) gevrek||Je mange des céréales le matin.|Sabahları gevrek yerim.
+écu|l'écu|(eski) kalkan; eski Fransız parası||Un écu d'or.|Bir altın ekü.
+mixte|=|karma (kız-erkek)||Une école mixte.|Karma bir okul.
+rosier|le rosier|gül fidanı|rose|Un rosier dans le jardin.|Bahçede bir gül fidanı.
+brésilien|=|Brezilyalı|Brésil|La musique brésilienne.|Brezilya müziği.
+restau|-|||
+charcuterie|la charcuterie|şarküteri; et ürünleri||Une assiette de charcuterie.|Bir tabak şarküteri.
+collectionneur|le collectionneur / la collectionneuse|koleksiyoncu|collection|Un collectionneur d'art.|Bir sanat koleksiyoncusu.
+touristique|=|turistik|tourisme|Une ville touristique.|Turistik bir şehir.
+privilégier|=|öncelik vermek, ayrıcalık tanımak|privilège|Il faut privilégier la qualité.|Kaliteye öncelik vermek lazım.
+cidre|le cidre|elma şarabı||Une crêpe et un cidre.|Bir krep ve bir elma şarabı.
+médiéval|=|Orta Çağ'a ait|Moyen Âge|Un château médiéval.|Orta Çağ'dan kalma bir şato.
+marocain|=|Faslı|Maroc|La cuisine marocaine.|Fas mutfağı.
+sud-ouest|le sud-ouest|güneybatı|sud|Bordeaux est dans le sud-ouest.|Bordeaux güneybatıda.
+sud-est|le sud-est|güneydoğu|sud|Marseille est dans le sud-est.|Marsilya güneydoğuda.
+beaux-arts|les beaux-arts|güzel sanatlar||L'école des Beaux-Arts.|Güzel Sanatlar Okulu.
+bancaire|=|banka (carte bancaire: banka kartı)|banque|Payer par carte bancaire.|Banka kartıyla ödemek.
+canadien|=|Kanadalı|Canada|Il est canadien.|Kanadalı.
+épeler|=|hecelemek, harf harf söylemek||Pouvez-vous épeler votre nom ?|Adınızı harf harf söyler misiniz?
+châtain|=|kumral, kestane rengi (saç)||Elle a les cheveux châtains.|Kumral saçlı.
+outre-mer|=|deniz aşırı (département d'outre-mer: denizaşırı il)|mer|La France d'outre-mer.|Denizaşırı Fransa.
+diversité|la diversité|çeşitlilik|divers|La diversité culturelle.|Kültürel çeşitlilik.
+photocopie|la photocopie|fotokopi|photocopier|Fais une photocopie de ton passeport.|Pasaportunun fotokopisini çek.
+secrétariat|le secrétariat|sekreterlik, idari büro|secrétaire|Adressez-vous au secrétariat.|Sekreterliğe başvurun.
+skier|=|kayak yapmak|ski|On skie dans les Alpes.|Alpler'de kayak yapıyoruz.
+présentateur|le présentateur / la présentatrice|sunucu|présenter|Le présentateur du journal.|Haber sunucusu.
+ensoleiller|ensoleillé|güneşli|soleil|Une journée ensoleillée.|Güneşli bir gün.
+couscous|le couscous|kuskus||Un couscous au poulet.|Tavuklu kuskus.
+culinaire|=|mutfakla ilgili, yemek|cuisine|Les spécialités culinaires.|Yemek spesiyaliteleri.
+abricot|l'abricot|kayısı||Une confiture d'abricots.|Kayısı reçeli.
+recomposer|=|yeniden oluşturmak (famille recomposée: üvey aile)|composer|Une famille recomposée.|Yeniden kurulmuş bir aile.
+ré|-|||
+mural|=|duvara ait (peinture murale: duvar resmi)|mur|Une peinture murale.|Bir duvar resmi.
+traditionnellement|=|geleneksel olarak|tradition|Traditionnellement, on mange de la dinde.|Geleneksel olarak hindi yenir.
+pamplemousse|le pamplemousse|greyfurt||Un jus de pamplemousse.|Greyfurt suyu.
+australien|=|Avustralyalı|Australie|Un kangourou australien.|Avustralya kangurusu.
+décontracter|décontracté|rahat, gevşek (kişi, giyim)||Une tenue décontractée.|Rahat bir kıyafet.
+férié|=|tatil olan (jour férié: resmî tatil)||Le 1er mai est un jour férié.|1 Mayıs resmî tatil.
+piéton|=|yayaya ait (rue piétonne: yaya caddesi); (le piéton) yaya||Une rue piétonne.|Bir yaya caddesi.
+hors-d'oeuvre|le hors-d'œuvre|meze, ordövr||Comme hors-d'œuvre, une salade.|Meze olarak salata.
+numéroter|=|numaralandırmak|numéro|Numérotez les pages.|Sayfaları numaralandırın.
+mistral|le mistral|mistral (Güney Fransa'da kuzey rüzgârı)||Le mistral souffle fort.|Mistral sert esiyor.
+épicer|épicé|baharatlı, acılı|épice|Ce plat est trop épicé.|Bu yemek çok acılı.
